@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T03:21Z",
+ "updated": "2026-11-29T03:58Z",
  "count": 1717,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 2
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
@@ -20,7 +20,7 @@
   },
   "msm": {
    "read": 75,
-   "added": 3
+   "added": 0
   },
   "tfg": {
    "read": 40,
@@ -55,11 +55,12 @@
    "added": 0
   },
   "ja": {
-   "gemini": 10,
+   "gemini": 9,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 8,
-   "model": "gemini-flash-latest"
+   "geminiToday": 10,
+   "model": "gemini-flash-latest",
+   "geminiError": "HTTP Error 503: Service Unavailable {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}"
   }
  },
  "errors": [],
@@ -86,13 +87,15 @@
    "event": "black-friday",
    "eventNews": false,
    "freebie": null,
-   "ja": "JCPenneyのブラックフライデーセールを今すぐチェック | タオル$2.99、掛け布団＆ブーツ$19.99など！",
-   "jaVia": "mymemory",
+   "ja": "タオル$2.99、布団$19.99等",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "JCPenneyのブラックフライデーセールを今すぐチェック | タオル$2.99、掛け布団＆ブーツ$19.99など！",
+    "store": "JCPenney",
+    "item": "タオル$2.99、布団$19.99等",
     "when": "",
-    "cond": ""
+    "cond": "",
+    "what": "BFセール",
+    "where": "JCPenney"
    },
    "date": null
   },
@@ -118,13 +121,15 @@
    "event": "black-friday",
    "eventNews": false,
    "freebie": null,
-   "ja": "AMCシアターズのブラックフライデーセール：映画チケット＋ポップコーンが1人あたりわずか10ドル！",
-   "jaVia": "mymemory",
+   "ja": "映画チケット＋ポップコーンが$10",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "AMCシアターズのブラックフライデーセール：映画チケット＋ポップコーンが1人あたりわずか10ドル！",
+    "store": "AMC Theatres",
+    "item": "映画チケット＋ポップコーンが$10",
     "when": "",
-    "cond": ""
+    "cond": "",
+    "what": "映画セット$10",
+    "where": "AMC Theatres"
    },
    "date": null
   },
@@ -169,7 +174,7 @@
    "source": "Money Saving Mom",
    "posted": "2026-11-29T00:25Z",
    "firstSeen": "2026-11-29T03:21Z",
-   "expires": null,
+   "expires": "2026-11-28",
    "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/IMG_3323-480x640-1.jpg",
    "hot": true,
    "stores": [],
@@ -195,7 +200,7 @@
    },
    "ja": "洗剤250回分 $39＋無料品",
    "jaVia": "gemini",
-   "date": null
+   "date": "2026-11-28"
   },
   {
    "id": "80e0de6b3202",
@@ -2056,7 +2061,7 @@
    "source": "Money Saving Mom",
    "posted": "2026-11-28T15:00Z",
    "firstSeen": "2026-11-29T03:21Z",
-   "expires": null,
+   "expires": "2026-11-28",
    "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/06/Screenshot-2026-06-25-at-8.28.50-AM-630x629.jpg",
    "hot": true,
    "stores": [
@@ -2085,7 +2090,7 @@
    },
    "ja": "ギフトセット＋無料特典",
    "jaVia": "gemini",
-   "date": null
+   "date": "2026-11-28"
   },
   {
    "id": "b6dbf66e0ed5",
@@ -2633,8 +2638,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "0a563e404293",
-   "date": null
+   "date": null,
+   "dup": "0a563e404293"
   },
   {
    "id": "8923232efe72",
@@ -2831,13 +2836,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "SEHMUA 2K防犯カメラ ワイヤレス屋外システム 2台セット Amazonでわずか$59.xx（通常価格$95）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "SEHMUA 2K防犯カメラ ワイヤレス屋外システム 2台セット Amazonでわずか$59.xx（通常価格$95）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "674fc8d6a95f",
@@ -2861,13 +2868,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-11-29",
+   "ja": "デルタコのお得情報 | エピックブリトーが 5 ドル（11 月 27～29 日）！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "デルタコのお得情報 | エピックブリトーが 5 ドル（11 月 27～29 日）！",
     "when": "11/29(日)まで",
     "cond": ""
-   },
-   "date": "2026-11-29"
+   }
   },
   {
    "id": "e59fd7f1acc8",
@@ -2893,13 +2902,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "お急ぎください！Walmart.comでWonder Nationのキッズウェアが83セントから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "お急ぎください！Walmart.comでWonder Nationのキッズウェアが83セントから",
     "when": "",
     "cond": "子ども向け"
-   },
-   "date": null
+   }
   },
   {
    "id": "aa5f836c3854",
@@ -2961,13 +2972,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ワールドマーケットのゴールデンサンタ・スカベンジャーハントで最大100ドルを獲得しよう",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "ワールドマーケットのゴールデンサンタ・スカベンジャーハントで最大100ドルを獲得しよう",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "43cf86e12221",
@@ -3027,13 +3040,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "クリスピー・クリームの特典 | ドーナツ 1 ダースご購入で 1 ダース 1 ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Krispy Kreme",
-    "item": "",
+    "item": "クリスピー・クリームの特典 | ドーナツ 1 ダースご購入で 1 ダース 1 ドル",
     "when": "",
     "cond": "購入時"
-   },
-   "date": null
+   }
   },
   {
    "id": "a5f5a269e1da",
@@ -3057,13 +3072,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "デイブ＆バスターズ | プレイ＆イートコンボでメイン料理が 4.99 ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "デイブ＆バスターズ | プレイ＆イートコンボでメイン料理が 4.99 ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5c28df26eee7",
@@ -3123,13 +3140,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-11-28",
+   "ja": "Target.comでピカソのマグネットタイルとビルディングセットが40%オフ（本日限り！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "Target.comでピカソのマグネットタイルとビルディングセットが40%オフ（本日限り！）",
     "when": "11/28(土)まで",
     "cond": ""
-   },
-   "date": "2026-11-28"
+   }
   },
   {
    "id": "8c93589be03f",
@@ -3325,13 +3344,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "[YMMV] 無料のMy Best Buy Plusメンバーシップ [Verizon Shineでも利用可能になりました]",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Best Buy",
-    "item": "",
+    "item": "[YMMV] 無料のMy Best Buy Plusメンバーシップ [Verizon Shineでも利用可能になりました]",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a0b620f219d3",
@@ -5397,13 +5418,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "LisenウルトラスリムMagSafeモバイルバッテリーがなんと15.29ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "LisenウルトラスリムMagSafeモバイルバッテリーがなんと15.29ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2b70857104f6",
@@ -7819,13 +7842,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Sleenova SoundMaskスリープヘッドホンがたったの$89.99！{Prime限定}",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Sleenova SoundMaskスリープヘッドホンがたったの$89.99！{Prime限定}",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "eb45a067edff",
@@ -7851,13 +7876,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*大人気* コールズで家族全員のブーツがなんと7.99ドルから！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "*大人気* コールズで家族全員のブーツがなんと7.99ドルから！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6f21eb962fa9",
@@ -7883,13 +7910,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースのバーシティストライプのスウェットシャツがたったの$16.99！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "レディースのバーシティストライプのスウェットシャツがたったの$16.99！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c1b3dee0c3ee",
@@ -7915,13 +7944,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ミセス・マイヤーズのハンドソープ3個セットがAmazonで送料込みわずか10ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ミセス・マイヤーズのハンドソープ3個セットがAmazonで送料込みわずか10ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "71e543a54f6d",
@@ -7947,13 +7978,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Room Essentialsのデイリーバスタオルがたったの2ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "Room Essentialsのデイリーバスタオルがたったの2ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "40281743d818",
@@ -7979,13 +8012,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "スクイシーアドベントカレンダーがAmazonプライム会員なら17.49ドルから送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "スクイシーアドベントカレンダーがAmazonプライム会員なら17.49ドルから送料無料",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "be31f0a02fc0",
@@ -8011,13 +8046,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "お急ぎください！「Poetry for Neanderthals」ゲームがAmazonでたったの9.99ドル（通常価格20ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "お急ぎください！「Poetry for Neanderthals」ゲームがAmazonでたったの9.99ドル（通常価格20ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "047f540bfb6b",
@@ -8043,13 +8080,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "再入荷：Walmart.comでクラゲランプが10ドル（楽しいギフトのアイデア！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "再入荷：Walmart.comでクラゲランプが10ドル（楽しいギフトのアイデア！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "aca634df954a",
@@ -8075,13 +8114,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ミス・マウスのステイン除去剤3個セットがAmazonで送料込みわずか11ドル（1個あたり4ドル未満！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ミス・マウスのステイン除去剤3個セットがAmazonで送料込みわずか11ドル（1個あたり4ドル未満！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a3a6b94b2ad9",
@@ -8107,13 +8148,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "サテンの枕カバー2枚セットが、Amazonプライム会員なら送料込みでわずか3ドル（髪にも肌にも最適！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "サテンの枕カバー2枚セットが、Amazonプライム会員なら送料込みでわずか3ドル（髪にも肌にも最適！）",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "733087ad4ad8",
@@ -8724,13 +8767,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "午前6時にLowe'sのバケツを無料でプレゼント（100ドル相当）＋2,000ドルの家電が当たる！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "午前6時にLowe'sのバケツを無料でプレゼント（100ドル相当）＋2,000ドルの家電が当たる！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f7b70980ccac",
@@ -12778,13 +12823,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Target.comでビューティーアドベントカレンダーが40%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "Target.comでビューティーアドベントカレンダーが40%オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5f3fdac77812",
@@ -12810,13 +12857,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreensで16×20インチのキャンバスプリントがわずか$22.50、しかも当日受け取りが無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreensで16×20インチのキャンバスプリントがわずか$22.50、しかも当日受け取りが無料",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3834e831b2d8",
