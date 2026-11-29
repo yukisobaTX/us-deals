@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T02:06Z",
- "count": 1714,
+ "updated": "2026-11-29T03:21Z",
+ "count": 1717,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 4
+   "added": 2
   },
   "h2s-free": {
    "read": 100,
@@ -12,7 +12,7 @@
   },
   "doc": {
    "read": 15,
-   "added": 1
+   "added": 0
   },
   "ffp": {
    "read": 20,
@@ -20,11 +20,11 @@
   },
   "msm": {
    "read": 75,
-   "added": 5
+   "added": 3
   },
   "tfg": {
    "read": 40,
-   "added": 4
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -55,15 +55,79 @@
    "added": 0
   },
   "ja": {
-   "gemini": 17,
+   "gemini": 10,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 6,
+   "geminiToday": 8,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "e16e5edcb194",
+   "title": "Shop JCPenney Black Friday Deals Now | $2.99 Towels, $19.99 Comforters & Boots, & More!",
+   "link": "https://hip2save.com/deals/jcpenney-black-friday/",
+   "source": "Hip2Save",
+   "posted": "2026-11-29T03:00Z",
+   "firstSeen": "2026-11-29T03:21Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/JCPenney-Black-Friday.jpg?resize=306,182",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": "black-friday",
+   "eventNews": false,
+   "freebie": null,
+   "ja": "JCPenneyのブラックフライデーセールを今すぐチェック | タオル$2.99、掛け布団＆ブーツ$19.99など！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "JCPenneyのブラックフライデーセールを今すぐチェック | タオル$2.99、掛け布団＆ブーツ$19.99など！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "3ae35ef756d6",
+   "title": "AMC Theatres Black Friday Deal: Movie Ticket + Popcorn Just $10 Per Person!",
+   "link": "https://hip2save.com/deals/amc-theatres-coupon/",
+   "source": "Hip2Save",
+   "posted": "2026-11-29T02:20Z",
+   "firstSeen": "2026-11-29T03:21Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/AMC-Giftory-Date-Night.jpg?resize=306,182",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": "black-friday",
+   "eventNews": false,
+   "freebie": null,
+   "ja": "AMCシアターズのブラックフライデーセール：映画チケット＋ポップコーンが1人あたりわずか10ドル！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "AMCシアターズのブラックフライデーセール：映画チケット＋ポップコーンが1人あたりわずか10ドル！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "ffcd48c3a200",
    "title": "Dove Deodorant Just 77¢ After Amazon Credit",
@@ -96,6 +160,41 @@
     "when": "",
     "cond": ""
    },
+   "date": null
+  },
+  {
+   "id": "3631647ecff7",
+   "title": "Get 250 Loads of Nontoxic Laundry Wash for $39 (+ FREE Wrinkle Release!)",
+   "link": "https://moneysavingmom.com/get-250-loads-of-nontoxic-laundry-wash-for-39-free-wrinkle-release/",
+   "source": "Money Saving Mom",
+   "posted": "2026-11-29T00:25Z",
+   "firstSeen": "2026-11-29T03:21Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/IMG_3323-480x640-1.jpg",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "item": "洗剤250回分 $39＋無料品",
+    "when": "2026-11-28",
+    "what": "洗剤セット",
+    "where": "オンライン"
+   },
+   "ja": "洗剤250回分 $39＋無料品",
+   "jaVia": "gemini",
    "date": null
   },
   {
@@ -1874,13 +1973,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Frost Buddyユニバーサル缶クーラーがAmazonでたったの$18.xx（通常価格$40）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Frost Buddyユニバーサル缶クーラーがAmazonでたったの$18.xx（通常価格$40）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "45168bcaa82d",
@@ -1938,12 +2039,52 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "KitchenAid 2本セット多目的はさみセット - 多用途はさみのみAmazonでわずか$9.xx（通常価格$17）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "KitchenAid 2本セット多目的はさみセット - 多用途はさみのみAmazonでわずか$9.xx（通常価格$17）",
     "when": "",
     "cond": ""
+   }
+  },
+  {
+   "id": "9a1f017066c8",
+   "title": "Sol de Janeiro Gift Sets AND a Bonus Free Item as low as $19.38 shipped, plus more!",
+   "link": "https://moneysavingmom.com/sol-de-janeiro-sale-hair-body-perfume-mist-deal/",
+   "source": "Money Saving Mom",
+   "posted": "2026-11-28T15:00Z",
+   "firstSeen": "2026-11-29T03:21Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/06/Screenshot-2026-06-25-at-8.28.50-AM-630x629.jpg",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
    },
+   "sum": {
+    "store": "Sol de Janeiro",
+    "item": "ギフトセット＋無料特典",
+    "when": "2026-11-28",
+    "what": "ギフトセット",
+    "where": "オンライン"
+   },
+   "ja": "ギフトセット＋無料特典",
+   "jaVia": "gemini",
    "date": null
   },
   {
@@ -1970,13 +2111,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "リボンゴールドネックレスがたったの$4.99 {クリスマスプレゼントのアイデア！】",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "リボンゴールドネックレスがたったの$4.99 {クリスマスプレゼントのアイデア！】",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "77d49c73548b",
@@ -2002,13 +2145,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-11-28",
+   "ja": "ナイキ メンズ クルーソックス6足セットがわずか$15.60、その他もお得に{本日限り！】",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "ナイキ メンズ クルーソックス6足セットがわずか$15.60、その他もお得に{本日限り！】",
     "when": "11/28(土)まで",
     "cond": ""
-   },
-   "date": "2026-11-28"
+   }
   },
   {
    "id": "be6276b383ba",
@@ -2034,13 +2179,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kohl'sのSephoraが最大50%オフ | 価格は$3.xxから！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Kohl'sのSephoraが最大50%オフ | 価格は$3.xxから！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d409a301c9e8",
@@ -2066,13 +2213,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-11-28",
+   "ja": "Sonoma Goods For LifeのバスタオルがKohl'sでたったの$4.79！本日限り！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Sonoma Goods For LifeのバスタオルがKohl'sでたったの$4.79！本日限り！",
     "when": "11/28(土)まで",
     "cond": ""
-   },
-   "date": "2026-11-28"
+   }
   },
   {
    "id": "e165a26fcaea",
@@ -2098,13 +2247,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "HokaとOnのシューズが大幅セール中！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "HokaとOnのシューズが大幅セール中！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "078cc944c381",
@@ -2130,13 +2281,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "The Children’s Placeの衣類クリアランスセール | ウォルマートで$2.xxから！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "The Children’s Placeの衣類クリアランスセール | ウォルマートで$2.xxから！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "cb6f23cde30e",
@@ -2200,13 +2353,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "HomeDepot.comで電動工具が最大65%オフ＋送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Home Depot",
-    "item": "",
+    "item": "HomeDepot.comで電動工具が最大65%オフ＋送料無料",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e7ff3ab62eac",
@@ -2232,13 +2387,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-11-28",
+   "ja": "本日限り！Driven Toys、Tonka Toysなどが40%オフ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "本日限り！Driven Toys、Tonka Toysなどが40%オフ！",
     "when": "11/28(土)まで",
     "cond": ""
-   },
-   "date": "2026-11-28"
+   }
   },
   {
    "id": "622f8d73bdb3",
@@ -2264,13 +2421,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "アディダス メンズ Lite Racer Adapt 7.0スニーカーがAmazonでたったの$21（通常価格$70）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "アディダス メンズ Lite Racer Adapt 7.0スニーカーがAmazonでたったの$21（通常価格$70）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ff35fa58d744",
@@ -2296,13 +2455,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreensでキャンバスフォト16×20プリントがわずか22.50ドル＋店頭受け取りが無料！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreensでキャンバスフォト16×20プリントがわずか22.50ドル＋店頭受け取りが無料！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "11e2168787c7",
@@ -2328,13 +2489,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*大人気* PicassoTiles 101ピース マグネットタイルセットがたったの$24.64、その他多数！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "*大人気* PicassoTiles 101ピース マグネットタイルセットがたったの$24.64、その他多数！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "83a022b3de02",
@@ -2360,13 +2523,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonプライム会員なら、ウェアラブルブランケットパーカーが送料込みで16ドルから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonプライム会員なら、ウェアラブルブランケットパーカーが送料込みで16ドルから",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "144cdcb2b869",
@@ -2392,13 +2557,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ワイヤレス・ジェリーブラがAmazonでわずか$9.99（カップサイズ別で30種類以上あり）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ワイヤレス・ジェリーブラがAmazonでわずか$9.99（カップサイズ別で30種類以上あり）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "624163e9bdd7",
@@ -2424,12 +2591,49 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "キヤノンPIXMAオールインワンワイヤレスインクジェットプリンターがたったの29ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "キヤノンPIXMAオールインワンワイヤレスインクジェットプリンターがたったの29ドル！",
+    "when": "",
+    "cond": ""
+   }
+  },
+  {
+   "id": "d621aad0e153",
+   "title": "Fresh Step Advanced Simply Unscented Cat Litter, 18.5 lb just $7.35 shipped!",
+   "link": "https://moneysavingmom.com/hot-fresh-step-cat-litter-deals/",
+   "source": "Money Saving Mom",
+   "posted": "2026-11-28T14:00Z",
+   "firstSeen": "2026-11-29T03:21Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/05/Screenshot-2026-06-26-at-7.16.53-AM-630x526.jpg",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "フレッシュステップ アドバンスド シンプリー 無香料猫用トイレ砂、18.5ポンドが送料込みでわずか7.35ドル！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "フレッシュステップ アドバンスド シンプリー 無香料猫用トイレ砂、18.5ポンドが送料込みでわずか7.35ドル！",
     "when": "",
     "cond": ""
    },
+   "dup": "0a563e404293",
    "date": null
   },
   {
@@ -2456,13 +2660,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Jansport、Osprey、Cotopaxiのバッグが最大60%オフ＋プライム会員は送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Jansport、Osprey、Cotopaxiのバッグが最大60%オフ＋プライム会員は送料無料",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "4bfd3f5bcd36",
@@ -2488,13 +2694,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Touchlandハンドサニタイザー3本セットがAmazonで送料込み19.95ドル（クリスマスプレゼントに最適！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Touchlandハンドサニタイザー3本セットがAmazonで送料込み19.95ドル（クリスマスプレゼントに最適！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e9e49d56b41c",
@@ -2520,13 +2728,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "イニシャル付きトートバッグ3点セットが、Amazonプライムで送料込みわずか$12.99（通常価格$36）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "イニシャル付きトートバッグ3点セットが、Amazonプライムで送料込みわずか$12.99（通常価格$36）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "eeff2afde456",
@@ -2552,13 +2762,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ご家庭でアイスクリームを作りましょう！高評価のWhynterアイスクリームメーカーがAmazonで110ドル以上オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ご家庭でアイスクリームを作りましょう！高評価のWhynterアイスクリームメーカーがAmazonで110ドル以上オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "bf077963b576",
@@ -2584,13 +2796,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "シャワー用アロマスティック8個セットがAmazonでわずか$2.xx（通常価格$10）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "シャワー用アロマスティック8個セットがAmazonでわずか$2.xx（通常価格$10）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "8abc03812a25"
   },
   {
@@ -20323,8 +20537,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "041c6e4a2a73"
+   "date": null
   },
   {
    "id": "89489e09a98f",
@@ -58068,74 +58281,6 @@
    "sum": {
     "store": "Lowe's",
     "item": "アーマーオール・トータルカーケアキットがロウズでたったの$10（通常価格$20）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "f866b12f8eb5",
-   "title": "Steam Mop Cleaner Just $29.99 Shipped on Amazon (Reg. $70)",
-   "link": "https://hip2save.com/deals/amazon-steam-mop-cleaner/",
-   "source": "Hip2Save",
-   "posted": "2026-11-14T03:20Z",
-   "firstSeen": "2026-11-14T22:27Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/steam-mop.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 57,
-   "price": 29.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "スチームモップクリーナーがAmazonで送料込みわずか$29.99（通常価格$70）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "スチームモップクリーナーがAmazonで送料込みわずか$29.99（通常価格$70）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "ac8e34abe677",
-   "title": "MAREE Under Eye Balm Just $7.98 Shipped on Amazon (Reg. $20)",
-   "link": "https://hip2save.com/deals/amazon-maree-under-eye-balm/",
-   "source": "Hip2Save",
-   "posted": "2026-11-14T02:30Z",
-   "firstSeen": "2026-11-15T02:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/under-eye-balm.png?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 60,
-   "price": 7.98,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "MAREEアンダーアイバームがAmazonで送料込み7.98ドル（通常価格20ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "MAREEアンダーアイバームがAmazonで送料込み7.98ドル（通常価格20ドル）",
     "when": "",
     "cond": ""
    }
