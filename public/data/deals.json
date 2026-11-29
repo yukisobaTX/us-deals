@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T03:58Z",
- "count": 1717,
+ "updated": "2026-11-29T10:28Z",
+ "count": 1704,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 0
+   "added": 2
   },
   "h2s-free": {
    "read": 100,
@@ -55,16 +55,84 @@
    "added": 0
   },
   "ja": {
-   "gemini": 9,
+   "gemini": 0,
    "geminiEvent": 0,
-   "mymemory": 25,
-   "geminiToday": 10,
+   "mymemory": 24,
+   "geminiToday": 2,
    "model": "gemini-flash-latest",
    "geminiError": "HTTP Error 503: Service Unavailable {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "f4632c4295be",
+   "title": "Last Day to Turn Your Favorite Photos Into Gifts for Just $4.50 Each at Walgreens!",
+   "link": "https://hip2save.com/deals/walgreens-photo-tilepix/",
+   "source": "Hip2Save",
+   "posted": "2026-11-29T09:55Z",
+   "firstSeen": "2026-11-29T10:28Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/Walgreens-Tilepix-2.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Walgreens"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Walgreensでお気に入りの写真をギフトに変えられる最終日です。1枚あたりわずか4.50ドル！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walgreens",
+    "item": "Walgreensでお気に入りの写真をギフトに変えられる最終日です。1枚あたりわずか4.50ドル！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "ca2517646e52",
+   "title": "Limited Edition Rudolph Red Creme Oreos Just $3.57 Shipped on Amazon",
+   "link": "https://hip2save.com/deals/limited-edition-oreos/",
+   "source": "Hip2Save",
+   "posted": "2026-11-29T09:43Z",
+   "firstSeen": "2026-11-29T10:28Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/rudolph-oreos.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "限定版ルドルフ・レッドクリーム・オレオがAmazonで送料込みわずか$3.57",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "限定版ルドルフ・レッドクリーム・オレオがAmazonで送料込みわずか$3.57",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "e16e5edcb194",
    "title": "Shop JCPenney Black Friday Deals Now | $2.99 Towels, $19.99 Comforters & Boots, & More!",
@@ -166,41 +234,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "3631647ecff7",
-   "title": "Get 250 Loads of Nontoxic Laundry Wash for $39 (+ FREE Wrinkle Release!)",
-   "link": "https://moneysavingmom.com/get-250-loads-of-nontoxic-laundry-wash-for-39-free-wrinkle-release/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-29T00:25Z",
-   "firstSeen": "2026-11-29T03:21Z",
-   "expires": "2026-11-28",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/IMG_3323-480x640-1.jpg",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "item": "洗剤250回分 $39＋無料品",
-    "when": "2026-11-28",
-    "what": "洗剤セット",
-    "where": "オンライン"
-   },
-   "ja": "洗剤250回分 $39＋無料品",
-   "jaVia": "gemini",
-   "date": "2026-11-28"
   },
   {
    "id": "80e0de6b3202",
@@ -650,40 +683,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "67695036d436",
-   "title": "Ends TODAY! Ulta Sweet and Shimmer Holiday Products 5 For $4.xx!",
-   "link": "https://thefreebieguy.com/ulta-sweet-shimmer-beauty-sale/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-28T20:27Z",
-   "firstSeen": "2026-11-28T20:57Z",
-   "expires": "2026-11-28",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/ulta-sweet-and-shimmer-840x630.png",
-   "hot": false,
-   "stores": [
-    "Ulta"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "本日終了！ウルタのスイートでキラキラなホリデー製品が5点で$4.xx！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Ulta",
-    "item": "本日終了！ウルタのスイートでキラキラなホリデー製品が5点で$4.xx！",
-    "when": "11/28(土)まで",
-    "cond": ""
-   },
-   "date": "2026-11-28"
   },
   {
    "id": "7bc154610608",
@@ -2055,44 +2054,6 @@
    }
   },
   {
-   "id": "9a1f017066c8",
-   "title": "Sol de Janeiro Gift Sets AND a Bonus Free Item as low as $19.38 shipped, plus more!",
-   "link": "https://moneysavingmom.com/sol-de-janeiro-sale-hair-body-perfume-mist-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-28T15:00Z",
-   "firstSeen": "2026-11-29T03:21Z",
-   "expires": "2026-11-28",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/06/Screenshot-2026-06-25-at-8.28.50-AM-630x629.jpg",
-   "hot": true,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Sol de Janeiro",
-    "item": "ギフトセット＋無料特典",
-    "when": "2026-11-28",
-    "what": "ギフトセット",
-    "where": "オンライン"
-   },
-   "ja": "ギフトセット＋無料特典",
-   "jaVia": "gemini",
-   "date": "2026-11-28"
-  },
-  {
    "id": "b6dbf66e0ed5",
    "title": "Bow Gold Necklace only $4.99 {Stocking Stuffer Idea!}",
    "link": "https://moneysavingmom.com/bow-gold-necklace-cute-stocking-stuffer-idea/",
@@ -2127,40 +2088,6 @@
    }
   },
   {
-   "id": "77d49c73548b",
-   "title": "Nike Men’s 6-Pack Crew Socks just $15.60, plus more {Today Only!}",
-   "link": "https://moneysavingmom.com/nike-crew-socks-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-28T14:50Z",
-   "firstSeen": "2026-11-28T20:57Z",
-   "expires": "2026-11-28",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/11/Nike-Everyday-Cushioned-Training-Crew-Socks.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-11-28",
-   "ja": "ナイキ メンズ クルーソックス6足セットがわずか$15.60、その他もお得に{本日限り！】",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "ナイキ メンズ クルーソックス6足セットがわずか$15.60、その他もお得に{本日限り！】",
-    "when": "11/28(土)まで",
-    "cond": ""
-   }
-  },
-  {
    "id": "be6276b383ba",
    "title": "Up to 50% Off Sephora at Kohl’s | Prices From $3.xx!",
    "link": "https://thefreebieguy.com/sephora-kohls-clearance/",
@@ -2191,40 +2118,6 @@
     "store": "Kohl's",
     "item": "Kohl'sのSephoraが最大50%オフ | 価格は$3.xxから！",
     "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "d409a301c9e8",
-   "title": "Sonoma Goods For Life Bath Towels just $4.79 at Kohl’s! Today Only!",
-   "link": "https://moneysavingmom.com/sonoma-goods-for-life-quick-dry-ribbed-bath-towels-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-28T14:45Z",
-   "firstSeen": "2026-11-28T20:57Z",
-   "expires": "2026-11-28",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/11/Sonoma-Goods-For-Life-Quick-Dry-Ribbed-Bath-Sheets-.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-11-28",
-   "ja": "Sonoma Goods For LifeのバスタオルがKohl'sでたったの$4.79！本日限り！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "Sonoma Goods For LifeのバスタオルがKohl'sでたったの$4.79！本日限り！",
-    "when": "11/28(土)まで",
     "cond": ""
    }
   },
@@ -2365,40 +2258,6 @@
     "store": "Home Depot",
     "item": "HomeDepot.comで電動工具が最大65%オフ＋送料無料",
     "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "e7ff3ab62eac",
-   "title": "Today Only! 40% off Driven Toys, Tonka Toys, and more!",
-   "link": "https://moneysavingmom.com/today-only-40-off-driven-toys-tonka-toys-and-more/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-28T14:19Z",
-   "firstSeen": "2026-11-28T20:57Z",
-   "expires": "2026-11-28",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/Toys-1-630x564.jpg",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-11-28",
-   "ja": "本日限り！Driven Toys、Tonka Toysなどが40%オフ！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "本日限り！Driven Toys、Tonka Toysなどが40%オフ！",
-    "when": "11/28(土)まで",
     "cond": ""
    }
   },
@@ -2913,44 +2772,6 @@
    }
   },
   {
-   "id": "aa5f836c3854",
-   "title": "Free Holiday Events at IKEA on November 28th | Free Bag Charm, Cookie Decorating & More",
-   "link": "https://thefreebieguy.com/free-events-at-ikea/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-28T13:06Z",
-   "firstSeen": "2026-11-28T20:57Z",
-   "expires": "2026-11-28",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/IKEA-Event-840x630.png",
-   "hot": true,
-   "stores": [
-    "IKEA"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-11-28"
-   },
-   "sum": {
-    "store": "IKEA",
-    "item": "バッグチャーム、クッキー装飾等",
-    "when": "11/28",
-    "what": "無料ホリデー体験",
-    "where": "IKEA"
-   },
-   "ja": "バッグチャーム、クッキー装飾等",
-   "jaVia": "gemini",
-   "date": "2026-11-28"
-  },
-  {
    "id": "550cac08d36b",
    "title": "Win up to $100 in the World Market Golden Santa Scavenger Hunt",
    "link": "https://thefreebieguy.com/world-market-scavenger-hunt/",
@@ -3115,40 +2936,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "f962530fc32a",
-   "title": "40% off Picasso Magnetic Tiles & Building Sets on Target.com (Today Only!)",
-   "link": "https://hip2save.com/deals/target-daily-deals/",
-   "source": "Hip2Save",
-   "posted": "2026-11-28T12:26Z",
-   "firstSeen": "2026-11-28T20:57Z",
-   "expires": "2026-11-28",
-   "thumb": "https://hip2save.com/wp-content/uploads/2024/03/Picasso-Tiles-60-Piece-Magnetic-Building-Tiles-Set.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-11-28",
-   "ja": "Target.comでピカソのマグネットタイルとビルディングセットが40%オフ（本日限り！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "Target.comでピカソのマグネットタイルとビルディングセットが40%オフ（本日限り！）",
-    "when": "11/28(土)まで",
-    "cond": ""
-   }
   },
   {
    "id": "8c93589be03f",
@@ -12556,44 +12343,6 @@
    }
   },
   {
-   "id": "4cb62efa0395",
-   "title": "Shop IKEA Black Friday Sale NOW + Score FREE Bag Charms on 11/28",
-   "link": "https://hip2save.com/deals/ikea-holiday-event/",
-   "source": "Hip2Save",
-   "posted": "2026-11-26T14:23Z",
-   "firstSeen": "2026-11-27T02:52Z",
-   "expires": "2026-11-28",
-   "thumb": "https://hip2save.com/wp-content/uploads/2022/02/ikea-carts-and-bags.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "IKEA"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-11-28"
-   },
-   "sum": {
-    "store": "IKEA",
-    "item": "IKEA のBFセール＋11/28にバッグチャーム無料",
-    "when": "11/28(土)",
-    "what": "無料チャーム",
-    "where": "IKEA"
-   },
-   "ja": "IKEA のBFセール＋11/28にバッグチャーム無料",
-   "jaVia": "claude",
-   "date": "2026-11-28"
-  },
-  {
    "id": "1e286e9ee4f6",
    "title": "Serta 2-Pack Gel Memory Foam Mini Cushion Pillow Set Only $11 at Kohl’s (Reg $50)",
    "link": "https://thefreebieguy.com/sertapedic-pillows/",
@@ -12891,13 +12640,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "チームのお気に入り、ピンクスタッフトイレクリーナーペーストがAmazonで送料込みでわずか2ドル（本当に効果があります！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "チームのお気に入り、ピンクスタッフトイレクリーナーペーストがAmazonで送料込みでわずか2ドル（本当に効果があります！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e143d684722d",
@@ -12923,13 +12674,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "コールズのキッズ用枕バディ＆ブランケットセットがわずか$11.99（通常価格$35）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "コールズのキッズ用枕バディ＆ブランケットセットがわずか$11.99（通常価格$35）",
     "when": "",
     "cond": "子ども向け"
-   },
-   "date": null
+   }
   },
   {
    "id": "f886ee4f7e37",
@@ -12955,13 +12708,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "14ドルのWalgreensの庭用サインが、最高のカスタムウォールアートになります！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "14ドルのWalgreensの庭用サインが、最高のカスタムウォールアートになります！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c9d15eeea995",
@@ -12987,13 +12742,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kohl'sのBig Oneベッド用枕が2.39ドルから、店舗での受け取りが無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Kohl'sのBig Oneベッド用枕が2.39ドルから、店舗での受け取りが無料",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6c07949d89a5",
@@ -13019,13 +12776,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "コストコ会員特典の希少な割引＋45ドル分のコストコショップカードを無料でプレゼント！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Costco",
-    "item": "",
+    "item": "コストコ会員特典の希少な割引＋45ドル分のコストコショップカードを無料でプレゼント！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "43b75c4a1585",
@@ -13083,13 +12842,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "1500W PTCセラミック式暖房機がWalmart.comで送料込みわずか$39.99",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "1500W PTCセラミック式暖房機がWalmart.comで送料込みわずか$39.99",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5f75ee1c28ff",
@@ -13115,13 +12876,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "新登場のグルテンフリー・ゴールドフィッシュ・クラッカーがWalmart.comで販売中",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "新登場のグルテンフリー・ゴールドフィッシュ・クラッカーがWalmart.comで販売中",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c7d0a7b99ea5",
@@ -13147,13 +12910,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreens カスタムフォトパズル（記念品ボックス付き）がたったの$12（通常価格 35ドル）| 楽しいギフトのアイデア！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreens カスタムフォトパズル（記念品ボックス付き）がたったの$12（通常価格 35ドル）| 楽しいギフトのアイデア！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e4585d7c2aef",
@@ -16860,13 +16625,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "LEDディスプレイ付き充電式ハンドウォーマー（2個パック）が送料込みでわずか$6.99（通常価格$20！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "LEDディスプレイ付き充電式ハンドウォーマー（2個パック）が送料込みでわずか$6.99（通常価格$20！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "7954f723befe",
@@ -16892,13 +16659,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "買い置きしましょう！Amazonの食料品、中力粉2ポンド入り袋がわずか92セント！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "買い置きしましょう！Amazonの食料品、中力粉2ポンド入り袋がわずか92セント！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4d4a287e1eb3",
@@ -16961,13 +16730,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "スタッフィングミックスのターキーフレーバーがAmazonでたったの0.70ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "スタッフィングミックスのターキーフレーバーがAmazonでたったの0.70ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e8d8fed6a016",
@@ -16993,13 +16764,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "昨日のお買い得なAmazonセール品を今でも購入できます",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "昨日のお買い得なAmazonセール品を今でも購入できます",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9d4cf45dd350",
@@ -18578,92 +18351,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "74f8cf90347a",
-   "title": "The Farmers' Market in Brazos County",
-   "link": "https://www.destinationbryan.com/events/the-farmers-market-in-brazos-county/",
-   "source": "Destination Bryan",
-   "posted": "2026-11-24T23:32Z",
-   "firstSeen": "2026-11-24T23:32Z",
-   "expires": "2026-11-28",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-11-28",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Market"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Midtown Park",
-    "item": "毎週土曜のブラゾス郡ファーマーズマーケット",
-    "when": "11/28(土)・毎週土曜",
-    "cond": "屋外",
-    "what": "ファーマーズ市",
-    "where": "Midtown Park"
-   },
-   "ja": "毎週土曜のブラゾス郡ファーマーズマーケット",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-11-28",
-   "freebie": null
-  },
-  {
-   "id": "32d4aceeb0f9",
-   "title": "Community Yoga at Lake Walk",
-   "link": "https://www.destinationbryan.com/events/yoga-at-lake-walk/",
-   "source": "Destination Bryan",
-   "posted": "2026-11-24T23:32Z",
-   "firstSeen": "2026-11-24T23:32Z",
-   "expires": "2026-11-28",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-11-28",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Outdoors"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Lake Walk",
-    "item": "Lake Walk のコミュニティヨガ",
-    "when": "11/28(土)",
-    "cond": "屋外",
-    "what": "屋外ヨガ",
-    "where": "Lake Walk"
-   },
-   "ja": "Lake Walk のコミュニティヨガ",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "スポーツ"
-   ],
-   "family": true,
-   "date": "2026-11-28",
-   "freebie": null
   },
   {
    "id": "fadc4d000f54",
@@ -38246,40 +37933,6 @@
    "dup": "1174a363e889"
   },
   {
-   "id": "e66dc6013496",
-   "title": "CVS Weekly Ad Preview (11/22/26 – 11/28/26) | We’ve Circled Our Faves!",
-   "link": "https://hip2save.com/deals/cvs-weekly-ad/",
-   "source": "Hip2Save",
-   "posted": "2026-11-20T11:00Z",
-   "firstSeen": "2026-11-20T12:57Z",
-   "expires": "2026-11-28",
-   "thumb": "https://hip2save.com/wp-content/uploads/2020/07/CVS-Basket-Grocery.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "CVS"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "CVS週間チラシプレビュー（2026年11月22日～11月28日）| お得な商品をピックアップしました！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "CVS",
-    "item": "CVS週間チラシプレビュー（2026年11月22日～11月28日）| お得な商品をピックアップしました！",
-    "when": "11/28(土)まで",
-    "cond": ""
-   },
-   "date": "2026-11-28"
-  },
-  {
    "id": "b4cdda57d504",
    "title": "Amazon Saltine Crackers Just $1.51 Shipped",
    "link": "https://hip2save.com/deals/saltine-crackers/",
@@ -43340,41 +42993,6 @@
    }
   },
   {
-   "id": "dd0173294b2e",
-   "title": "Target Black Friday Weekly Ad Preview (11/22/26 – 11/28/26) | We’ve Circled Our Faves!",
-   "link": "https://hip2save.com/deals/target-weekly-ad/",
-   "source": "Hip2Save",
-   "posted": "2026-11-19T11:30Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": "2026-11-28",
-   "thumb": "https://hip2save.com/wp-content/uploads/2020/07/Target-carts.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": true,
-   "freebie": null,
-   "sum": {
-    "store": "Target",
-    "item": "BF週刊広告のプレビュー",
-    "when": "11/22〜11/28",
-    "what": "広告プレビュー",
-    "where": "Target"
-   },
-   "ja": "BF週刊広告のプレビュー",
-   "jaVia": "gemini",
-   "date": "2026-11-22"
-  },
-  {
    "id": "aaac7ad6c485",
    "title": "Laifen SE Lite Hair Dryer Only $69.xx Shipped on Amazon (Reg. $120)",
    "link": "https://thefreebieguy.com/laifen-blow-dryer/",
@@ -44670,45 +44288,6 @@
     "item": "ジミー・ジョーンズが『クリスマス・ストーリー』にインスパイアされた新しいクリスマス・バケーション・フィースト・ミールを発表。ジェリー・オブ・ザ・マンス・クラブサンドイッチ、スタッフィング風味のジミーチップスなどを提供",
     "when": "",
     "cond": ""
-   }
-  },
-  {
-   "id": "271442c8fb9f",
-   "title": "Target.com: Buy $100 Apple Giftcard & Get $15 Target Giftcard Bonus (11/22 – 11/28)",
-   "link": "https://www.doctorofcredit.com/target-com-buy-100-apple-giftcard-get-15-target-giftcard-bonus-11-22-11-28/",
-   "source": "Doctor of Credit",
-   "posted": "2026-11-18T20:11Z",
-   "firstSeen": "2026-11-18T21:59Z",
-   "expires": "2026-11-28",
-   "thumb": null,
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "gc"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "gift": {
-    "grocery": false
-   },
-   "date": "2026-11-22",
-   "ja": "Apple $100GC購入で Target GC $15",
-   "jaVia": "claude",
-   "sum": {
-    "store": "Target.com",
-    "item": "Apple $100GC購入で Target GC $15",
-    "when": "11/22〜11/28",
-    "cond": "オンライン",
-    "what": "$100で$15還元",
-    "where": "Target.com"
    }
   },
   {
@@ -58188,45 +57767,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "be60e741c12b",
-   "title": "FREE Lingonberry Lane Holiday Event at IKEA on November 28th!",
-   "link": "https://moneysavingmom.com/free-lingonberry-lane-holiday-event-at-ikea-on-november-28th/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-14T13:37Z",
-   "firstSeen": "2026-11-14T18:07Z",
-   "expires": "2026-11-28",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/Screenshot-2026-11-10-at-9.57.58-AM.png",
-   "hot": true,
-   "stores": [
-    "IKEA"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-11-28"
-   },
-   "ja": "ホリデーイベント開催",
-   "jaVia": "gemini",
-   "sum": {
-    "store": "IKEA",
-    "item": "ホリデーイベント開催",
-    "when": "11/28",
-    "cond": "",
-    "what": "無料イベント",
-    "where": "IKEA"
-   },
-   "date": "2026-11-28"
   },
   {
    "id": "fbf67cb8cf3b",
