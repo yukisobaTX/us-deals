@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T03:46Z",
+ "updated": "2026-11-30T04:32Z",
  "count": 1728,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 2
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
@@ -12,7 +12,7 @@
   },
   "doc": {
    "read": 15,
-   "added": 2
+   "added": 0
   },
   "ffp": {
    "read": 20,
@@ -20,7 +20,7 @@
   },
   "msm": {
    "read": 75,
-   "added": 4
+   "added": 3
   },
   "tfg": {
    "read": 40,
@@ -28,7 +28,7 @@
   },
   "mws": {
    "read": 20,
-   "added": 1
+   "added": 2
   },
   "wtaw": {
    "read": 20,
@@ -55,11 +55,12 @@
    "added": 0
   },
   "ja": {
-   "gemini": 16,
-   "geminiEvent": 1,
-   "mymemory": 25,
-   "geminiToday": 8,
-   "model": "gemini-flash-latest"
+   "gemini": 0,
+   "geminiEvent": 0,
+   "mymemory": 24,
+   "geminiToday": 10,
+   "model": "gemini-flash-latest",
+   "geminiError": "HTTP Error 429: Too Many Requests {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai"
   }
  },
  "errors": [],
@@ -211,7 +212,7 @@
    "source": "The Freebie Guy",
    "posted": "2026-11-30T01:26Z",
    "firstSeen": "2026-11-30T01:27Z",
-   "expires": null,
+   "expires": "2026-11-30",
    "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/kendall-with-a-kohls-box-840x630.jpg",
    "hot": false,
    "stores": [
@@ -238,7 +239,7 @@
     "what": "割引と還元",
     "where": "Kohl's"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "d1ada26a9364",
@@ -564,7 +565,7 @@
    "source": "Hip2Save",
    "posted": "2026-11-29T21:40Z",
    "firstSeen": "2026-11-30T01:27Z",
-   "expires": null,
+   "expires": "2026-11-30",
    "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Gap-Factory-Sweatshirts.jpg?resize=306,182",
    "hot": true,
    "stores": [],
@@ -589,7 +590,7 @@
     "what": "サイバー月曜",
     "where": "GAP Factory"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "1cb7e6bf2fe4",
@@ -667,7 +668,7 @@
    "source": "Hip2Save",
    "posted": "2026-11-29T21:08Z",
    "firstSeen": "2026-11-30T01:27Z",
-   "expires": null,
+   "expires": "2026-11-30",
    "thumb": "https://hip2save.com/wp-content/uploads/2026/11/ellie-peptide-bag-.png?resize=306,182",
    "hot": true,
    "stores": [],
@@ -692,7 +693,7 @@
     "what": "無料ペプチド",
     "where": "EllieMD"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "0f6457f1bdca",
@@ -767,7 +768,7 @@
    "source": "Hip2Save",
    "posted": "2026-11-29T20:45Z",
    "firstSeen": "2026-11-30T01:27Z",
-   "expires": null,
+   "expires": "2026-11-30",
    "thumb": "https://hip2save.com/wp-content/uploads/2026/11/fanatics-clothing.jpg?resize=306,182",
    "hot": true,
    "stores": [],
@@ -792,7 +793,7 @@
     "what": "75%OFF",
     "where": "Fanatics"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "d9722e0138f9",
@@ -801,7 +802,7 @@
    "source": "The Freebie Guy",
    "posted": "2026-11-29T20:29Z",
    "firstSeen": "2026-11-30T01:27Z",
-   "expires": null,
+   "expires": "2026-11-29",
    "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Adidas-cyber-Monday_20261129_152141_0000-840x630.png",
    "hot": false,
    "stores": [],
@@ -826,7 +827,7 @@
     "what": "追加40%OFF",
     "where": "Adidas"
    },
-   "date": null,
+   "date": "2026-11-29",
    "dup": "97f315f83f14"
   },
   {
@@ -904,7 +905,7 @@
    "source": "Hip2Save",
    "posted": "2026-11-29T20:05Z",
    "firstSeen": "2026-11-30T01:27Z",
-   "expires": null,
+   "expires": "2026-11-29",
    "thumb": "https://hip2save.com/wp-content/uploads/2024/04/adidas-shoe-box.jpg?resize=306,182",
    "hot": false,
    "stores": [],
@@ -929,7 +930,7 @@
     "what": "追加40%OFF",
     "where": "Adidas"
    },
-   "date": null
+   "date": "2026-11-29"
   },
   {
    "id": "51f7730fdd41",
@@ -2930,13 +2931,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ディフューザー＆アロマセラピー用エッセンシャルオイル12種セットがAmazonでわずか$6.xx（通常価格$17）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ディフューザー＆アロマセラピー用エッセンシャルオイル12種セットがAmazonでわずか$6.xx（通常価格$17）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6fc51b598cd5",
@@ -2962,13 +2965,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "BIC Soleil 4 Escapeカミソリ4本セットがAmazonでたったの$1.xx",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "BIC Soleil 4 Escapeカミソリ4本セットがAmazonでたったの$1.xx",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "bc9c2596d838",
@@ -3032,13 +3037,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ChapStickリップバーム4個セットがAmazonで送料込みわずか$3.80（クリスマスプレゼントに最適！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ChapStickリップバーム4個セットがAmazonで送料込みわずか$3.80（クリスマスプレゼントに最適！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "bf1f3e8c1d02",
@@ -3062,13 +3069,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Sleep Numberのアジャスタブルピローを1個買うと1個無料＋送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "Sleep Numberのアジャスタブルピローを1個買うと1個無料＋送料無料",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "eb260906f626",
@@ -3094,13 +3103,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "BIC Soleilカミソリ4本セットがAmazonで送料込みわずか$1.90（旅行に最適！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "BIC Soleilカミソリ4本セットがAmazonで送料込みわずか$1.90（旅行に最適！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3be2778f4a7e",
@@ -3126,13 +3137,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ナーズ・ジューシー・グミ・クラスター2袋がAmazonでたったの$5.98（クリスマスプレゼント）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ナーズ・ジューシー・グミ・クラスター2袋がAmazonでたったの$5.98（クリスマスプレゼント）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "40a2c38ba343"
   },
   {
@@ -3159,13 +3172,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Apple AirPods Max 2ワイヤレスオーバーイヤーヘッドホンがAmazonでわずか399ドル（通常価格550ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Apple AirPods Max 2ワイヤレスオーバーイヤーヘッドホンがAmazonでわずか399ドル（通常価格550ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ccdac4655837",
@@ -3226,13 +3241,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "話題のバタースクイーズがAmazonで50%オフ – クリスマスプレゼントに最適",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "話題のバタースクイーズがAmazonで50%オフ – クリスマスプレゼントに最適",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "fb0dc2adff4d",
@@ -3258,13 +3275,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "香り付きマシュマロスクイーズがAmazonでたったの$8.49（クリスマスプレゼントのアイデア！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "香り付きマシュマロスクイーズがAmazonでたったの$8.49（クリスマスプレゼントのアイデア！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f962530fc32a",
@@ -3290,13 +3309,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-11-29",
+   "ja": "ターゲットでディズニー・プリンセスとアナと雪の女王のおもちゃが40%オフ（本日限り！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ターゲットでディズニー・プリンセスとアナと雪の女王のおもちゃが40%オフ（本日限り！）",
     "when": "11/29(日)まで",
     "cond": ""
-   },
-   "date": "2026-11-29"
+   }
   },
   {
    "id": "f4632c4295be",
@@ -3361,6 +3382,38 @@
    "sum": {
     "store": "Amazon",
     "item": "限定版ルドルフ・レッドクリーム・オレオがAmazonで送料込みわずか$3.57",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "f86c7f6737e9",
+   "title": "White House Black Cyber Monday Sale",
+   "link": "https://momswhosave.com/white-house-black-market-sale/",
+   "source": "Moms Who Save",
+   "posted": "2026-11-29T05:30Z",
+   "firstSeen": "2026-11-30T04:32Z",
+   "expires": null,
+   "thumb": "https://momswhosave.com/wp-content/uploads/2020/01/white-house-black-market.png",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": "cyber-monday",
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ホワイトハウス・ブラック・サイバーマンデーセール",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "ホワイトハウス・ブラック・サイバーマンデーセール",
     "when": "",
     "cond": ""
    },
@@ -3466,41 +3519,6 @@
     "when": "",
     "cond": ""
    },
-   "date": null
-  },
-  {
-   "id": "3631647ecff7",
-   "title": "Get 250 Loads of Nontoxic Laundry Wash for $39 (+ FREE Wrinkle Release!)",
-   "link": "https://moneysavingmom.com/get-250-loads-of-nontoxic-laundry-wash-for-39-free-wrinkle-release/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-29T00:25Z",
-   "firstSeen": "2026-11-30T03:46Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/IMG_3323-480x640-1.jpg",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "item": "$39で250回分＋無料品",
-    "when": "2026-11-28",
-    "what": "洗剤セット",
-    "where": "オンライン"
-   },
-   "ja": "$39で250回分＋無料品",
-   "jaVia": "gemini",
    "date": null
   },
   {
@@ -5322,45 +5340,6 @@
    }
   },
   {
-   "id": "9a1f017066c8",
-   "title": "Sol de Janeiro Gift Sets AND a Bonus Free Item as low as $19.38 shipped, plus more!",
-   "link": "https://moneysavingmom.com/sol-de-janeiro-sale-hair-body-perfume-mist-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-28T15:00Z",
-   "firstSeen": "2026-11-30T03:46Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/06/Screenshot-2026-06-25-at-8.28.50-AM-630x629.jpg",
-   "hot": true,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Sol de Janeiro",
-    "item": "ギフトセット＋おまけ",
-    "when": "2026-11-28",
-    "cond": "$19.38から",
-    "what": "ギフトセット",
-    "where": "Sol de Janeiro"
-   },
-   "ja": "ギフトセット＋おまけ",
-   "jaVia": "gemini",
-   "date": null
-  },
-  {
    "id": "b6dbf66e0ed5",
    "title": "Bow Gold Necklace only $4.99 {Stocking Stuffer Idea!}",
    "link": "https://moneysavingmom.com/bow-gold-necklace-cute-stocking-stuffer-idea/",
@@ -5461,6 +5440,43 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "e4e0b54a9f81",
+   "title": "WOW! Audible 3-Month Subscription only $0.99/month + FREE $20 Credit!",
+   "link": "https://moneysavingmom.com/audible-discount-and-deals/",
+   "source": "Money Saving Mom",
+   "posted": "2026-11-28T14:34Z",
+   "firstSeen": "2026-11-30T04:32Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2023/07/Screenshot-2024-10-11-at-9.28.44 PM-630x418.jpg",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "ja": "すごい！Audibleの3か月サブスクリプションが月額わずか0.99ドル＋20ドルのクレジットが無料！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "すごい！Audibleの3か月サブスクリプションが月額わずか0.99ドル＋20ドルのクレジットが無料！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "078cc944c381",
