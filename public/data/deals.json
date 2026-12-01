@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01T02:13Z",
- "count": 1765,
+ "updated": "2026-12-01T11:16Z",
+ "count": 1732,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 55
+   "added": 6
   },
   "h2s-free": {
    "read": 100,
@@ -12,31 +12,31 @@
   },
   "doc": {
    "read": 15,
-   "added": 2
+   "added": 0
   },
   "ffp": {
    "read": 20,
-   "added": 5
+   "added": 3
   },
   "msm": {
    "read": 75,
-   "added": 28
+   "added": 1
   },
   "tfg": {
    "read": 40,
-   "added": 29
+   "added": 1
   },
   "mws": {
    "read": 20,
-   "added": 3
+   "added": 1
   },
   "wtaw": {
    "read": 20,
-   "added": 1
+   "added": 0
   },
   "cstx": {
    "read": 5,
-   "added": 1
+   "added": 0
   },
   "bcslib": {
    "read": 0,
@@ -55,24 +55,128 @@
    "added": 0
   },
   "ja": {
-   "gemini": 25,
-   "geminiEvent": 0,
+   "gemini": 21,
+   "geminiEvent": 1,
    "mymemory": 25,
-   "geminiToday": 4,
+   "geminiToday": 2,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
   {
-   "id": "1b4ebf8224f3",
-   "title": "*RARE* 30% Off Quince Cyber Monday + Free Shipping | Boxy Tee Just $12.50 Shipped",
-   "link": "https://hip2save.com/deals/quince-cyber-monday/",
+   "id": "c4f10c93f49c",
+   "title": "FREE Santa Photos, LEGO Builds, and Cookies + More of the Best December Sales & Freebies",
+   "link": "https://hip2save.com/deals/december-sales/",
    "source": "Hip2Save",
-   "posted": "2026-12-01T02:10Z",
-   "firstSeen": "2026-12-01T02:13Z",
+   "posted": "2026-12-01T03:32Z",
+   "firstSeen": "2026-12-01T11:16Z",
    "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2024/11/Collin-quince-tee.png?resize=306,182",
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Gingerbread-LEGO.jpg?resize=306,182",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "item": "サンタ写真、レゴ、クッキー他",
+    "when": "12月",
+    "what": "無料写真やレゴ",
+    "where": "各種店舗"
+   },
+   "ja": "サンタ写真、レゴ、クッキー他",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
+   "id": "0179a9b4b073",
+   "title": "Collin Paid WAY MORE for This Walking Pad… Now It’s $135 Off + FREE Mat!",
+   "link": "https://hip2save.com/deals/walking-pad-x/",
+   "source": "Hip2Save",
+   "posted": "2026-12-01T03:30Z",
+   "firstSeen": "2026-12-01T11:16Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/close-up-walking-pad.-png.png?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "WalkingPad",
+    "item": "ウォーキングパッド$135引+マット",
+    "what": "$135引+無料品",
+    "where": "オンライン"
+   },
+   "ja": "ウォーキングパッド$135引+マット",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
+   "id": "846fa7ebf2a6",
+   "title": "Macy’s Cyber Monday Sale | Up to 70% Off Cozy Home Finds, Toys, Beauty & More",
+   "link": "https://hip2save.com/deals/macys-cyber-monday/",
+   "source": "Hip2Save",
+   "posted": "2026-12-01T03:10Z",
+   "firstSeen": "2026-12-01T11:16Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2018/12/Macys-Shopping-Bag.jpg?resize=306,182",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 70,
+   "price": null,
+   "event": "cyber-monday",
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Macy'sのサイバーマンデーセール | 快適なホームアイテム、おもちゃ、ビューティー用品などが最大70%オフ",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "Macy'sのサイバーマンデーセール | 快適なホームアイテム、おもちゃ、ビューティー用品などが最大70%オフ",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "9ee15e3922a6",
+   "title": "EXTRA 40% Off adidas Cyber Monday Sale + Free Shipping",
+   "link": "https://hip2save.com/deals/adidas-cyber-monday/",
+   "source": "Hip2Save",
+   "posted": "2026-12-01T03:00Z",
+   "firstSeen": "2026-12-01T11:16Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2024/04/adidas-shoe-box.jpg?resize=306,182",
    "hot": false,
    "stores": [],
    "cats": [
@@ -81,22 +185,84 @@
    "types": [
     "sale"
    ],
-   "pct": 30,
+   "pct": 40,
    "price": null,
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
+   "ja": "アディダスのサイバーマンデーセールでさらに40%オフ＋送料無料",
+   "jaVia": "mymemory",
    "sum": {
-    "store": "Quince",
-    "item": "30%オフ＆Tシャツ$12.50",
-    "when": "11/30",
-    "cond": "送料無料",
-    "what": "30%オフ",
-    "where": "Quince"
+    "store": "",
+    "item": "アディダスのサイバーマンデーセールでさらに40%オフ＋送料無料",
+    "when": "",
+    "cond": ""
    },
-   "ja": "30%オフ＆Tシャツ$12.50",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
+   "date": null
+  },
+  {
+   "id": "f9e84023c739",
+   "title": "Up to 60% Off Nike Cyber Monday Sale | Jordans, Air Force 1’s, Dunks, & Hoodies",
+   "link": "https://hip2save.com/deals/nike-cyber-monday/",
+   "source": "Hip2Save",
+   "posted": "2026-12-01T02:45Z",
+   "firstSeen": "2026-12-01T11:16Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/12/nike-kids-2-shoes.jpg?resize=306,182",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 60,
+   "price": null,
+   "event": "cyber-monday",
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ナイキのサイバーマンデーセールで最大60%オフ | ジョーダン、エアフォース1、ダンク、パーカー",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "ナイキのサイバーマンデーセールで最大60%オフ | ジョーダン、エアフォース1、ダンク、パーカー",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "c0f72d892cf3",
+   "title": "Laura Geller Cyber Monday Sale = Up to 75% Off w/ Stacking Codes",
+   "link": "https://hip2save.com/deals/laura-geller-cyber-monday/",
+   "source": "Hip2Save",
+   "posted": "2026-12-01T02:30Z",
+   "firstSeen": "2026-12-01T11:16Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Laura-Geller-Best-of-the-Best-Baked-Face-Palette-2.jpg?resize=306,182",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 75,
+   "price": null,
+   "event": "cyber-monday",
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ローラ・ゲラーのサイバーマンデーセール＝積み重ね可能なコードで最大75%オフ",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "ローラ・ゲラーのサイバーマンデーセール＝積み重ね可能なコードで最大75%オフ",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "a9a1d270e526",
@@ -122,48 +288,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "3-in-1キッズアートイーゼルセットがAmazonで59.84ドルから送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "3-in-1キッズアートイーゼルセットがAmazonで59.84ドルから送料無料",
     "when": "",
     "cond": "子ども向け"
-   },
-   "date": null
-  },
-  {
-   "id": "adbafedc0641",
-   "title": "Home Depot Cyber Monday Sale | Up to 50% Off Holiday Decor, Tools, Appliances & More!",
-   "link": "https://hip2save.com/deals/home-depot-cyber-monday/",
-   "source": "Hip2Save",
-   "posted": "2026-12-01T01:50Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/home-depot-snowman.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Home Depot"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Home Depot",
-    "item": "ホリデー装飾など最大50%オフ",
-    "when": "11/30",
-    "what": "50%オフ",
-    "where": "Home Depot"
-   },
-   "ja": "ホリデー装飾など最大50%オフ",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
+   }
   },
   {
    "id": "99cad5cf5ef4",
@@ -189,13 +322,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "CVSでクリスマスソックスに入れるプレゼント1点購入で1点50%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "CVSでクリスマスソックスに入れるプレゼント1点購入で1点50%オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d49bae3712bd",
@@ -219,118 +354,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "新しいWuffesデンタルパウダーを無料で試す申し込み",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "新しいWuffesデンタルパウダーを無料で試す申し込み",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "ab6fbb7fb4d6",
-   "title": "ELEMIS Cyber Monday Deals on Amazon – Up to 43% Off Luxury Skincare!",
-   "link": "https://hip2save.com/deals/elemis-amazon/",
-   "source": "Hip2Save",
-   "posted": "2026-12-01T01:15Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/03/ELEMIS-Pro-Collagen-Balm1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 43,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "ELEMIS",
-    "item": "スキンケア最大43%オフ",
-    "when": "11/30",
-    "cond": "Amazon限定",
-    "what": "43%オフ",
-    "where": "Amazon"
-   },
-   "ja": "スキンケア最大43%オフ",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
-   "id": "ee49f8b534c5",
-   "title": "Crocs Cyber Monday Deals Up To 60% OFF + Extra 20% Off – Clogs From $14!",
-   "link": "https://thefreebieguy.com/crocs-sale/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-01T01:15Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/08/crocs-in-store-840x630.png",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 60,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Crocs",
-    "item": "最大60%+20%オフ、クロックス$14〜",
-    "when": "11/30",
-    "what": "セール特価",
-    "where": "Crocs"
-   },
-   "ja": "最大60%+20%オフ、クロックス$14〜",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
-   "id": "858d86c4e9d6",
-   "title": "Up to 80% Off Wayfair Cyber Monday Sale + Everything Ships Free – Today ONLY!",
-   "link": "https://hip2save.com/deals/wayfair-cyber-monday/",
-   "source": "Hip2Save",
-   "posted": "2026-12-01T01:10Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-11-30",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/wayfair-chair-.png?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": 80,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-11-30"
-   },
-   "sum": {
-    "store": "Wayfair",
-    "item": "最大80%オフ＆全品送料無料",
-    "when": "11/30",
-    "what": "80%オフ",
-    "where": "Wayfair"
-   },
-   "ja": "最大80%オフ＆全品送料無料",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
+   }
   },
   {
    "id": "831c19b2a19f",
@@ -356,83 +388,16 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ターゲットでクリスマスツリーが50%オフ – 3フィートのツリーがわずか$17.xx！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ターゲットでクリスマスツリーが50%オフ – 3フィートのツリーがわずか$17.xx！",
     "when": "",
     "cond": ""
    },
-   "dup": "8778ca2cd588",
-   "date": null
-  },
-  {
-   "id": "f89c0bac553f",
-   "title": "RUN! Minky Couture Cyber Monday Doorbuster: $289 Santa Blanket ONLY $99 Shipped",
-   "link": "https://hip2save.com/deals/minky-couture-blankets/",
-   "source": "Hip2Save",
-   "posted": "2026-12-01T01:00Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/santa-blanket.png?resize=306,182",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Minky Couture",
-    "item": "サンタブランケットが$99",
-    "when": "11/30",
-    "cond": "送料無料",
-    "what": "特価ブランケット",
-    "where": "Minky Couture"
-   },
-   "ja": "サンタブランケットが$99",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
-   "id": "e29c2102f4e7",
-   "title": "ULTA Cyber Monday Sale + RARE Coupon = Hot Deals on tarte, Sol de Janeiro & More",
-   "link": "https://hip2save.com/deals/ulta-cyber-monday/",
-   "source": "Hip2Save",
-   "posted": "2026-12-01T00:55Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2024/11/Lina-with-an-Ulta-Beauty-Bag.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Ulta"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "coupon"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "ULTA",
-    "item": "コスメ等がお得になるクーポン",
-    "when": "11/30",
-    "what": "割引クーポン",
-    "where": "ULTA"
-   },
-   "ja": "コスメ等がお得になるクーポン",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
+   "dup": "8778ca2cd588"
   },
   {
    "id": "464ad64c0683",
@@ -473,41 +438,6 @@
    "date": "2026-12-01"
   },
   {
-   "id": "ccdac4655837",
-   "title": "Last Chance to Shop Kohl’s Cyber Monday Deals (Stackable Coupons + $15 Kohl’s Cash)",
-   "link": "https://hip2save.com/deals/kohls-cyber-monday/",
-   "source": "Hip2Save",
-   "posted": "2026-12-01T00:25Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/12/H2S-1200x630-1-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Kohl’s",
-    "item": "クーポン＆$15 Kohl’s Cash",
-    "when": "11/30",
-    "what": "お得な特典",
-    "where": "Kohl’s"
-   },
-   "ja": "クーポン＆$15 Kohl’s Cash",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
    "id": "7ce48c5ab576",
    "title": "GO! Grinch Gain Scent Beads Just $4.97 After Walmart Cash (Reg. $10!)",
    "link": "https://hip2save.com/deals/grinch-gain/",
@@ -533,83 +463,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "今すぐチェック！グリンチのゲイン芳香ビーズが、ウォルマートキャッシュ適用後わずか$4.97（通常価格$10！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart・Amazon",
-    "item": "",
+    "item": "今すぐチェック！グリンチのゲイン芳香ビーズが、ウォルマートキャッシュ適用後わずか$4.97（通常価格$10！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "308ba842e308",
-   "title": "Every Kid Outdoors Passes Grant Students a Free Christmas Tree Permit!",
-   "link": "https://thefreebieguy.com/every-kid-outdoors-passes-grant-students-a-free-christmas-tree-permit/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-01T00:01Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Christmas-Trees-for-Fourth-Graders-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "item": "クリスマスツリー許可証無料",
-    "when": "11/30",
-    "cond": "Every Kid Outdoorsパス保有",
-    "what": "無料許可証",
-    "where": "国立公園"
-   },
-   "ja": "クリスマスツリー許可証無料",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
-   "id": "817a1e8f0438",
-   "title": "lululemon Cyber Monday Sale | Accessories, Leggings, Jackets & More from $14 Shipped",
-   "link": "https://hip2save.com/deals/lululemon-cyber-monday/",
-   "source": "Hip2Save",
-   "posted": "2026-11-30T23:50Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2024/12/lululemon-Cyber-Monday-8.jpg?resize=306,182",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "lululemon",
-    "item": "レギンス等$14〜",
-    "when": "11/30",
-    "cond": "送料無料",
-    "what": "$14〜セール",
-    "where": "lululemon"
-   },
-   "ja": "レギンス等$14〜",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
+   }
   },
   {
    "id": "f6e0237725bf",
@@ -635,13 +497,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "GO！OhOオープンイヤーBluetoothスマートグラスがAmazonでたったの$8.xx（通常価格$49）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "GO！OhOオープンイヤーBluetoothスマートグラスがAmazonでたったの$8.xx（通常価格$49）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9be0e204511e",
@@ -667,13 +531,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ロボット掃除機＆モップコンボがAmazonでたったの$59（通常価格$138）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ロボット掃除機＆モップコンボがAmazonでたったの$59（通常価格$138）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "97f24e1dde35",
@@ -699,13 +565,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-12",
+   "ja": "Einstein Bros. Bagels のお得情報 | 12 月 1 日から 12 日までの 12 日間、すべてが対象！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Einstein Bros",
-    "item": "",
+    "item": "Einstein Bros. Bagels のお得情報 | 12 月 1 日から 12 日までの 12 日間、すべてが対象！",
     "when": "12/12(土)まで",
     "cond": ""
-   },
-   "date": "2026-12-12"
+   }
   },
   {
    "id": "e06e6071990c",
@@ -731,147 +599,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Scunci by ConairのホリデーギフトセットがAmazonでたったの$5.xx！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Scunci by ConairのホリデーギフトセットがAmazonでたったの$5.xx！",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "f12370fd5970",
-   "title": "Cyber Monday Price Drop! Levi’s Wide-Leg Vintage Jeans Only $19 on Walmart.com",
-   "link": "https://hip2save.com/deals/levis-strauss-womens-jeans/",
-   "source": "Hip2Save",
-   "posted": "2026-11-30T22:30Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2019/03/jeans-levis.png?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Levi’s",
-    "item": "ヴィンテージジーンズ$19",
-    "when": "11/30",
-    "what": "特価ジーンズ",
-    "where": "Walmart.com"
-   },
-   "ja": "ヴィンテージジーンズ$19",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
-   "id": "e1c5af74c52f",
-   "title": "Nordstrom Rack Cyber Monday Sale | Up to 90% Off Clothing, Jewelry & More!",
-   "link": "https://hip2save.com/deals/nordstrom-rack-cyber-monday/",
-   "source": "Hip2Save",
-   "posted": "2026-11-30T22:20Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2024/02/nordstrom-rack-5.jpg?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 90,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Nordstrom Rack",
-    "item": "衣類・ジュエリー最大90%オフ",
-    "when": "11/30",
-    "what": "最大90%オフ",
-    "where": "Nordstrom Rack"
-   },
-   "ja": "衣類・ジュエリー最大90%オフ",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
-   "id": "a96adb104284",
-   "title": "Our Team’s Top 30 Favorite Cyber Monday Deals",
-   "link": "https://moneysavingmom.com/best-cyber-monday-2026-deals-still-available/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-30T22:11Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-5.24.25-PM-630x786.jpg",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "item": "サイバーマンデーおすすめ30選",
-    "when": "11/30",
-    "what": "特選セール",
-    "where": "オンライン"
-   },
-   "ja": "サイバーマンデーおすすめ30選",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
-   "id": "1e4e73dcbc47",
-   "title": "Cyber Monday Deals | Up to 70% Off at Kate Spade Outlet + Extra 25% Off Select Styles!",
-   "link": "https://thefreebieguy.com/kate-spade-outlet/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-30T22:09Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/Kate-Spade-New-York-Store-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 70,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Kate Spade Outlet",
-    "item": "最大70%+25%オフ",
-    "when": "11/30",
-    "cond": "一部対象",
-    "what": "セール",
-    "where": "Kate Spade Outlet"
-   },
-   "ja": "最大70%+25%オフ",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
+   }
   },
   {
    "id": "393ddf10fac7",
@@ -897,13 +633,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Needohをお探しですか？何千人もの人々がAmazonの自動購入機能でゲットしています！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Needohをお探しですか？何千人もの人々がAmazonの自動購入機能でゲットしています！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c89e07829b55",
@@ -929,13 +667,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ニュートロジーナ ジェントル オイルフリー アイメイクアップリムーバー＆クレンザーが、送料込みでわずか0.98ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ニュートロジーナ ジェントル オイルフリー アイメイクアップリムーバー＆クレンザーが、送料込みでわずか0.98ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a3496ca35c7f",
@@ -964,13 +704,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "30種類以上の予算に優しいグループ向けギフトのアイデア（体験ギフトを含む！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target・Walgreens",
-    "item": "",
+    "item": "30種類以上の予算に優しいグループ向けギフトのアイデア（体験ギフトを含む！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "8bcaf2338eec",
@@ -996,13 +738,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Neutrogenaの頑固なニキビ用パッチがAmazonで送料込みでわずか1ドル（通常価格8ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Neutrogenaの頑固なニキビ用パッチがAmazonで送料込みでわずか1ドル（通常価格8ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a8bd56b1f7fc",
@@ -1028,13 +772,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ジャックリンクス・ビーフジャーキー5パックがAmazonでたったの$3.xx",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ジャックリンクス・ビーフジャーキー5パックがAmazonでたったの$3.xx",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4ab8e9503a10",
@@ -1060,13 +806,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Michaels.comでMr. Christmasのホリデーアイテムが50%オフ（マジカルテレフォン＆ワンドを含む！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Michaels",
-    "item": "",
+    "item": "Michaels.comでMr. Christmasのホリデーアイテムが50%オフ（マジカルテレフォン＆ワンドを含む！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f6b68a7921dd",
@@ -1200,79 +948,6 @@
    "date": null
   },
   {
-   "id": "6d961783c637",
-   "title": "BaubleBar Cyber Monday Sale = $10 Bracelets (Including Disney!)",
-   "link": "https://hip2save.com/deals/baublebar-cyber-monday/",
-   "source": "Hip2Save",
-   "posted": "2026-11-30T21:20Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/BaubleBar-Bracelets.jpg?resize=306,182",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "BaubleBar",
-    "item": "ブレスレットが$10",
-    "when": "11/30",
-    "cond": "ディズニー含む",
-    "what": "$10アクセ",
-    "where": "BaubleBar"
-   },
-   "ja": "ブレスレットが$10",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
-   "id": "3154b2d59409",
-   "title": "Buy 1, Get 2 FREE Custom Photo Books on CVS.com",
-   "link": "https://hip2save.com/deals/cvs-photo-book/",
-   "source": "Hip2Save",
-   "posted": "2026-11-30T21:10Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Layfalt-book-on-top-of-living-room-table.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "CVS"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "CVS",
-    "item": "カスタムフォトブック 1冊買うと2冊無料",
-    "when": "11/30",
-    "cond": "CVS.com",
-    "what": "フォトBOGO",
-    "where": "CVS.com"
-   },
-   "ja": "カスタムフォトブック 1冊買うと2冊無料",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
    "id": "baf04dd88162",
    "title": "Birthday Freebies 2026: 197 Places for Free Food, Gifts & Deals",
    "link": "https://thefreebieguy.com/birthday-freebies/",
@@ -1310,37 +985,36 @@
    "date": null
   },
   {
-   "id": "208922f67b6f",
-   "title": "Michael Kors Cyber Monday Sale: Wristlets Only $22 Shipped + More!",
-   "link": "https://hip2save.com/deals/michael-kors-cyber-monday/",
-   "source": "Hip2Save",
+   "id": "766c0f05a67c",
+   "title": "THREE eos Travel Body Lotion for $1.72 each, shipped!",
+   "link": "https://moneysavingmom.com/eos-travel-body-lotion-deal/",
+   "source": "Money Saving Mom",
    "posted": "2026-11-30T21:00Z",
-   "firstSeen": "2026-12-01T02:13Z",
+   "firstSeen": "2026-12-01T11:16Z",
    "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Michael-Kors-2.jpg?resize=306,182",
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/eos-24H-Moisture-Travel-Body-Lotion.jpg",
    "hot": false,
-   "stores": [],
+   "stores": [
+    "Amazon"
+   ],
    "cats": [
-    "other"
+    "online"
    ],
    "types": [
     "sale"
    ],
    "pct": null,
    "price": null,
-   "event": "cyber-monday",
+   "event": null,
    "eventNews": false,
    "freebie": null,
    "sum": {
-    "store": "Michael Kors",
-    "item": "リストレット$22送料無料",
-    "when": "11/30",
-    "what": "特価バッグ",
-    "where": "Michael Kors"
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
    },
-   "ja": "リストレット$22送料無料",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
+   "date": null
   },
   {
    "id": "230dcfebd791",
@@ -1468,7 +1142,6 @@
     "when": "",
     "cond": ""
    },
-   "dup": "96f6d9667de5",
    "date": null
   },
   {
@@ -1533,8 +1206,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "8bcaf2338eec",
-   "date": null
+   "date": null,
+   "dup": "8bcaf2338eec"
   },
   {
    "id": "294654b7dd9a",
@@ -1560,15 +1233,17 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "当社のチームが実際に所有している、Amazonサイバーマンデーのお買い得品の中で最高のアイテムはこちらです",
-   "jaVia": "mymemory",
+   "ja": "サイバーマンデーおすすめ商品セール",
+   "jaVia": "gemini",
    "sum": {
     "store": "Amazon",
-    "item": "当社のチームが実際に所有している、Amazonサイバーマンデーのお買い得品の中で最高のアイテムはこちらです",
-    "when": "",
-    "cond": ""
+    "item": "サイバーマンデーおすすめ商品セール",
+    "when": "11/30(月)",
+    "cond": "",
+    "what": "CMセール",
+    "where": "Amazon"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "5699b61577fb",
@@ -1696,8 +1371,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "c89e07829b55",
-   "date": null
+   "date": null,
+   "dup": "c89e07829b55"
   },
   {
    "id": "eac41bfda806",
@@ -1793,8 +1468,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "a84e2dd2c8c2",
-   "date": null
+   "date": null,
+   "dup": "a84e2dd2c8c2"
   },
   {
    "id": "54897223e636",
@@ -1839,7 +1514,7 @@
    "source": "カレッジステーション市",
    "posted": "2026-11-30T20:24Z",
    "firstSeen": "2026-12-01T02:13Z",
-   "expires": null,
+   "expires": "2026-12-05",
    "thumb": null,
    "noAlert": true,
    "region": "College Station",
@@ -1863,47 +1538,17 @@
    "family": true,
    "localDate": "2026-12-05",
    "freebie": null,
-   "ja": "土曜日のパレード、クリスマス・イン・ザ・パークのイベント（カラフルなドローンショー付き！）は、家族で楽しめること間違いなしです。",
-   "jaVia": "mymemory",
+   "ja": "クリスマスパレードと「Christmas in the Park」",
+   "jaVia": "gemini-ev",
    "sum": {
-    "store": "",
-    "item": "土曜日のパレード、クリスマス・イン・ザ・パークのイベント（カラフルなドローンショー付き！）は、家族で楽しめること間違いなしです。",
-    "when": "12/5(土)",
-    "cond": ""
+    "store": "Beachy Central Park (College Station)",
+    "item": "クリスマスパレードと「Christmas in the Park」",
+    "when": "12/5(土) 15:30〜",
+    "cond": "無料・家族向け",
+    "what": "クリスマス祭",
+    "where": "Beachy中央公園"
    },
    "date": "2026-12-05"
-  },
-  {
-   "id": "cfed663c161c",
-   "title": "Cyber Monday Cheat Sheet: 15 of the BEST Deals to Shop TODAY!",
-   "link": "https://hip2save.com/deals/best-cyber-monday-deals/",
-   "source": "Hip2Save",
-   "posted": "2026-11-30T20:20Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-11-30",
-   "thumb": "https://hip2save.com/wp-content/uploads/2023/10/amazon-prime-boxes-stack.jpg?resize=306,182",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "item": "サイバーマンデーおすすめ15選",
-    "when": "11/30",
-    "what": "特選セール",
-    "where": "オンライン"
-   },
-   "ja": "サイバーマンデーおすすめ15選",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
   },
   {
    "id": "96f6d9667de5",
@@ -1935,7 +1580,8 @@
     "when": "",
     "cond": ""
    },
-   "date": null
+   "date": null,
+   "dup": "457f40a81067"
   },
   {
    "id": "ecc1c7fdae6f",
@@ -2002,39 +1648,6 @@
    "date": null
   },
   {
-   "id": "3860976a03f3",
-   "title": "Lands’ End Cyber Monday | Score Up to 85% Off + Free Shipping Today!",
-   "link": "https://hip2save.com/deals/lands-end-cyber-monday/",
-   "source": "Hip2Save",
-   "posted": "2026-11-30T19:43Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-11-30",
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/12/lands-end-fleece-jacket.jpg?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 85,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Lands’ End",
-    "item": "最大85%オフ＆送料無料",
-    "when": "11/30",
-    "what": "85%オフ",
-    "where": "Lands’ End"
-   },
-   "ja": "最大85%オフ＆送料無料",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
    "id": "9a3b22dbaef6",
    "title": "(Targeted) Wells Fargo Rewards: 10% Off Select Gift Card Redemptions (Apple, Home Depot, Chipotle & More)",
    "link": "https://www.doctorofcredit.com/targeted-wells-fargo-rewards-10-off-select-gift-card-redemptions-apple-home-depot-chipotle-more/",
@@ -2072,79 +1685,6 @@
    "date": null
   },
   {
-   "id": "18e98c852a35",
-   "title": "Jimmy John’s Deals | BOGO Sandwiches – Today Only!",
-   "link": "https://thefreebieguy.com/jimmy-johns-deals-and-codes/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-30T19:40Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-11-30",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Jimmy-Johns-National-Lampoons-Christmas-Vacations-Collab-and-Dickie-Freebie-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Jimmy John's"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free",
-    "bogo"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-11-30",
-    "bogo": true
-   },
-   "sum": {
-    "store": "Jimmy John’s",
-    "item": "サンドイッチBOGO",
-    "when": "11/30",
-    "what": "BOGOサンド",
-    "where": "Jimmy John’s"
-   },
-   "ja": "サンドイッチBOGO",
-   "jaVia": "gemini",
-   "dup": "c7515e4a5b3b",
-   "date": "2026-11-30"
-  },
-  {
-   "id": "769845e182f3",
-   "title": "Rare Savings on Owala Bottles & Bags at Target – Today Only!",
-   "link": "https://hip2save.com/deals/target-owala/",
-   "source": "Hip2Save",
-   "posted": "2026-11-30T19:27Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-11-30",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/teddy-bear-owala-target.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Target",
-    "item": "",
-    "when": "11/30(月)まで",
-    "cond": ""
-   },
-   "date": "2026-11-30"
-  },
-  {
    "id": "684336319bd7",
    "title": "Jimmy John’s: Buy One, Get One FREE Toasted Sandwiches!",
    "link": "https://moneysavingmom.com/jimmy-johns-free-toasted-sandwich-deal/",
@@ -2172,48 +1712,17 @@
     "when": null,
     "bogo": true
    },
-   "ja": "Jimmy John’s：トーストサンドイッチを 1 つ買うと、もう 1 つが無料！",
-   "jaVia": "mymemory",
+   "ja": "トーストサンドイッチ1個購入で1個無料",
+   "jaVia": "gemini",
    "sum": {
     "store": "Jimmy John's",
-    "item": "Jimmy John’s：トーストサンドイッチを 1 つ買うと、もう 1 つが無料！",
+    "item": "トーストサンドイッチ1個購入で1個無料",
     "when": "",
-    "cond": ""
+    "cond": "1個購入",
+    "what": "BOGOサンド",
+    "where": "Jimmy John's"
    },
-   "dup": "c7515e4a5b3b",
    "date": null
-  },
-  {
-   "id": "6771da50725d",
-   "title": "Today Only: Up to 80% Off Video Games + FREE Shipping for Prime Members",
-   "link": "https://hip2save.com/deals/woot-video-games/",
-   "source": "Hip2Save",
-   "posted": "2026-11-30T19:21Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-11-30",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/video-games.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 80,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Amazon",
-    "item": "",
-    "when": "11/30(月)まで",
-    "cond": "会員限定"
-   },
-   "date": "2026-11-30"
   },
   {
    "id": "bb1086febb75",
@@ -2278,38 +1787,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "f959d60a7c76",
-   "title": "Farberware Cookstart 15 Pc. Cookware Set Only $40.xx Shipped (Reg $130) – Today Only!",
-   "link": "https://thefreebieguy.com/farberware-cookstart-15-pc-cookware-set/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-30T19:14Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-11-30",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Farberware-Cookstart-15-pc.-DiamondMax-Nonstick-Cookware-Set-aqua-image-840x630.png",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 69,
-   "price": 40.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Kohl's",
-    "item": "",
-    "when": "11/30(月)まで",
-    "cond": ""
-   },
-   "date": "2026-11-30"
   },
   {
    "id": "636aef34f20c",
@@ -2400,13 +1877,15 @@
     "kind": "coupon",
     "when": null
    },
-   "ja": "Barefoot Dreamsのスロー、ローブなどが最大60%オフ＋150ドル以上のご購入でギフトをプレゼント",
-   "jaVia": "mymemory",
+   "ja": "毛布・ローブ等最大60%引+ギフト",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "Barefoot Dreamsのスロー、ローブなどが最大60%オフ＋150ドル以上のご購入でギフトをプレゼント",
+    "store": "Barefoot Dreams",
+    "item": "毛布・ローブ等最大60%引+ギフト",
     "when": "",
-    "cond": ""
+    "cond": "ギフトは$150以上購入",
+    "what": "最大60%引+特典",
+    "where": "Barefoot Dreams"
    },
    "date": null
   },
@@ -2434,15 +1913,17 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "ベストバイのサイバーマンデーセール：Apple EarPodsがわずか9.99ドル、さらにスマートテレビ、ノートパソコンなどが最大50%オフ！",
-   "jaVia": "mymemory",
+   "ja": "EarPodsが$9.99、TV最大半額等",
+   "jaVia": "gemini",
    "sum": {
     "store": "Best Buy",
-    "item": "ベストバイのサイバーマンデーセール：Apple EarPodsがわずか9.99ドル、さらにスマートテレビ、ノートパソコンなどが最大50%オフ！",
-    "when": "",
-    "cond": ""
+    "item": "EarPodsが$9.99、TV最大半額等",
+    "when": "11/30(月)",
+    "cond": "",
+    "what": "家電セール",
+    "where": "Best Buy"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "ed5a14f45fd7",
@@ -2672,6 +2153,38 @@
    "date": null
   },
   {
+   "id": "15a49d6b348f",
+   "title": "Dollar General Penny List: Updated Weekly + Penny Shopping Guide ⭐",
+   "link": "https://thefreebieguy.com/dollar-general-penny-shopping-master-list/",
+   "source": "The Freebie Guy",
+   "posted": "2026-11-30T18:48Z",
+   "firstSeen": "2026-12-01T11:16Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/Dollar-General-Penny-List-840x630.png",
+   "hot": false,
+   "stores": [
+    "Dollar General"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Dollar General",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "86234925744e",
    "title": "Smart Bird Feeder with Camera Only $29.69 shipped (Reg. $60!)",
    "link": "https://moneysavingmom.com/smart-bird-feeder-with-camera-only-29-69-shipped-reg-60/",
@@ -2701,8 +2214,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "d416fc120f42",
-   "date": null
+   "date": null,
+   "dup": "d416fc120f42"
   },
   {
    "id": "4afcf3dfb475",
@@ -2822,15 +2335,17 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "32 Degreesサイバーマンデーセール | ジャケット、フリースなどが最大85%オフ＋送料無料",
-   "jaVia": "mymemory",
+   "ja": "ジャケットやフリース等最大85%引",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "32 Degreesサイバーマンデーセール | ジャケット、フリースなどが最大85%オフ＋送料無料",
-    "when": "",
-    "cond": ""
+    "store": "32 Degrees",
+    "item": "ジャケットやフリース等最大85%引",
+    "when": "11/30(月)",
+    "cond": "",
+    "what": "最大85%オフ",
+    "where": "32 Degrees"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "42701af6f608",
@@ -2961,38 +2476,6 @@
    "date": null
   },
   {
-   "id": "abeef5136a3f",
-   "title": "*HOT* Get 40% off LEGO Sets Today at Target!",
-   "link": "https://moneysavingmom.com/target-circle-deal-get-40-off-lego-sets-today/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-30T18:16Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-11-30",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2024/12/LEGO-Harry-Potter-Enchanted-Flying-Ford-Anglia--630x620.jpg",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Target",
-    "item": "",
-    "when": "11/30(月)まで",
-    "cond": ""
-   },
-   "date": "2026-11-30"
-  },
-  {
    "id": "cf9e8eb6f720",
    "title": "Starbucks Coffee & Protein 12-Pack Just $19 Shipped on Amazon | Only $1.60 Per Bottle!",
    "link": "https://hip2save.com/deals/starbucks-coffee-protein/",
@@ -3080,15 +2563,17 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "アンダーアーマーのサイバーマンデーセール | アパレル＆シューズが最大70%オフ＋送料無料",
-   "jaVia": "mymemory",
+   "ja": "衣類や靴が最大70%引+送料無料",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "アンダーアーマーのサイバーマンデーセール | アパレル＆シューズが最大70%オフ＋送料無料",
-    "when": "",
-    "cond": ""
+    "store": "Under Armour",
+    "item": "衣類や靴が最大70%引+送料無料",
+    "when": "11/30(月)",
+    "cond": "",
+    "what": "最大70%オフ",
+    "where": "Under Armour"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "d465bc4d4cee",
@@ -3187,38 +2672,6 @@
    "date": null
   },
   {
-   "id": "d409a301c9e8",
-   "title": "Sonoma Goods For Life Bath Towels just $4.79 at Kohl’s! Today Only!",
-   "link": "https://moneysavingmom.com/sonoma-goods-for-life-quick-dry-ribbed-bath-towels-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-30T17:31Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-11-30",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/11/Sonoma-Goods-For-Life-Quick-Dry-Ribbed-Bath-Sheets-.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Kohl's",
-    "item": "",
-    "when": "11/30(月)まで",
-    "cond": ""
-   },
-   "date": "2026-11-30"
-  },
-  {
    "id": "466ed803067e",
    "title": "Kate Spade Cyber Monday Sale + Free Shipping | Wristlets Only $22.50 Shipped (Reg. $99)",
    "link": "https://hip2save.com/deals/kate-spade-cyber-monday/",
@@ -3240,15 +2693,17 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "ケイト・スペードのサイバーマンデーセール＋送料無料 | リストレットが送料込みでわずか$22.50（通常価格$99）",
-   "jaVia": "mymemory",
+   "ja": "リストレットが$22.50+送料無料",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "ケイト・スペードのサイバーマンデーセール＋送料無料 | リストレットが送料込みでわずか$22.50（通常価格$99）",
-    "when": "",
-    "cond": ""
+    "store": "Kate Spade",
+    "item": "リストレットが$22.50+送料無料",
+    "when": "11/30(月)",
+    "cond": "",
+    "what": "小物$22.50",
+    "where": "Kate Spade"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "7b2ef4a87595",
@@ -3317,45 +2772,6 @@
    "date": null
   },
   {
-   "id": "c7515e4a5b3b",
-   "title": "Jimmy John’s: Buy 1, Get 1 FREE Sandwiches (Today Only!)",
-   "link": "https://hip2save.com/deals/jimmy-johns-coupons/",
-   "source": "Hip2Save",
-   "posted": "2026-11-30T16:58Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-11-30",
-   "thumb": "https://hip2save.com/wp-content/uploads/2020/12/Jimmy-Johns.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Jimmy John's"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-11-30",
-    "bogo": true
-   },
-   "sum": {
-    "store": "Jimmy John’s",
-    "item": "サンドイッチBOGO",
-    "when": "11/30",
-    "what": "BOGOサンド",
-    "where": "Jimmy John’s"
-   },
-   "ja": "サンドイッチBOGO",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
    "id": "7bd98b99166e",
    "title": "Nordstrom Cyber Monday Sale Live NOW | Up to 60% Off Shoes, Sweaters & More!",
    "link": "https://hip2save.com/deals/nordstrom-cyber-monday/",
@@ -3377,15 +2793,17 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "Nordstromのサイバーマンデーセールが今開催中 | シューズ、セーターなどが最大60%オフ！",
-   "jaVia": "mymemory",
+   "ja": "靴やセーター等最大60%オフ",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "Nordstromのサイバーマンデーセールが今開催中 | シューズ、セーターなどが最大60%オフ！",
-    "when": "",
-    "cond": ""
+    "store": "Nordstrom",
+    "item": "靴やセーター等最大60%オフ",
+    "when": "11/30(月)〜",
+    "cond": "",
+    "what": "最大60%オフ",
+    "where": "Nordstrom"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "7d571398551b",
@@ -3569,15 +2987,17 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "LOFTサイバーマンデーセール | アパレル＆アクセサリーが最大90%オフ＋送料無料",
-   "jaVia": "mymemory",
+   "ja": "服やアクセ最大90%引+送料無料",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "LOFTサイバーマンデーセール | アパレル＆アクセサリーが最大90%オフ＋送料無料",
-    "when": "",
-    "cond": ""
+    "store": "LOFT",
+    "item": "服やアクセ最大90%引+送料無料",
+    "when": "11/30(月)",
+    "cond": "",
+    "what": "最大90%オフ",
+    "where": "LOFT"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "6c89d8e1d492",
@@ -3601,15 +3021,17 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "クロックスのサイバーマンデーセール：2足で送料込みわずか50ドル – クリスマスプレゼントのアイデア！",
-   "jaVia": "mymemory",
+   "ja": "クロックス2足で$50+送料無料",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "クロックスのサイバーマンデーセール：2足で送料込みわずか50ドル – クリスマスプレゼントのアイデア！",
-    "when": "",
-    "cond": ""
+    "store": "Crocs",
+    "item": "クロックス2足で$50+送料無料",
+    "when": "11/30(月)",
+    "cond": "2足購入",
+    "what": "2足で$50",
+    "where": "Crocs"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "8138e1ab6437",
@@ -3668,47 +3090,16 @@
     "kind": "coupon",
     "when": null
    },
-   "ja": "Victoria's Secretのサイバーマンデーセール：サイト全品40%オフ＋さらに10%オフ＆無料ギフト！",
-   "jaVia": "mymemory",
+   "ja": "全品40%引+追加10%引+ギフト",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "Victoria's Secretのサイバーマンデーセール：サイト全品40%オフ＋さらに10%オフ＆無料ギフト！",
-    "when": "",
-    "cond": ""
+    "store": "Victoria's Secret",
+    "item": "全品40%引+追加10%引+ギフト",
+    "when": "11/30(月)",
+    "cond": "",
+    "what": "40%+10%引",
+    "where": "Victoria's Secret"
    },
-   "date": null
-  },
-  {
-   "id": "41817ade93e1",
-   "title": "Up to 50% off Toys at Target {Today Only!}",
-   "link": "https://moneysavingmom.com/up-to-50-off-select-toys-at-target-ends-today/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-30T16:11Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-11-30",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/Target-Toys-630x630.png",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Target",
-    "item": "",
-    "when": "11/30(月)まで",
-    "cond": ""
-   },
-   "dup": "ef8d078e91f4",
    "date": "2026-11-30"
   },
   {
@@ -3765,15 +3156,17 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "Bath & Body Worksサイバーマンデーセール | すべての商品が50%オフ",
-   "jaVia": "mymemory",
+   "ja": "店内全品50%オフ",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "Bath & Body Worksサイバーマンデーセール | すべての商品が50%オフ",
-    "when": "",
-    "cond": ""
+    "store": "Bath & Body Works",
+    "item": "店内全品50%オフ",
+    "when": "11/30(月)",
+    "cond": "",
+    "what": "全品半額",
+    "where": "Bath & Body Works"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "300b07168ef1",
@@ -3863,15 +3256,17 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "サムズクラブのサイバーマンデーセール | Ninja、Bissell、Oral-Bなどの商品が大幅割引",
-   "jaVia": "mymemory",
+   "ja": "家電や日用品各種の大幅値引き",
+   "jaVia": "gemini",
    "sum": {
     "store": "Sam's Club",
-    "item": "サムズクラブのサイバーマンデーセール | Ninja、Bissell、Oral-Bなどの商品が大幅割引",
-    "when": "",
-    "cond": ""
+    "item": "家電や日用品各種の大幅値引き",
+    "when": "11/30(月)",
+    "cond": "",
+    "what": "大幅割引セール",
+    "where": "Sam's Club"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "241d92ba94c5",
@@ -3991,13 +3386,15 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "Funko Pop!サイバーウィークセール：最大70%オフ＋まとめ買いでさらにお得！",
-   "jaVia": "mymemory",
+   "ja": "Funko Pop!が最大70%オフ等",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "Funko Pop!サイバーウィークセール：最大70%オフ＋まとめ買いでさらにお得！",
+    "store": "Funko",
+    "item": "Funko Pop!が最大70%オフ等",
     "when": "",
-    "cond": ""
+    "cond": "まとめ買い割引あり",
+    "what": "最大70%オフ",
+    "where": "Funko"
    },
    "date": null
   },
@@ -4059,15 +3456,17 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "ウォルマートのサイバーマンデーセールがついに始まりました。商品はすぐに売り切れます。オンライン限定！",
-   "jaVia": "mymemory",
+   "ja": "サイバーマンデー限定特価セール",
+   "jaVia": "gemini",
    "sum": {
     "store": "Walmart",
-    "item": "ウォルマートのサイバーマンデーセールがついに始まりました。商品はすぐに売り切れます。オンライン限定！",
-    "when": "",
-    "cond": ""
+    "item": "サイバーマンデー限定特価セール",
+    "when": "11/30(月)",
+    "cond": "オンライン限定",
+    "what": "CMセール",
+    "where": "オンライン"
    },
-   "date": null
+   "date": "2026-11-30"
   },
   {
    "id": "9a89aa397152",
@@ -4231,13 +3630,15 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "フィロソフィーのサイバーマンデーセール",
-   "jaVia": "mymemory",
+   "ja": "サイバーマンデーセール",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "フィロソフィーのサイバーマンデーセール",
+    "store": "philosophy",
+    "item": "サイバーマンデーセール",
     "when": "",
-    "cond": ""
+    "cond": "",
+    "what": "CMセール",
+    "where": "philosophy"
    },
    "date": null
   },
@@ -4382,42 +3783,6 @@
    "date": null
   },
   {
-   "id": "93eb92cf9094",
-   "title": "Kohl’s Cyber Monday Deals! EXTRA 40% Off + Earn $15 for Every $50 Spent!",
-   "link": "https://thefreebieguy.com/kohls-cyber-monday-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-30T01:26Z",
-   "firstSeen": "2026-11-30T01:27Z",
-   "expires": "2026-11-30",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/kendall-with-a-kohls-box-840x630.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "ja": "40%OFF＋$15還元",
-   "jaVia": "gemini",
-   "sum": {
-    "store": "Kohl’s",
-    "item": "40%OFF＋$15還元",
-    "when": "〜2026-11-30",
-    "cond": "$50毎に購入",
-    "what": "割引と還元",
-    "where": "Kohl's"
-   },
-   "date": "2026-11-30"
-  },
-  {
    "id": "d1ada26a9364",
    "title": "50% Off Maybelline Lash Sensational Sky High Mascaras on Amazon – As Low As $6.86 Shipped (Reg. $14)",
    "link": "https://hip2save.com/deals/maybelline-sky-high-mascara/",
@@ -4510,13 +3875,15 @@
     "kind": "store",
     "when": null
    },
-   "ja": "PetSmartでサンタとのペット写真撮影が無料",
-   "jaVia": "mymemory",
+   "ja": "ペットとサンタの記念写真撮影",
+   "jaVia": "gemini",
    "sum": {
     "store": "PetSmart",
-    "item": "PetSmartでサンタとのペット写真撮影が無料",
+    "item": "ペットとサンタの記念写真撮影",
     "when": "",
-    "cond": ""
+    "cond": "",
+    "what": "無料サンタ写真",
+    "where": "PetSmart"
    },
    "date": null
   },
@@ -4734,40 +4101,6 @@
    "date": null
   },
   {
-   "id": "5b209ded3181",
-   "title": "Don’t Skip GAP Factory’s Cyber Monday Sale | Up to 80% Off + Free Shipping!",
-   "link": "https://hip2save.com/deals/gap-factory-cyber-monday/",
-   "source": "Hip2Save",
-   "posted": "2026-11-29T21:40Z",
-   "firstSeen": "2026-11-30T01:27Z",
-   "expires": "2026-11-30",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Gap-Factory-Sweatshirts.jpg?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 80,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "ja": "最大80%OFF＋送料無料",
-   "jaVia": "gemini",
-   "sum": {
-    "store": "GAP Factory",
-    "item": "最大80%OFF＋送料無料",
-    "when": "〜2026-11-30",
-    "cond": "",
-    "what": "サイバー月曜",
-    "where": "GAP Factory"
-   },
-   "date": "2026-11-30"
-  },
-  {
    "id": "1cb7e6bf2fe4",
    "title": "WOW! Dove Deodorant Just 77¢ or LESS After Amazon Credit (Reg. $8!)",
    "link": "https://hip2save.com/deals/dove-deodorant/",
@@ -4837,40 +4170,6 @@
    "date": null
   },
   {
-   "id": "f5ab2a6df755",
-   "title": "Ends Tomorrow! EllieMD Black Friday Deal: FREE Month of Peptides + Lower GLP Prices",
-   "link": "https://hip2save.com/deals/ellie-md-peptide-deals/",
-   "source": "Hip2Save",
-   "posted": "2026-11-29T21:08Z",
-   "firstSeen": "2026-11-30T01:27Z",
-   "expires": "2026-11-30",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/ellie-peptide-bag-.png?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "ja": "初月ペプチド無料",
-   "jaVia": "gemini",
-   "sum": {
-    "store": "EllieMD",
-    "item": "初月ペプチド無料",
-    "when": "2026-11-30",
-    "cond": "",
-    "what": "無料ペプチド",
-    "where": "EllieMD"
-   },
-   "date": "2026-11-30"
-  },
-  {
    "id": "0f6457f1bdca",
    "title": "Buy 1, Get 1 FREE UGG Blankets on Macys.com",
    "link": "https://hip2save.com/deals/ugg-throw-blankets/",
@@ -4935,40 +4234,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "e4b7f54fb123",
-   "title": "Up to 75% Off Fanatics Cyber Monday Sale (Stock Up on Your Team’s Gear!)",
-   "link": "https://hip2save.com/deals/fanatics-cyber-monday/",
-   "source": "Hip2Save",
-   "posted": "2026-11-29T20:45Z",
-   "firstSeen": "2026-11-30T01:27Z",
-   "expires": "2026-11-30",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/fanatics-clothing.jpg?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 75,
-   "price": null,
-   "event": "cyber-monday",
-   "eventNews": false,
-   "freebie": null,
-   "ja": "最大75%OFF",
-   "jaVia": "gemini",
-   "sum": {
-    "store": "Fanatics",
-    "item": "最大75%OFF",
-    "when": "〜2026-11-30",
-    "cond": "",
-    "what": "75%OFF",
-    "where": "Fanatics"
-   },
-   "date": "2026-11-30"
   },
   {
    "id": "d6678bd2efd6",
@@ -5590,45 +4855,6 @@
    "date": null
   },
   {
-   "id": "801da1c7abe1",
-   "title": "7 Brew Deals | Free Sticker w/ Drink Purchase on November 30th!",
-   "link": "https://thefreebieguy.com/7-brew-coupons/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-29T16:59Z",
-   "firstSeen": "2026-11-29T19:16Z",
-   "expires": "2026-11-30",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/7-Brew-Coffee-TFG-840x630.png",
-   "hot": true,
-   "stores": [
-    "7 Brew"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-11-30"
-   },
-   "sum": {
-    "store": "7 Brew",
-    "item": "ドリンク購入でステッカー無料",
-    "when": "11/30",
-    "cond": "ドリンク購入",
-    "what": "無料ステッカー",
-    "where": "7 Brew"
-   },
-   "ja": "ドリンク購入でステッカー無料",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
-  },
-  {
    "id": "12c422f838df",
    "title": "Tek Gear Fleece Hoodies & Sweatpants Just $7.79 on Kohls.com (Reg. $30)",
    "link": "https://hip2save.com/deals/kohls-tek-gear-clothing/",
@@ -5757,16 +4983,18 @@
     "kind": "coupon",
     "when": null
    },
-   "ja": "Walgreensの8×10インチ写真プリントが無料（当日受け取り）",
-   "jaVia": "mymemory",
+   "ja": "8×10サイズ写真プリント1枚",
+   "jaVia": "gemini",
    "sum": {
     "store": "Walgreens",
-    "item": "Walgreensの8×10インチ写真プリントが無料（当日受け取り）",
+    "item": "8×10サイズ写真プリント1枚",
     "when": "",
-    "cond": ""
+    "cond": "当日受取限定",
+    "what": "無料写真プリント",
+    "where": "Walgreens"
    },
-   "dup": "d674896cff6d",
-   "date": null
+   "date": null,
+   "dup": "d674896cff6d"
   },
   {
    "id": "ab426ee5d773",
@@ -8202,7 +7430,7 @@
    "ja": "最大60%オフ+追加20%オフ",
    "jaVia": "gemini",
    "date": null,
-   "dup": "e950b476f3ce"
+   "dup": "66bff111d34b"
   },
   {
    "id": "8e135655ceca",
@@ -10292,48 +9520,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "e846931b91dc",
-   "title": "\"Remnants of 150 Years at Texas A&M University\" Exhibit at Cushing Library",
-   "link": "https://www.destinationbryan.com/events/a-legacy-built-of-brick-stone-remnants-of-150-years-at-texas-a-m-university/",
-   "source": "Destination Bryan",
-   "posted": "2026-11-27T23:32Z",
-   "firstSeen": "2026-11-27T23:32Z",
-   "expires": "2026-11-30",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-11-30",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Arts & Culture"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Cushing Library",
-    "item": "A&M の150年を振り返る展示",
-    "when": "11/30(月)〜",
-    "cond": "展示",
-    "what": "A&M150年展",
-    "where": "Cushing Library"
-   },
-   "ja": "A&M の150年を振り返る展示",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-11-30",
-   "freebie": null
   },
   {
    "id": "e90c5416154a",
@@ -12842,7 +12028,7 @@
     "when": "",
     "cond": ""
    },
-   "dup": "347026f5b38a"
+   "dup": "9b0d8ddf7368"
   },
   {
    "id": "dfb1ebf0af24",
@@ -16482,7 +15668,7 @@
     "when": "",
     "cond": ""
    },
-   "dup": "0e1ec5134b99"
+   "dup": "120a717056f6"
   },
   {
    "id": "a891f9565deb",
@@ -16725,45 +15911,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "1b735b191030",
-   "title": "Dunkin’ Deals & Freebies: Free Donut Fridays + Free Coffee for The First Million People on Nov. 30!",
-   "link": "https://thefreebieguy.com/best-dunkin-deals-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-26T22:22Z",
-   "firstSeen": "2026-11-27T04:36Z",
-   "expires": "2026-11-30",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/04/Free-Iced-Coffee-Dunkin-TFG-840x630.png",
-   "hot": true,
-   "stores": [
-    "Dunkin'"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-11-30"
-   },
-   "sum": {
-    "store": "Dunkin'",
-    "item": "Dunkin' 金曜ドーナツ無料＋11/30コーヒー無料",
-    "when": "金曜/11/30(月)",
-    "cond": "コーヒーは先着100万人",
-    "what": "ドーナツ・珈琲無料",
-    "where": "Dunkin'"
-   },
-   "ja": "Dunkin' 金曜ドーナツ無料＋11/30コーヒー無料",
-   "jaVia": "claude",
-   "date": "2026-11-30"
   },
   {
    "id": "b92d76abc62e",
@@ -31597,44 +30744,6 @@
    "date": null
   },
   {
-   "id": "e5fe29dc31c9",
-   "title": "Dunkin Donuts: Free Hot Or Iced Coffee On 11/30",
-   "link": "https://www.doctorofcredit.com/dunkin-donuts-free-hot-or-iced-coffee-on-11-30/",
-   "source": "Doctor of Credit",
-   "posted": "2026-11-23T19:56Z",
-   "firstSeen": "2026-11-24T00:55Z",
-   "expires": "2026-11-30",
-   "thumb": null,
-   "hot": true,
-   "stores": [
-    "Dunkin'"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-11-30"
-   },
-   "sum": {
-    "store": "Dunkin'",
-    "item": "Dunkin'でホット・アイスコーヒーが無料",
-    "when": "11/30(月)",
-    "what": "コーヒー無料",
-    "where": "Dunkin'"
-   },
-   "ja": "Dunkin'でホット・アイスコーヒーが無料",
-   "jaVia": "claude",
-   "date": "2026-11-30"
-  },
-  {
    "id": "e50e88fdeaea",
    "title": "8-Pound Weighted Vest Only $9 on Amazon",
    "link": "https://hip2save.com/deals/weighted-vest/",
@@ -35310,8 +34419,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "b8df4b9fbb1f"
+   "date": null
   },
   {
    "id": "a5375077cc97",
@@ -40689,40 +39797,6 @@
    "date": null
   },
   {
-   "id": "8fe5c4798310",
-   "title": "Jason’s Deli Deals | $5 Entrées on November 30th!",
-   "link": "https://thefreebieguy.com/jasons-deli-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-20T22:50Z",
-   "firstSeen": "2026-11-21T02:19Z",
-   "expires": "2026-11-30",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Jasons-Deli-5-Select-Menu-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Jason's Deli"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Jason's Deli のお得情報 | 11 月 30 日は前菜が 5 ドル！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Jason's Deli",
-    "item": "Jason's Deli のお得情報 | 11 月 30 日は前菜が 5 ドル！",
-    "when": "11/30(月)まで",
-    "cond": ""
-   },
-   "date": "2026-11-30"
-  },
-  {
    "id": "0a32e4fb77f6",
    "title": "Gingerbread House and Christmas Cookie Kits Only $10 at Target!",
    "link": "https://thefreebieguy.com/gingerbread-house-kits-and-christmas-cookie-kits/",
@@ -42633,45 +41707,6 @@
    }
   },
   {
-   "id": "75f5ca0318f3",
-   "title": "Dunkin Donuts: 1 Million FREE Coffee Codes on November 30th!",
-   "link": "https://moneysavingmom.com/dunkin-donuts-free-refreshers-promo-code-today-only/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-20T15:54Z",
-   "firstSeen": "2026-11-20T21:09Z",
-   "expires": "2026-11-30",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2023/04/Screen-Shot-2023-04-17-at-6.58.23-AM.png",
-   "hot": true,
-   "stores": [
-    "Dunkin'"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-11-30"
-   },
-   "sum": {
-    "store": "Dunkin'",
-    "item": "Dunkin' 無料コーヒーコード100万件",
-    "when": "11/30(月)",
-    "cond": "先着",
-    "what": "コーヒー無料",
-    "where": "Dunkin'"
-   },
-   "ja": "Dunkin' 無料コーヒーコード100万件",
-   "jaVia": "claude",
-   "date": "2026-11-30"
-  },
-  {
    "id": "ef938abada85",
    "title": "Turtle Level Tool Only $3.xx on Amazon (Reg $10)",
    "link": "https://thefreebieguy.com/turtle-spirit-level/",
@@ -43686,45 +42721,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "5e863900fa99",
-   "title": "Dunkin’ Giving Away 1 MILLION Free Coffees on November 30th (Rewards Members Only!)",
-   "link": "https://hip2save.com/deals/dunkin-rewards/",
-   "source": "Hip2Save",
-   "posted": "2026-11-20T12:33Z",
-   "firstSeen": "2026-11-20T12:57Z",
-   "expires": "2026-11-30",
-   "thumb": "https://hip2save.com/wp-content/uploads/2022/05/man-holding-ice-coffee-from-dunkin.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Dunkin'"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-11-30"
-   },
-   "sum": {
-    "store": "Dunkin'",
-    "item": "Dunkin' 100万杯の無料コーヒー",
-    "when": "11/30(月)",
-    "cond": "会員限定",
-    "what": "コーヒー無料",
-    "where": "Dunkin'"
-   },
-   "ja": "Dunkin' 100万杯の無料コーヒー",
-   "jaVia": "claude",
-   "date": "2026-11-30"
   },
   {
    "id": "d32274d570f5",
@@ -56265,7 +55261,8 @@
     "when": "",
     "cond": ""
    },
-   "date": null
+   "date": null,
+   "dup": "e498835547d8"
   },
   {
    "id": "453a79410976",
@@ -57385,46 +56382,6 @@
    }
   },
   {
-   "id": "ddb9412b0dc5",
-   "title": "Chipotle: Purchase $50 Giftcard, Get $10 Promotional Code (11/27-11/30)",
-   "link": "https://www.doctorofcredit.com/chipotle-purchase-50-giftcard-get-10-promotional-code-11-27-11-30/",
-   "source": "Doctor of Credit",
-   "posted": "2026-11-16T20:09Z",
-   "firstSeen": "2026-11-16T22:07Z",
-   "expires": "2026-11-30",
-   "thumb": null,
-   "hot": false,
-   "stores": [
-    "Chipotle"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "coupon",
-    "gc"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "gift": {
-    "grocery": false
-   },
-   "sum": {
-    "store": "Chipotle",
-    "item": "Chipotle の$50ギフトカード購入で$10コード",
-    "when": "11/27〜11/30",
-    "cond": "コード入力",
-    "what": "$50で$10還元",
-    "where": "Chipotle"
-   },
-   "date": "2026-11-27",
-   "ja": "Chipotle の$50ギフトカード購入で$10コード",
-   "jaVia": "claude"
-  },
-  {
    "id": "9ec941f59678",
    "title": "One million lights and decades of tradition: Christmas in the Park is back starting Nov. 26",
    "link": "https://blog.cstx.gov/2026/11/16/one-million-lights-and-decades-of-tradition-christmas-in-the-park-is-back-starting-nov-26/",
@@ -57635,8 +56592,7 @@
     "item": "*大人気* Targetでファミリー向けブーツが40%オフ！",
     "when": "",
     "cond": ""
-   },
-   "dup": "db1f50c6ae44"
+   }
   },
   {
    "id": "d9a10796eb9a",
@@ -58734,8 +57690,7 @@
     "item": "レディースイニシャルリングがAmazonでわずか$3.xx（通常価格$10）",
     "when": "",
     "cond": ""
-   },
-   "dup": "19c8898e7f60"
+   }
   },
   {
    "id": "4934a8c37ca9",
@@ -59822,47 +58777,6 @@
    "date": null
   },
   {
-   "id": "fb51494ff369",
-   "title": "Shake Shack Deals | BOGO Free ShackBurgers through November 30th!",
-   "link": "https://thefreebieguy.com/shake-shack-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-13T19:45Z",
-   "firstSeen": "2026-11-13T22:40Z",
-   "expires": "2026-11-30",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Shake-Shack-Free-Sandwiches-in-October-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Shake Shack"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free",
-    "bogo"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-11-30",
-    "bogo": true
-   },
-   "sum": {
-    "store": "Shake Shack",
-    "item": "Shake Shack の ShackBurger 1つ買うと1つ無料",
-    "when": "〜11/30",
-    "cond": "1個購入",
-    "what": "BOGOバーガー",
-    "where": "Shake Shack"
-   },
-   "ja": "Shake Shack の ShackBurger 1つ買うと1つ無料",
-   "jaVia": "claude",
-   "date": "2026-11-30"
-  },
-  {
    "id": "8528f040048a",
    "title": "Uber One Member Days (11/16–12/1): 15% Off Gift Cards, $40 Off $100 at Best Buy, 15% Back On Hotels & More",
    "link": "https://www.doctorofcredit.com/uber-one-member-days-11-16-12-1-15-off-gift-cards-40-off-100-at-best-buy-15-back-on-hotels-more/",
@@ -59981,40 +58895,6 @@
     "where": "CS"
    },
    "date": "2026-12-05"
-  },
-  {
-   "id": "3e7ae035ad4e",
-   "title": "Great Wolf Lodge Black Friday Deals | Stays from $89/Night!",
-   "link": "https://thefreebieguy.com/great-wolf-lodge-deals-and-coupon-codes/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-09T19:26Z",
-   "firstSeen": "2026-11-10T02:10Z",
-   "expires": "2026-11-30",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/11/Great-Wolf-Lodge-840x630.png",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Great Wolf Lodge",
-    "item": "宿泊が$89〜",
-    "when": "〜11/30",
-    "cond": "ブラックフライデー",
-    "what": "宿泊割引",
-    "where": "Great Wolf Lodge"
-   },
-   "ja": "宿泊が$89〜",
-   "jaVia": "gemini",
-   "date": "2026-11-30"
   },
   {
    "id": "d43e562fb9b0",
