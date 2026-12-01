@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-01T19:27Z",
- "count": 1769,
+ "count": 1777,
  "stats": {
   "h2s": {
    "read": 100,
@@ -155,13 +155,15 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "Wayfairスプリングサイバーウィークセール＋送料無料＝家具が最大75%オフ",
-   "jaVia": "mymemory",
+   "ja": "Wayfair サイバーウィーク:家具最大75%引・送料無料",
+   "jaVia": "claude",
    "sum": {
-    "store": "",
-    "item": "Wayfairスプリングサイバーウィークセール＋送料無料＝家具が最大75%オフ",
+    "store": "Wayfair",
+    "item": "Wayfair サイバーウィーク:家具最大75%引・送料無料",
     "when": "",
-    "cond": ""
+    "cond": "送料無料",
+    "what": "家具最大75%引",
+    "where": "Wayfair"
    },
    "date": null
   },
@@ -505,12 +507,12 @@
    },
    "sum": {
     "store": "Circle K",
-    "item": "フード、洗車、ギフトカードなど",
+    "item": "Circle K 無料フード・洗車1万回・ギフトカード5千枚を配布",
     "what": "無料フード・洗車",
     "where": "Circle K"
    },
-   "ja": "フード、洗車、ギフトカードなど",
-   "jaVia": "gemini",
+   "ja": "Circle K 無料フード・洗車1万回・ギフトカード5千枚を配布",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -1036,12 +1038,12 @@
    "freebie": null,
    "sum": {
     "store": "Best Buy",
-    "item": "HP、Sony、Samsung等の特価",
-    "what": "家電など割引",
+    "item": "Best Buy サイバーウィーク:HP・Sony・Samsung等が特価",
+    "what": "サイバー特価",
     "where": "Best Buy"
    },
-   "ja": "HP、Sony、Samsung等の特価",
-   "jaVia": "gemini",
+   "ja": "Best Buy サイバーウィーク:HP・Sony・Samsung等が特価",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -1138,13 +1140,13 @@
    },
    "sum": {
     "store": "Jersey Mike's",
-    "item": "Shore Points無料ポイント",
-    "cond": "勝敗予想ゲーム",
-    "what": "無料ポイント",
+    "item": "NFL予想ゲームでShoreポイントをもらえる",
+    "cond": "NFL Predictorゲーム参加",
+    "what": "ポイント進呈",
     "where": "Jersey Mike's"
    },
-   "ja": "Shore Points無料ポイント",
-   "jaVia": "gemini",
+   "ja": "NFL予想ゲームでShoreポイントをもらえる",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -1273,12 +1275,12 @@
    },
    "sum": {
     "store": "Amazon",
-    "item": "配達員へ無料で$5のチップを贈呈",
-    "what": "無料$5チップ",
+    "item": "Amazon 配達ドライバーに$5を無料で贈れる",
+    "what": "配達員に$5無料",
     "where": "Amazon"
    },
-   "ja": "配達員へ無料で$5のチップを贈呈",
-   "jaVia": "gemini",
+   "ja": "Amazon 配達ドライバーに$5を無料で贈れる",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -1468,12 +1470,12 @@
    "freebie": null,
    "sum": {
     "store": "Walmart",
-    "item": "サイバーマンデー対象商品の追加値下げ",
-    "what": "セール延長値下げ",
+    "item": "Walmartのサイバーマンデー特価が延長、さらに値下げも",
+    "what": "CM特価が延長",
     "where": "Walmart"
    },
-   "ja": "サイバーマンデー対象商品の追加値下げ",
-   "jaVia": "gemini",
+   "ja": "Walmartのサイバーマンデー特価が延長、さらに値下げも",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2683,12 +2685,12 @@
    },
    "sum": {
     "store": "Murphy USA",
-    "item": "キャンディバー1本",
-    "what": "無料お菓子",
+    "item": "Murphy USA 30日間特典:100 Grand等のバーが無料",
+    "what": "キャンディ無料",
     "where": "Murphy USA"
    },
-   "ja": "キャンディバー1本",
-   "jaVia": "gemini",
+   "ja": "Murphy USA 30日間特典:100 Grand等のバーが無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2884,13 +2886,13 @@
     "roundup": true
    },
    "sum": {
-    "item": "フード・ドリンクのセール・無料",
-    "when": "2026-12-02",
-    "what": "お得情報まとめ",
-    "where": "Smoothie King他"
+    "item": "火曜の飲食特典まとめ:Smoothie King・McDonald's等",
+    "when": "12/1(火)",
+    "what": "火曜の格安特典",
+    "where": "Smoothie King等"
    },
-   "ja": "フード・ドリンクのセール・無料",
-   "jaVia": "gemini",
+   "ja": "火曜の飲食特典まとめ:Smoothie King・McDonald's等",
+   "jaVia": "claude",
    "date": "2026-12-02"
   },
   {
@@ -2922,13 +2924,13 @@
    },
    "sum": {
     "store": "Target",
-    "item": "スタンレーのオーナメント",
-    "cond": "Target Circle 360会員",
-    "what": "無料ギフト",
+    "item": "Target Circle360会員にStanleyキーホルダー無料",
+    "cond": "Circle 360会員",
+    "what": "無料ギフト進呈",
     "where": "Target"
    },
-   "ja": "スタンレーのオーナメント",
-   "jaVia": "gemini",
+   "ja": "Target Circle360会員にStanleyキーホルダー無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -3164,13 +3166,13 @@
     "when": null
    },
    "sum": {
-    "item": "サンタ写真、レゴ、クッキー他",
+    "item": "サンタ撮影・LEGO・クッキー等、12月の無料・セールまとめ",
     "when": "12月",
-    "what": "無料写真やレゴ",
+    "what": "12月の無料まとめ",
     "where": "各種店舗"
    },
-   "ja": "サンタ写真、レゴ、クッキー他",
-   "jaVia": "gemini",
+   "ja": "サンタ撮影・LEGO・クッキー等、12月の無料・セールまとめ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -3202,12 +3204,12 @@
    },
    "sum": {
     "store": "WalkingPad",
-    "item": "ウォーキングパッド$135引+マット",
-    "what": "$135引+無料品",
-    "where": "オンライン"
+    "item": "WalkingPad $135引き+マット無料",
+    "what": "$135引+マット",
+    "where": "WalkingPad"
    },
-   "ja": "ウォーキングパッド$135引+マット",
-   "jaVia": "gemini",
+   "ja": "WalkingPad $135引き+マット無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -3918,13 +3920,13 @@
     "when": null
    },
    "sum": {
-    "item": "クリスマスツリー伐採許可証",
-    "cond": "学生パス提示",
-    "what": "無料許可証",
+    "item": "Every Kid Outdoorsパスで学生がツリー許可証を無料取得",
+    "cond": "Every Kid Outdoorsパス保持の学生",
+    "what": "ツリー許可証無料",
     "where": "Every Kid Outdoors"
    },
-   "ja": "クリスマスツリー伐採許可証",
-   "jaVia": "gemini",
+   "ja": "Every Kid Outdoorsパスで学生がツリー許可証を無料取得",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -4693,13 +4695,13 @@
     "when": null
    },
    "sum": {
-    "item": "誕生日特典まとめ（197店舗）",
+    "item": "誕生日特典197店まとめ(食べ物・グッズ・割引)",
     "when": "2026年",
-    "what": "誕生日特典",
-    "where": "全197店舗"
+    "what": "誕生日特典まとめ",
+    "where": "各店"
    },
-   "ja": "誕生日特典まとめ（197店舗）",
-   "jaVia": "gemini",
+   "ja": "誕生日特典197店まとめ(食べ物・グッズ・割引)",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -4795,13 +4797,14 @@
    },
    "sum": {
     "store": "Dunkin'",
-    "item": "毎週金曜ドーナツ無料ほか",
+    "item": "Dunkin' 金曜はドーナツ無料、12/2から新ホリデーメニュー",
     "cond": "会員限定",
-    "what": "無料ドーナツ",
-    "where": "Dunkin'"
+    "what": "金曜ドーナツ無料",
+    "where": "Dunkin'",
+    "when": "毎週金曜・12/2新メニュー"
    },
-   "ja": "毎週金曜ドーナツ無料ほか",
-   "jaVia": "gemini",
+   "ja": "Dunkin' 金曜はドーナツ無料、12/2から新ホリデーメニュー",
+   "jaVia": "claude",
    "date": "2026-12-02"
   },
   {
@@ -5290,15 +5293,15 @@
    "family": true,
    "localDate": "2026-12-05",
    "freebie": null,
-   "ja": "クリスマスパレードと「Christmas in the Park」",
-   "jaVia": "gemini-ev",
+   "ja": "土曜のパレードとChristmas in the Park(ドローンショー)",
+   "jaVia": "claude-ev",
    "sum": {
-    "store": "Beachy Central Park (College Station)",
-    "item": "クリスマスパレードと「Christmas in the Park」",
-    "when": "12/5(土) 15:30〜",
-    "cond": "無料・家族向け",
-    "what": "クリスマス祭",
-    "where": "Beachy中央公園"
+    "store": "Central Park",
+    "item": "土曜のパレードとChristmas in the Park(ドローンショー)",
+    "when": "12/5(土)",
+    "cond": "家族向け",
+    "what": "パレード+ドローン",
+    "where": "CS Central Park"
    },
    "date": "2026-12-05"
   },
@@ -5464,14 +5467,14 @@
     "when": null,
     "bogo": true
    },
-   "ja": "トーストサンドイッチ1個購入で1個無料",
-   "jaVia": "gemini",
+   "ja": "Jimmy John's 焼きサンド 1つ買うと1つ無料",
+   "jaVia": "claude",
    "sum": {
     "store": "Jimmy John's",
-    "item": "トーストサンドイッチ1個購入で1個無料",
+    "item": "Jimmy John's 焼きサンド 1つ買うと1つ無料",
     "when": "",
     "cond": "1個購入",
-    "what": "BOGOサンド",
+    "what": "サンド1+1無料",
     "where": "Jimmy John's"
    },
    "date": null
@@ -7278,14 +7281,14 @@
     "kind": "store",
     "when": null
    },
-   "ja": "ペットとサンタの記念写真撮影",
-   "jaVia": "gemini",
+   "ja": "PetSmart ペットとサンタの無料撮影会",
+   "jaVia": "claude",
    "sum": {
     "store": "PetSmart",
-    "item": "ペットとサンタの記念写真撮影",
+    "item": "PetSmart ペットとサンタの無料撮影会",
     "when": "",
-    "cond": "",
-    "what": "無料サンタ写真",
+    "cond": "ペット同伴",
+    "what": "サンタ撮影が無料",
     "where": "PetSmart"
    },
    "date": null
@@ -7352,15 +7355,15 @@
    ],
    "family": true,
    "freebie": null,
-   "ja": "クリスマスイルミネーションコンテスト",
-   "jaVia": "gemini-ev",
+   "ja": "BTU主催2026年クリスマス照明コンテストの開催発表",
+   "jaVia": "claude-ev",
    "sum": {
-    "store": "Brazos Valley",
-    "item": "クリスマスイルミネーションコンテスト",
+    "store": "BTU",
+    "item": "BTU主催2026年クリスマス照明コンテストの開催発表",
     "when": "2026年冬",
     "cond": "一般向け",
-    "what": "ライトコンテスト",
-    "where": "ブラゾスバレー"
+    "what": "イルミコンテスト",
+    "where": "Brazos Valley"
    },
    "date": null
   },
@@ -8871,13 +8874,15 @@
     "grocery": true
    },
    "date": null,
-   "ja": "Costco.com：100ドルのNetflix eギフトカードが89.99ドル（2枚限り）",
-   "jaVia": "mymemory",
+   "ja": "Costco.com Netflix $100ギフトカードが$89.99",
+   "jaVia": "claude",
    "sum": {
     "store": "Costco",
-    "item": "Costco.com：100ドルのNetflix eギフトカードが89.99ドル（2枚限り）",
+    "item": "Costco.com Netflix $100ギフトカードが$89.99",
     "when": "",
-    "cond": ""
+    "cond": "1人2枚まで・オンライン",
+    "what": "$10引ギフト券",
+    "where": "Costco"
    }
   },
   {
@@ -9616,14 +9621,14 @@
    "event": "black-friday",
    "eventNews": false,
    "freebie": null,
-   "ja": "タオル$2.99、布団$19.99等",
-   "jaVia": "gemini",
+   "ja": "JCPenney BF特価:タオル$2.99・掛布団$19.99・ブーツ",
+   "jaVia": "claude",
    "sum": {
     "store": "JCPenney",
-    "item": "タオル$2.99、布団$19.99等",
+    "item": "JCPenney BF特価:タオル$2.99・掛布団$19.99・ブーツ",
     "when": "",
     "cond": "",
-    "what": "BFセール",
+    "what": "タオル$2.99ほか",
     "where": "JCPenney"
    },
    "date": null
@@ -9650,15 +9655,15 @@
    "event": "black-friday",
    "eventNews": false,
    "freebie": null,
-   "ja": "映画チケット＋ポップコーンが$10",
-   "jaVia": "gemini",
+   "ja": "AMC ブラックフライデー:映画券+ポップコーンが1人$10",
+   "jaVia": "claude",
    "sum": {
     "store": "AMC Theatres",
-    "item": "映画チケット＋ポップコーンが$10",
+    "item": "AMC ブラックフライデー:映画券+ポップコーンが1人$10",
     "when": "",
     "cond": "",
-    "what": "映画セット$10",
-    "where": "AMC Theatres"
+    "what": "映画券+軽食$10",
+    "where": "AMC"
    },
    "date": null
   },
@@ -10035,13 +10040,13 @@
    },
    "sum": {
     "store": "Macy's",
-    "item": "$10ギフトカード",
-    "when": "12/5〜12/6",
-    "what": "無料ギフトカード",
+    "item": "Macy's 12/5・6に無料$10ギフトカードを探せる",
+    "when": "12/5・12/6",
+    "what": "$10ギフト券探し",
     "where": "Macy's"
    },
-   "ja": "$10ギフトカード",
-   "jaVia": "gemini",
+   "ja": "Macy's 12/5・6に無料$10ギフトカードを探せる",
+   "jaVia": "claude",
    "date": "2026-12-05"
   },
   {
@@ -10509,11 +10514,11 @@
    "event": "black-friday",
    "eventNews": false,
    "freebie": null,
-   "ja": "年間パスなどが割引",
-   "jaVia": "gemini",
+   "ja": "GetOut 家族向け年間パスのBF割引+Hip2Save限定割引",
+   "jaVia": "claude",
    "sum": {
     "store": "GetOut",
-    "item": "年間パスなどが割引",
+    "item": "GetOut 家族向け年間パスのBF割引+Hip2Save限定割引",
     "when": "",
     "cond": "BFセール",
     "what": "年間パス割引",
@@ -10618,13 +10623,15 @@
    "gift": {
     "grocery": false
    },
-   "ja": "ターゲット：ターゲットギフトカードが10%オフ（12月5日～12月6日）、最大50ドルオフ",
-   "jaVia": "mymemory",
+   "ja": "Target ギフトカード10%引(最大$50引)",
+   "jaVia": "claude",
    "sum": {
     "store": "Target",
-    "item": "ターゲット：ターゲットギフトカードが10%オフ（12月5日～12月6日）、最大50ドルオフ",
-    "when": "12/6(日)まで",
-    "cond": ""
+    "item": "Target ギフトカード10%引(最大$50引)",
+    "when": "12/5〜12/6",
+    "cond": "最大$50引",
+    "what": "ギフト券10%引",
+    "where": "Target"
    },
    "date": "2026-12-06"
   },
@@ -12993,13 +13000,13 @@
    "eventNews": false,
    "sum": {
     "store": "Aggieland Safari",
-    "item": "Aggieland Safari でサンタに会える日",
+    "item": "動物園でサンタに会える",
     "when": "12/5(土)",
-    "cond": "子供向け",
+    "cond": "家族向け・入場料",
     "what": "サファリでサンタ",
-    "where": "Aggieland Safa…"
+    "where": "Aggieland"
    },
-   "ja": "Aggieland Safari でサンタに会える日",
+   "ja": "動物園でサンタに会える",
    "jaVia": "claude-ev",
    "outing": [
     "動物",
@@ -13036,12 +13043,13 @@
    "eventNews": false,
    "sum": {
     "store": "Brazos Center",
-    "item": "第44回クリスマス手工芸品ショー",
+    "item": "第44回クリスマス手工芸展(〜12/6)",
     "when": "12/5(土)〜12/6(日)",
-    "what": "クリスマス工芸展",
-    "where": "Brazos Center"
+    "what": "クリスマス手作り市",
+    "where": "Brazos Center",
+    "cond": "入場券あり"
    },
-   "ja": "第44回クリスマス手工芸品ショー",
+   "ja": "第44回クリスマス手工芸展(〜12/6)",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ",
@@ -13078,13 +13086,13 @@
    "eventNews": false,
    "sum": {
     "store": "Lake Walk Pavilion",
-    "item": "Lake Walk のホリデーナイトバザール",
-    "when": "12/5(土)",
-    "cond": "屋外",
-    "what": "夜のホリデー市",
+    "item": "Lake Walkのホリデー夜市",
+    "when": "12/5(土) 夜",
+    "cond": "無料",
+    "what": "夜のバザー",
     "where": "Lake Walk"
    },
-   "ja": "Lake Walk のホリデーナイトバザール",
+   "ja": "Lake Walkのホリデー夜市",
    "jaVia": "claude-ev",
    "outing": [
     "公園・屋外",
@@ -13121,13 +13129,13 @@
    "eventNews": false,
    "sum": {
     "store": "Lake Walk Pavilion",
-    "item": "ホリデーのラン大会 Tinsel Trot",
+    "item": "Lake Walkのクリスマス・ラン大会",
     "when": "12/5(土)",
     "cond": "要申込",
-    "what": "ホリデーラン",
+    "what": "ティンセルトロット",
     "where": "Lake Walk"
    },
-   "ja": "ホリデーのラン大会 Tinsel Trot",
+   "ja": "Lake Walkのクリスマス・ラン大会",
    "jaVia": "claude-ev",
    "outing": [
     "公園・屋外",
@@ -13164,12 +13172,13 @@
    "eventNews": false,
    "sum": {
     "store": "DeGallery",
-    "item": "DeGallery の第1土曜アートマーケット",
+    "item": "第1土曜のアート市",
     "when": "12/5(土)",
-    "what": "アート市",
-    "where": "DeGallery"
+    "what": "アートマーケット",
+    "where": "DeGallery",
+    "cond": "無料"
    },
-   "ja": "DeGallery の第1土曜アートマーケット",
+   "ja": "第1土曜のアート市",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -13288,13 +13297,13 @@
    },
    "sum": {
     "store": "Macy's",
-    "item": "ギフトカード",
+    "item": "Macy's ギフトカード宝探しで無料ギフトカードを獲得",
     "cond": "宝探しイベント参加",
-    "what": "無料ギフト券",
+    "what": "宝探しでギフト券",
     "where": "Macy's"
    },
-   "ja": "ギフトカード",
-   "jaVia": "gemini",
+   "ja": "Macy's ギフトカード宝探しで無料ギフトカードを獲得",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -17974,13 +17983,15 @@
     "kind": "store",
     "when": "2026-12-05"
    },
-   "ja": "12月5日にターゲットでLiquid I.V.を無料でゲット",
-   "jaVia": "mymemory",
+   "ja": "Target 12/5 Liquid I.V.を無料配布",
+   "jaVia": "claude",
    "sum": {
     "store": "Target",
-    "item": "12月5日にターゲットでLiquid I.V.を無料でゲット",
+    "item": "Target 12/5 Liquid I.V.を無料配布",
     "when": "12/5(土)",
-    "cond": ""
+    "cond": "",
+    "what": "LiquidIV無料",
+    "where": "Target"
    },
    "date": "2026-12-05"
   },
@@ -27823,13 +27834,13 @@
    "eventNews": false,
    "sum": {
     "store": "Sue Haswell Park",
-    "item": "Sue Haswell 公園のホリデー催し",
-    "when": "12/3(木)",
-    "cond": "屋外・家族向け",
-    "what": "公園のホリデー",
-    "where": "Sue Haswell Pa…"
+    "item": "公園のクリスマスイルミネーション",
+    "when": "12/3(木) 17:30",
+    "cond": "家族向け",
+    "what": "公園のイルミ",
+    "where": "Haswell公園"
    },
-   "ja": "Sue Haswell 公園のホリデー催し",
+   "ja": "公園のクリスマスイルミネーション",
    "jaVia": "claude-ev",
    "outing": [
     "公園・屋外",
@@ -27866,13 +27877,13 @@
    "eventNews": false,
    "sum": {
     "store": "Historic Downtown Bryan",
-    "item": "旧市街の月例 First Friday(音楽・催し)",
-    "when": "12/4(金)",
-    "cond": "屋外",
-    "what": "First Fri…",
-    "where": "ブライアン旧市街"
+    "item": "毎月第1金曜のダウンタウン路上イベント",
+    "when": "12/4(金) 17時",
+    "cond": "無料",
+    "what": "ファーストフライデー",
+    "where": "ダウンタウン"
    },
-   "ja": "旧市街の月例 First Friday(音楽・催し)",
+   "ja": "毎月第1金曜のダウンタウン路上イベント",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -27908,13 +27919,13 @@
    "eventNews": false,
    "sum": {
     "store": "Voices for Children",
-    "item": "First Friday でサンタと記念撮影",
+    "item": "ファーストフライデーでサンタと写真",
     "when": "12/4(金)",
     "cond": "子供向け",
-    "what": "サンタと写真",
-    "where": "ブライアン旧市街"
+    "what": "サンタと撮影",
+    "where": "ダウンタウン"
    },
-   "ja": "First Friday でサンタと記念撮影",
+   "ja": "ファーストフライデーでサンタと写真",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -27950,12 +27961,13 @@
    "eventNews": false,
    "sum": {
     "store": "Polite Coffee Roasters",
-    "item": "Polite Coffee のホリデーマーケット＋食品寄付",
+    "item": "フードドライブ付きホリデーマーケット",
     "when": "12/4(金)",
-    "what": "ホリデー市",
-    "where": "Polite Coffee"
+    "what": "ホリデーマーケット",
+    "where": "Polite Coffee",
+    "cond": "無料"
    },
-   "ja": "Polite Coffee のホリデーマーケット＋食品寄付",
+   "ja": "フードドライブ付きホリデーマーケット",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -27990,14 +28002,14 @@
    "event": null,
    "eventNews": false,
    "sum": {
-    "store": "The Theatre Company of Bryan/…",
-    "item": "家族向けの劇「赤鼻のトナカイ」",
+    "store": "The Theatre Company of BCS",
+    "item": "家族向け舞台「赤鼻のトナカイ」(〜12/6)",
     "when": "12/4(金)〜12/6(日)",
-    "cond": "家族向け・要チケット",
-    "what": "ルドルフの劇",
+    "cond": "チケット制",
+    "what": "ルドルフの舞台",
     "where": "Theatre Company"
    },
-   "ja": "家族向けの劇「赤鼻のトナカイ」",
+   "ja": "家族向け舞台「赤鼻のトナカイ」(〜12/6)",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -28013,7 +28025,7 @@
    "source": "Destination Bryan",
    "posted": "2026-11-24T23:32Z",
    "firstSeen": "2026-11-24T23:32Z",
-   "expires": "2026-12-05",
+   "expires": "2026-12-06",
    "thumb": null,
    "noAlert": true,
    "region": "College Station",
@@ -28033,13 +28045,13 @@
    "eventNews": false,
    "sum": {
     "store": "Rudder Auditorium",
-    "item": "Ballet Brazos のバレエ「くるみ割り人形」",
-    "when": "12/4(金)〜12/5(土)",
-    "cond": "要チケット",
+    "item": "バレエ「くるみ割り人形」(〜12/6)",
+    "when": "12/4(金)〜12/6(日)",
+    "cond": "チケット制",
     "what": "くるみ割り人形",
-    "where": "Rudder Auditor…"
+    "where": "Rudder講堂"
    },
-   "ja": "Ballet Brazos のバレエ「くるみ割り人形」",
+   "ja": "バレエ「くるみ割り人形」(〜12/6)",
    "jaVia": "claude-ev",
    "date": "2026-12-04",
    "freebie": null
@@ -28071,12 +28083,13 @@
    "eventNews": false,
    "sum": {
     "store": "Joyful Sips",
-    "item": "Joyful Sips のホリデーマーケット",
+    "item": "カフェのホリデーマーケット",
     "when": "12/5(土)",
     "what": "ホリデー市",
-    "where": "Joyful Sips"
+    "where": "Joyful Sips",
+    "cond": "無料"
    },
-   "ja": "Joyful Sips のホリデーマーケット",
+   "ja": "カフェのホリデーマーケット",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -58372,11 +58385,15 @@
    },
    "sum": {
     "store": "Dollar General",
-    "item": "",
+    "item": "Dollar General Roblox ギフトカード30%引",
     "when": "",
-    "cond": ""
+    "cond": "",
+    "what": "Roblox30%引",
+    "where": "Dollar General"
    },
-   "date": null
+   "date": null,
+   "ja": "Dollar General Roblox ギフトカード30%引",
+   "jaVia": "claude"
   },
   {
    "id": "22a3abde0fe5",
@@ -60172,13 +60189,13 @@
    "eventNews": false,
    "sum": {
     "store": "Lake Walk",
-    "item": "Lake Walk のランニングクラブ",
+    "item": "Lake Walkの週例ランニング会",
     "when": "12/4(金)",
     "what": "ランクラブ",
     "where": "Lake Walk",
-    "cond": "屋外"
+    "cond": "無料"
    },
-   "ja": "Lake Walk のランニングクラブ",
+   "ja": "Lake Walkの週例ランニング会",
    "jaVia": "claude-ev",
    "outing": [
     "公園・屋外",
@@ -60199,7 +60216,7 @@
    "thumb": null,
    "noAlert": true,
    "region": "College Station",
-   "localDate": "2026-11-28",
+   "localDate": "2026-12-02",
    "calendar": true,
    "hot": false,
    "stores": [],
@@ -60214,14 +60231,14 @@
    "event": null,
    "eventNews": false,
    "sum": {
-    "store": "The Kimbell Cultural Event Ce…",
-    "item": "飾り付けたツリーが並ぶ「Festival of Trees」",
-    "when": "〜12/4(金)",
-    "what": "ツリーの祭典",
+    "store": "The Kimbell",
+    "item": "ダウンタウンのクリスマスツリー展(〜12/4)",
+    "when": "12/2(水)〜12/4(金)",
+    "what": "クリスマスツリー展",
     "where": "The Kimbell",
     "cond": "家族向け"
    },
-   "ja": "飾り付けたツリーが並ぶ「Festival of Trees」",
+   "ja": "ダウンタウンのクリスマスツリー展(〜12/4)",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -60282,7 +60299,7 @@
    "expires": "2027-05-16",
    "thumb": null,
    "noAlert": true,
-   "localDate": "2026-11-28",
+   "localDate": "2026-12-02",
    "calendar": true,
    "hot": false,
    "stores": [],
@@ -60297,14 +60314,14 @@
    "event": null,
    "eventNews": false,
    "sum": {
-    "store": "George H.W. Bush Presidential…",
-    "item": "ブッシュ大統領図書館の特別展「E Pluribus Unum」",
-    "when": "〜2027/5/16",
-    "what": "米国史の特別展",
-    "where": "ブッシュ図書館博物館",
-    "cond": "博物館の展示"
+    "store": "George H.W. Bush Library",
+    "item": "ブッシュ大統領図書館のアメリカ史展(〜5/16)",
+    "when": "〜5/16 開催中",
+    "what": "ブッシュ図書館の展示",
+    "where": "Bush Library",
+    "cond": "博物館・展示"
    },
-   "ja": "ブッシュ大統領図書館の特別展「E Pluribus Unum」",
+   "ja": "ブッシュ大統領図書館のアメリカ史展(〜5/16)",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -60313,6 +60330,337 @@
    "freebie": null,
    "region": "College Station",
    "family": true
+  },
+  {
+   "id": "d6b251b167fe",
+   "title": "Winter Wonderland at Travis Fields",
+   "link": "https://events.bryantx.gov/default/Detail/2026-12-05-1100-Winter-Wonderland-at-Travis-Fields",
+   "source": "City of Bryan",
+   "posted": "2026-12-01T23:33Z",
+   "firstSeen": "2026-12-01T23:33Z",
+   "expires": "2026-12-05",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-05",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Holiday Events"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Travis Fields",
+    "item": "ミッドタウン公園の冬のイベント",
+    "when": "12/5(土) 11時",
+    "cond": "家族向け",
+    "what": "冬の遊び場",
+    "where": "Travis Fields"
+   },
+   "ja": "ミッドタウン公園の冬のイベント",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "0853f10ebbe0",
+   "title": "Holly & Hearth: A Boonville Christmas",
+   "link": "https://www.destinationbryan.com/events/holly_and_hearth_at_boonville_heritage_park/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-01T23:33Z",
+   "firstSeen": "2026-12-01T23:33Z",
+   "expires": "2026-12-05",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-05",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Holiday Events"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Boonville Heritage Park",
+    "item": "歴史公園のクリスマス催し",
+    "when": "12/5(土)",
+    "cond": "家族向け",
+    "what": "歴史公園のXmas",
+    "where": "Boonville公園"
+   },
+   "ja": "歴史公園のクリスマス催し",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "74f8cf90347a",
+   "title": "The Farmers' Market in Brazos County",
+   "link": "https://www.destinationbryan.com/events/the-farmers-market-in-brazos-county/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-01T23:33Z",
+   "firstSeen": "2026-12-01T23:33Z",
+   "expires": "2026-12-05",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-05",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Market"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Midtown Park",
+    "item": "毎週土曜のファーマーズマーケット",
+    "when": "毎週土曜",
+    "cond": "無料",
+    "what": "ファーマーズ市",
+    "where": "Midtown Park"
+   },
+   "ja": "毎週土曜のファーマーズマーケット",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "fadc4d000f54",
+   "title": "Rountree Market at Midtown Park",
+   "link": "https://www.destinationbryan.com/events/sunday-market-at-rountree/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-01T23:33Z",
+   "firstSeen": "2026-12-01T23:33Z",
+   "expires": "2026-12-06",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-06",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Market"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Midtown Park",
+    "item": "ミッドタウン公園の日曜マーケット",
+    "when": "12/6(日)",
+    "cond": "無料",
+    "what": "日曜マーケット",
+    "where": "Midtown Park"
+   },
+   "ja": "ミッドタウン公園の日曜マーケット",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-06"
+  },
+  {
+   "id": "276297de383f",
+   "title": "Holiday Showcase at the Brazos Valley Museum of Natural History",
+   "link": "https://www.destinationbryan.com/events/holiday-showcase/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-01T23:33Z",
+   "firstSeen": "2026-12-01T23:33Z",
+   "expires": "2026-12-08",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-08",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Family-Friendly"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Brazos Valley Museum of Natur…",
+    "item": "自然史博物館のホリデー展示",
+    "when": "12/8(火)",
+    "cond": "家族向け",
+    "what": "自然史博物館Xmas",
+    "where": "BV自然史博物館"
+   },
+   "ja": "自然史博物館のホリデー展示",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ",
+    "子供向け"
+   ],
+   "family": true,
+   "date": "2026-12-08"
+  },
+  {
+   "id": "066a41e0c2f5",
+   "title": "Merry & Bright Marketplace",
+   "link": "https://events.bryantx.gov/default/Detail/2026-12-12-1100-Merry-amp-Bright-Marketplace",
+   "source": "City of Bryan",
+   "posted": "2026-12-01T23:33Z",
+   "firstSeen": "2026-12-01T23:33Z",
+   "expires": "2026-12-13",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-12",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Market"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Bryan Legends",
+    "item": "ホリデーマーケット(〜12/13)",
+    "when": "12/12(土) 11時〜12/13",
+    "cond": "無料",
+    "what": "ホリデーマーケット",
+    "where": "Bryan Legends"
+   },
+   "ja": "ホリデーマーケット(〜12/13)",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "82cd2cef9816",
+   "title": "Downtown Bryan Holiday Stroll",
+   "link": "https://www.destinationbryan.com/events/annual/holiday-stroll-in-historic-downtown-bryan/",
+   "source": "City of Bryan",
+   "posted": "2026-12-01T23:33Z",
+   "firstSeen": "2026-12-01T23:33Z",
+   "expires": "2026-12-17",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-13",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Holiday Events"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Historic Downtown Bryan",
+    "item": "ダウンタウンのホリデー散策(〜12/17)",
+    "when": "12/13(日)〜12/17(木)",
+    "cond": "無料",
+    "what": "ホリデーストロール",
+    "where": "ダウンタウン"
+   },
+   "ja": "ダウンタウンのホリデー散策(〜12/17)",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-13"
+  },
+  {
+   "id": "cb5b14c36b00",
+   "title": "Downtown Bryan Lighted Parade",
+   "link": "https://events.bryantx.gov/default/Detail/2026-12-17-1900-Downtown-Bryan-Lighted-Parade-Presented-by-Xfinity",
+   "source": "City of Bryan",
+   "posted": "2026-12-01T23:33Z",
+   "firstSeen": "2026-12-01T23:33Z",
+   "expires": "2026-12-17",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-17",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Holiday Events"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Historic Downtown Bryan",
+    "item": "光のクリスマスパレード",
+    "when": "12/17(木) 19時",
+    "cond": "無料",
+    "what": "ライトアップ行列",
+    "where": "ダウンタウン"
+   },
+   "ja": "光のクリスマスパレード",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-17"
   }
  ]
 }
