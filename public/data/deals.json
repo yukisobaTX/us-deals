@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T21:51Z",
- "count": 1723,
+ "updated": "2026-12-03T22:20Z",
+ "count": 1724,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 26
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
@@ -12,19 +12,19 @@
   },
   "doc": {
    "read": 15,
-   "added": 2
+   "added": 0
   },
   "ffp": {
    "read": 20,
-   "added": 8
+   "added": 10
   },
   "msm": {
    "read": 75,
-   "added": 12
+   "added": 2
   },
   "tfg": {
    "read": 40,
-   "added": 10
+   "added": 1
   },
   "mws": {
    "read": 20,
@@ -55,15 +55,49 @@
    "added": 0
   },
   "ja": {
-   "gemini": 25,
+   "gemini": 7,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 3,
+   "geminiToday": 4,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "7dc2e9d55556",
+   "title": "Dollar General $5 Off $25 Scenarios for Saturday December 5th!",
+   "link": "https://thefreebieguy.com/dollar-general-saturday-scenarios-list/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-03T22:04Z",
+   "firstSeen": "2026-12-03T22:20Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Dollar-General-weekly-scenarios-for-Saturday-5-off-25-coupon-840x630.png",
+   "hot": false,
+   "stores": [
+    "Dollar General"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "12月5日（土）のDollar Generalで25ドル以上のお買い物で5ドル割引のシナリオ！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Dollar General",
+    "item": "12月5日（土）のDollar Generalで25ドル以上のお買い物で5ドル割引のシナリオ！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "4e91a280a3fa",
    "title": "Solid Cologne Gift Set Just $4.94 on Amazon (Regularly $10)",
@@ -198,8 +232,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "e222df636b35",
-   "date": null
+   "date": null,
+   "dup": "e222df636b35"
   },
   {
    "id": "04016ceff17b",
@@ -403,8 +437,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "04016ceff17b",
-   "date": null
+   "date": null,
+   "dup": "04016ceff17b"
   },
   {
    "id": "41a314062a51",
@@ -517,7 +551,7 @@
    "source": "The Freebie Guy",
    "posted": "2026-12-03T20:00Z",
    "firstSeen": "2026-12-03T21:51Z",
-   "expires": null,
+   "expires": "2026-12-04",
    "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Jimmy-Johns-National-Lampoons-Christmas-Vacations-Collab-and-Dickie-Freebie-thefreebieguy-840x630.png",
    "hot": true,
    "stores": [
@@ -659,7 +693,7 @@
    "source": "Doctor of Credit",
    "posted": "2026-12-03T19:31Z",
    "firstSeen": "2026-12-03T21:51Z",
-   "expires": null,
+   "expires": "2026-12-12",
    "thumb": null,
    "hot": true,
    "stores": [
@@ -928,8 +962,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "766107533b8f",
-   "date": null
+   "date": null,
+   "dup": "766107533b8f"
   },
   {
    "id": "8522c22529aa",
@@ -1031,8 +1065,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "82e2cfd2a85b",
-   "date": null
+   "date": null,
+   "dup": "82e2cfd2a85b"
   },
   {
    "id": "e7e7093281d3",
@@ -1129,13 +1163,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "PurComfyのおむつ＆ウェットティッシュキットがAmazonで送料込み45.xxドル（通常価格123ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "PurComfyのおむつ＆ウェットティッシュキットがAmazonで送料込み45.xxドル（通常価格123ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c7eabaee00bb",
@@ -1164,13 +1200,15 @@
    "gift": {
     "grocery": false
    },
+   "date": null,
+   "ja": "レストランのギフトカードのお得情報：25ドル分のKrispy Kreme eギフトカードが20ドルで手に入るほか、さらにお得な情報があります！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Krispy Kreme",
-    "item": "",
+    "item": "レストランのギフトカードのお得情報：25ドル分のKrispy Kreme eギフトカードが20ドルで手に入るほか、さらにお得な情報があります！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e96be45fc0e7",
@@ -1196,14 +1234,16 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Werner 6フィート踏み台はLowe'sでたったの$59（通常価格 119ドル） | 最大耐荷重113kg",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Werner 6フィート踏み台はLowe'sでたったの$59（通常価格 119ドル） | 最大耐荷重113kg",
     "when": "",
     "cond": ""
    },
-   "dup": "74d15e94130d",
-   "date": null
+   "dup": "74d15e94130d"
   },
   {
    "id": "36cd5ccdef85",
@@ -1229,13 +1269,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-09",
+   "ja": "ドミノ・ピザのお得情報 | 12月9日までピザが50%オフ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Domino's",
-    "item": "",
+    "item": "ドミノ・ピザのお得情報 | 12月9日までピザが50%オフ！",
     "when": "12/9(水)まで",
     "cond": ""
-   },
-   "date": "2026-12-09"
+   }
   },
   {
    "id": "db4188cd283c",
@@ -1261,13 +1303,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonプライム会員なら、光るキッズ用インラインスケートが送料込みで31.79ドルから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonプライム会員なら、光るキッズ用インラインスケートが送料込みで31.79ドルから",
     "when": "",
     "cond": "会員限定・子ども向け"
-   },
-   "date": null
+   }
   },
   {
    "id": "2a1919a9e031",
@@ -1293,13 +1337,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Firehouse Subsのお得情報 | ホリデーマッチアップで毎日プレイして無料の食事を獲得しましょう！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Firehouse Subs",
-    "item": "",
+    "item": "Firehouse Subsのお得情報 | ホリデーマッチアップで毎日プレイして無料の食事を獲得しましょう！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a9ce40b28575",
@@ -1400,13 +1446,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kohl's Cashの究極のプレゼントが12月5日～6日に登場します！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Kohl's Cashの究極のプレゼントが12月5日～6日に登場します！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5e366ad8c13c",
@@ -1432,13 +1480,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ブルーライトカット眼鏡3個セットがAmazonでたったの$3.99（通常価格$14）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ブルーライトカット眼鏡3個セットがAmazonでたったの$3.99（通常価格$14）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9f3216a9d98e",
@@ -1503,13 +1553,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-03",
+   "ja": "シナボン：クラシックロールが本日午後12時から4時まで1.25ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Cinnabon",
-    "item": "",
+    "item": "シナボン：クラシックロールが本日午後12時から4時まで1.25ドル！",
     "when": "12/3(木)まで 12-4PM",
     "cond": ""
    },
-   "date": "2026-12-03",
    "dup": "d60db6a74990"
   },
   {
@@ -1534,13 +1586,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "SiriusXMの3か月無料（最大78ドル相当）で、お気に入りのクリスマス音楽などを楽しみましょう",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "SiriusXMの3か月無料（最大78ドル相当）で、お気に入りのクリスマス音楽などを楽しみましょう",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "801a037ce6eb",
@@ -1566,13 +1620,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "屋外用常設クリスマスイルミネーションがAmazonで29.xxドルから（通常100ドル以上）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "屋外用常設クリスマスイルミネーションがAmazonで29.xxドルから（通常100ドル以上）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2c8c76cf538d",
@@ -1598,13 +1654,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースビーニー、イヤーマフ、手袋、マフラーのセットがAmazonでたったの$13.99（通常価格$26）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "レディースビーニー、イヤーマフ、手袋、マフラーのセットがAmazonでたったの$13.99（通常価格$26）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3278d041b0c7",
@@ -1630,13 +1688,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Carote 5QTホーロー鋳鉄ダッチオーブンがウォルマートでわずか$29.xx（通常価格$60）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Carote 5QTホーロー鋳鉄ダッチオーブンがウォルマートでわずか$29.xx（通常価格$60）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "141abfc6c9eb",
@@ -1662,13 +1722,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonでダイヤモンドペインティングキットが3.49ドルから | 楽しくておめでたいデザイン入り",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonでダイヤモンドペインティングキットが3.49ドルから | 楽しくておめでたいデザイン入り",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "de063ece2e37",
@@ -1694,13 +1756,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "スクイシー玩具のファンなら、Amazonのこのグリッターベア（通常価格$20）がきっと気に入るはず（$14）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "スクイシー玩具のファンなら、Amazonのこのグリッターベア（通常価格$20）がきっと気に入るはず（$14）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b5ddbe4303c8",
@@ -1726,13 +1790,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Target.comでLEGOのクリスマスセットがお得に | かわいいジンジャーブレッドハウスがたったの$27.99（通常価格$40）など！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "Target.comでLEGOのクリスマスセットがお得に | かわいいジンジャーブレッドハウスがたったの$27.99（通常価格$40）など！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "434303e46e57",
@@ -1758,13 +1824,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Aikoperの暖房器具がAmazonでたったの19.xxドル（通常価格40ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Aikoperの暖房器具がAmazonでたったの19.xxドル（通常価格40ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f75910f08837",
@@ -1827,13 +1895,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "MUK LUKS レディース ウィン スリッポン 冬用アンクルブーツがたったの$19.99（通常価格$70）！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "MUK LUKS レディース ウィン スリッポン 冬用アンクルブーツがたったの$19.99（通常価格$70）！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3ea5b3ecbf99",
@@ -1859,13 +1929,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "フレンチのグーミーズ・グリーンまたはミニオン・マスタードがAmazonで送料込みわずか$1.18",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "フレンチのグーミーズ・グリーンまたはミニオン・マスタードがAmazonで送料込みわずか$1.18",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "96ae7587a235",
@@ -1891,13 +1963,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "すべてのドミノ・ピザが 50% オフ（グルテンフリー＆チーズ入りクラストを含む）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Domino's",
-    "item": "",
+    "item": "すべてのドミノ・ピザが 50% オフ（グルテンフリー＆チーズ入りクラストを含む）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "875dfa12570b",
@@ -1960,13 +2034,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "DIYジャーナルキットがAmazonでたったの$9.99（ステッカー、ペン、グリッターテープなどを含む）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "DIYジャーナルキットがAmazonでたったの$9.99（ステッカー、ペン、グリッターテープなどを含む）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a0da418c7d29",
@@ -1992,13 +2068,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "話題のTree HutシェービングオイルがAmazonでたったの$5.xx（通常価格$11）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "話題のTree HutシェービングオイルがAmazonでたったの$5.xx（通常価格$11）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3dc86ce4f821",
@@ -2024,13 +2102,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*レア* Taco Bellギフトカードのお得情報：50ドル以上のご購入で20%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Taco Bell",
-    "item": "",
+    "item": "*レア* Taco Bellギフトカードのお得情報：50ドル以上のご購入で20%オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "19b190e9b5bf",
@@ -2056,13 +2136,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Aviaレディーススローチーショルダーバッグがウォルマートでわずか$7.40（通常価格$22）！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Aviaレディーススローチーショルダーバッグがウォルマートでわずか$7.40（通常価格$22）！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "725cb09f1378",
@@ -2073,6 +2155,38 @@
    "firstSeen": "2026-12-03T18:14Z",
    "expires": null,
    "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/walmart-stocking-stuffers-1-840x630.png",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Walmart",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "d72f52bcde5e",
+   "title": "Avia Women’s Quarter-Zip Pullover or Bomber Jacket just $10, plus more!",
+   "link": "https://moneysavingmom.com/athletic-works-womens-clothing-deals/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-03T16:20Z",
+   "firstSeen": "2026-12-03T22:20Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/Avia-Womens-Quarter-Zip-ScubaKnit-Pullover.jpg",
    "hot": false,
    "stores": [
     "Walmart"
@@ -2415,8 +2529,8 @@
    },
    "ja": "サイバーマンデーセール継続中",
    "jaVia": "gemini",
-   "dup": "b87b820c54de",
-   "date": null
+   "date": null,
+   "dup": "b87b820c54de"
   },
   {
    "id": "a731d4ce859a",
@@ -2577,8 +2691,7 @@
     "when": "",
     "cond": "子ども向け"
    },
-   "date": null,
-   "dup": "499dc1cac76f"
+   "date": null
   },
   {
    "id": "eed19075b444",
@@ -2776,8 +2889,8 @@
    },
    "ja": "ルドルフドーナツ無料",
    "jaVia": "gemini",
-   "dup": "833e40c5f186",
-   "date": null
+   "date": null,
+   "dup": "833e40c5f186"
   },
   {
    "id": "3f8924674aac",
@@ -3110,8 +3223,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "94f06423fae0"
+   "date": null
   },
   {
    "id": "cb73c87e4797",
@@ -3348,8 +3460,8 @@
     "when": "12/3(木)まで",
     "cond": ""
    },
-   "dup": "ef8d078e91f4",
-   "date": "2026-12-03"
+   "date": "2026-12-03",
+   "dup": "ef8d078e91f4"
   },
   {
    "id": "1485c41becb2",
@@ -3410,6 +3522,38 @@
    "freebie": null,
    "sum": {
     "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "92f5febef083",
+   "title": "Jumbo Squishy Dumpling Back in Stock for just $12.95, plus more!",
+   "link": "https://moneysavingmom.com/jumbo-squishy-dumpling-deal/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-03T12:11Z",
+   "firstSeen": "2026-12-03T22:20Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/Jumbo-Squishy-Dumpling-Sensory-Toy.jpg",
+   "hot": false,
+   "stores": [
+    "Lowe's"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Lowe's",
     "item": "",
     "when": "",
     "cond": ""
@@ -3709,8 +3853,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "fc1817b95790",
-   "date": null
+   "date": null,
+   "dup": "fc1817b95790"
   },
   {
    "id": "a7f178f29de4",
@@ -34007,7 +34151,7 @@
     "where": "Goodr"
    },
    "date": "2026-11-25",
-   "dup": "22226543ddce"
+   "dup": "431c9b0e9c1c"
   },
   {
    "id": "6d6106be6ef3",
@@ -34749,8 +34893,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "2467674426fd"
+   "date": null
   },
   {
    "id": "c331c1ad5fdc",
@@ -38810,7 +38953,7 @@
     "where": "Coach Outlet"
    },
    "date": null,
-   "dup": "e163f59b603c"
+   "dup": "f9528414e543"
   },
   {
    "id": "7456733bd31c",
@@ -51480,8 +51623,7 @@
     "item": "レディースのドレスアップカジュアル長袖ブラウスがAmazonでわずか$6.xx（通常価格$24）",
     "when": "",
     "cond": ""
-   },
-   "dup": "94f06423fae0"
+   }
   },
   {
    "id": "246e5a460167",
@@ -58198,74 +58340,6 @@
     "cond": "$30以上購入",
     "what": "還元率アップ",
     "where": "RebatesMe"
-   },
-   "date": null
-  },
-  {
-   "id": "a95d5e1edf22",
-   "title": "20+ Best Board Games Under $30",
-   "link": "https://moneysavingmom.com/20-gifts-for-board-game-lovers-under-30/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-18T22:00Z",
-   "firstSeen": "2026-11-19T03:32Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/01/Best-Board-Games-Under-30.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "30ドル未満のおすすめボードゲーム20選以上",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "30ドル未満のおすすめボードゲーム20選以上",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "6e6d8b3fcf04",
-   "title": "Hummingbird Solar Lantern Just $8.66 on Amazon (Reg. $25)",
-   "link": "https://hip2save.com/deals/solar-outdoor-lantern/",
-   "source": "Hip2Save",
-   "posted": "2026-11-18T21:55Z",
-   "firstSeen": "2026-11-18T21:59Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/QPPDER-Hummingbird-Solar-Lantern_e609da.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 65,
-   "price": 8.66,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ハチドリのソーラーランタンがAmazonでたったの$8.66（通常価格$25）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ハチドリのソーラーランタンがAmazonでたったの$8.66（通常価格$25）",
-    "when": "",
-    "cond": ""
    },
    "date": null
   },
