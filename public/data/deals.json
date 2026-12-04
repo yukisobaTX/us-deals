@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T09:43Z",
- "count": 1711,
+ "updated": "2026-12-04T11:19Z",
+ "count": 1709,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 14
+   "added": 3
   },
   "h2s-free": {
    "read": 100,
@@ -20,11 +20,11 @@
   },
   "msm": {
    "read": 75,
-   "added": 0
+   "added": 2
   },
   "tfg": {
    "read": 40,
-   "added": 2
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 0
+   "added": 1
   },
   "cstx": {
    "read": 5,
@@ -55,12 +55,11 @@
    "added": 0
   },
   "ja": {
-   "gemini": 0,
-   "geminiEvent": 0,
+   "gemini": 9,
+   "geminiEvent": 1,
    "mymemory": 25,
-   "geminiToday": 1,
-   "model": "gemini-flash-latest",
-   "geminiError": "HTTP Error 503: Service Unavailable {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}"
+   "geminiToday": 3,
+   "model": "gemini-flash-latest"
   }
  },
  "errors": [],
@@ -440,6 +439,38 @@
    "date": null
   },
   {
+   "id": "95027a865b98",
+   "title": "Comfrt Cyber Monday Sale Extended = EXTRA 30% Off Offer (Including Viral Sweatsuits & PJs)",
+   "link": "https://hip2save.com/deals/comfrt-clothing/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T00:20Z",
+   "firstSeen": "2026-12-04T11:19Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/06/Comfrt-Travel-Hoodie.jpg?resize=306,182",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 30,
+   "price": null,
+   "event": "cyber-monday",
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Comfrtのサイバーマンデーセール延長 = さらに30%オフのオファー（話題のスウェットスーツとパジャマを含む）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "Comfrtのサイバーマンデーセール延長 = さらに30%オフのオファー（話題のスウェットスーツとパジャマを含む）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "ad6db4e5e935",
    "title": "Beet Root Gummies Just $12.96 Shipped on Amazon | Supports Circulation & Heart Health",
    "link": "https://hip2save.com/deals/vitaup-beet-root-gummies/",
@@ -568,13 +599,15 @@
     "kind": "store",
     "when": "2026-12-08"
    },
-   "ja": "Scooter’s Coffee のお得情報 | 12 月 8 日に Squish を無料でプレゼント！",
-   "jaVia": "mymemory",
+   "ja": "スクイーズ無料",
+   "jaVia": "gemini",
    "sum": {
-    "store": "Scooter's Coffee",
-    "item": "Scooter’s Coffee のお得情報 | 12 月 8 日に Squish を無料でプレゼント！",
-    "when": "12/8(火)",
-    "cond": ""
+    "store": "Scooter’s Coffee",
+    "item": "スクイーズ無料",
+    "when": "12/8",
+    "cond": "",
+    "what": "無料グッズ",
+    "where": "Scooter’s"
    },
    "date": "2026-12-08"
   },
@@ -605,13 +638,15 @@
     "kind": "coupon",
     "when": "2026-12-07"
    },
-   "ja": "シェイク シャックのお得な情報 | 12 月 7 日まで、10 ドル以上のご注文でシャックバーガーが無料",
-   "jaVia": "mymemory",
+   "ja": "シャックバーガー無料",
+   "jaVia": "gemini",
    "sum": {
     "store": "Shake Shack",
-    "item": "シェイク シャックのお得な情報 | 12 月 7 日まで、10 ドル以上のご注文でシャックバーガーが無料",
-    "when": "12/7(月)",
-    "cond": ""
+    "item": "シャックバーガー無料",
+    "when": "〜12/7",
+    "cond": "$10以上購入",
+    "what": "無料バーガー",
+    "where": "Shake Shack"
    },
    "date": "2026-12-07"
   },
@@ -2754,13 +2789,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Avia レディース ピケニット プリーツ バブルヘム スコートがわずか$5（通常価格$24）！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Avia レディース ピケニット プリーツ バブルヘム スコートがわずか$5（通常価格$24）！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "76b279111a7b",
@@ -2786,13 +2823,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "LEGO Fortniteトマトヘッドセットが、ウォルマートキャッシュ適用後わずか$4.95。さらにポケモンやハリー・ポッターのお得情報も！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "LEGO Fortniteトマトヘッドセットが、ウォルマートキャッシュ適用後わずか$4.95。さらにポケモンやハリー・ポッターのお得情報も！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "82e2cfd2a85b",
@@ -2818,13 +2857,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ハニーナッツ・チェリオス朝食シリアルがAmazonでたったの$1.xx（通常価格$3）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ハニーナッツ・チェリオス朝食シリアルがAmazonでたったの$1.xx（通常価格$3）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a575f6580934",
@@ -2850,13 +2891,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "この可愛いディズニーのビーチタオル＆トートバッグセットは必見です！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "この可愛いディズニーのビーチタオル＆トートバッグセットは必見です！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6bbdd6019839",
@@ -2882,13 +2925,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Athletic Worksメンズソックス12足セットがたったの$10！クルー、アンクル、ノーショータイプなど！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Athletic Worksメンズソックス12足セットがたったの$10！クルー、アンクル、ノーショータイプなど！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "bb136bd08756",
@@ -2912,13 +2957,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Disney+のサブスクリプション会員様限定のオファー、無料特典、懸賞！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "Disney+のサブスクリプション会員様限定のオファー、無料特典、懸賞！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "dc0b15bac99a",
@@ -2944,13 +2991,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Capital One Shopping/オファー：サムズクラブで15～30%キャッシュバック",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Sam's Club",
-    "item": "",
+    "item": "Capital One Shopping/オファー：サムズクラブで15～30%キャッシュバック",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "eb3906459a66",
@@ -2976,13 +3025,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "グリンチのハーシーキス グリンチ ミルクチョコレート クリスマスキャンディがAmazonでたったの2ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "グリンチのハーシーキス グリンチ ミルクチョコレート クリスマスキャンディがAmazonでたったの2ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "62c9636b6269",
@@ -3008,13 +3059,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ローウェズのゴールドグリッターミニバケツがまもなく登場（新年のお楽しみに！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "ローウェズのゴールドグリッターミニバケツがまもなく登場（新年のお楽しみに！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "42f679091bd9",
@@ -3076,13 +3129,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ディズニーのVHSビデオにインスパイアされたビーチタオル＆トートバッグセットがAmazonで28.99ドルから（このジャケットを覚えていますか？！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ディズニーのVHSビデオにインスパイアされたビーチタオル＆トートバッグセットがAmazonで28.99ドルから（このジャケットを覚えていますか？！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "14eb06278ced",
@@ -3108,13 +3163,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazon Echo Show 8がAmazonでたったの60ドル（通常価格 200ドル）！一部のアカウントが対象！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazon Echo Show 8がAmazonでたったの60ドル（通常価格 200ドル）！一部のアカウントが対象！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d59c0bfdce98",
@@ -3140,13 +3197,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ステンレス製ボウルセットがAmazonでたったの$17.99（通常価格 30ドル）– ホリデーシーズンの焼き菓子作りの準備をしましょう",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ステンレス製ボウルセットがAmazonでたったの$17.99（通常価格 30ドル）– ホリデーシーズンの焼き菓子作りの準備をしましょう",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "85dd893dbe12",
@@ -3172,13 +3231,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "tarteのプランピングリップオイルがAmazonでたったの$10（通常価格$27）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "tarteのプランピングリップオイルがAmazonでたったの$10（通常価格$27）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "af655d8987f6"
   },
   {
@@ -3205,13 +3266,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "キッズ用インスタントプリントカメラがAmazonでたったの$14.xx（通常価格$46）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "キッズ用インスタントプリントカメラがAmazonでたったの$14.xx（通常価格$46）",
     "when": "",
     "cond": "子ども向け"
-   },
-   "date": null
+   }
   },
   {
    "id": "eed19075b444",
@@ -3237,13 +3300,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "お子様用のミニガーデンテラリウムがAmazonでわずか$5.xx（通常価格$12）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "お子様用のミニガーデンテラリウムがAmazonでわずか$5.xx（通常価格$12）",
     "when": "",
     "cond": "子ども向け"
-   },
-   "date": null
+   }
   },
   {
    "id": "2cea47745cf3",
@@ -3269,13 +3334,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "BITZEEインタラクティブトイがAmazonでわずか$11.xx（通常価格$20以上）！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "BITZEEインタラクティブトイがAmazonでわずか$11.xx（通常価格$20以上）！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "17d26d54e5a2",
@@ -3301,13 +3368,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ターゲットの今日の特売：スーツケースが50%オフ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ターゲットの今日の特売：スーツケースが50%オフ！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "0b2078fa674a",
@@ -3333,13 +3402,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ローウェズでオーロラプロジェクターが送料込みでわずか10.98ドル（子どもやティーン向けの楽しいギフトのアイデア！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "ローウェズでオーロラプロジェクターが送料込みでわずか10.98ドル（子どもやティーン向けの楽しいギフトのアイデア！）",
     "when": "",
     "cond": "子ども向け"
-   },
-   "date": null
+   }
   },
   {
    "id": "272d43a60352",
@@ -3365,13 +3436,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ゲルペン30本セットがAmazonでたったの$6.xx | 素晴らしいレビューと素敵なクリスマスプレゼント",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ゲルペン30本セットがAmazonでたったの$6.xx | 素晴らしいレビューと素敵なクリスマスプレゼント",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "10ae23d89a65",
@@ -3436,13 +3509,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ポータブルBluetooth防水スピーカーがWalmart.comでたったの$13.99（通常価格$46）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ポータブルBluetooth防水スピーカーがWalmart.comでたったの$13.99（通常価格$46）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "9ef28651ceba"
   },
   {
@@ -3506,13 +3581,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ロウズに話題のジャンボ・スクイッシー・ダンプリングが登場！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "ロウズに話題のジャンボ・スクイッシー・ダンプリングが登場！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c3dc50c83d70",
@@ -3538,13 +3615,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonで5ドル未満の最高のクリスマスプレゼント",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonで5ドル未満の最高のクリスマスプレゼント",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "0565abc6c94d"
   },
   {
@@ -30510,40 +30589,6 @@
    "sum": {
     "store": "Walmart",
     "item": "1500W PTCセラミック式暖房機がWalmart.comで送料込みわずか$39.99",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "5f75ee1c28ff",
-   "title": "NEW Gluten-Free Goldfish Crackers Available on Walmart.com",
-   "link": "https://hip2save.com/deals/gluten-free-goldfish-crackers/",
-   "source": "Hip2Save",
-   "posted": "2026-11-26T11:18Z",
-   "firstSeen": "2026-11-26T19:38Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/gluten-free-goldfish-crackers.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "新登場のグルテンフリー・ゴールドフィッシュ・クラッカーがWalmart.comで販売中",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "新登場のグルテンフリー・ゴールドフィッシュ・クラッカーがWalmart.comで販売中",
     "when": "",
     "cond": ""
    }
@@ -57799,74 +57844,6 @@
    "sum": {
     "store": "Amazon",
     "item": "Laifen SE LiteヘアドライヤーがAmazonで送料込みわずか$69.xx（通常価格$120）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "7f7b0fc9fe0a",
-   "title": "Prime Video Channels as low as $0.99/month!",
-   "link": "https://moneysavingmom.com/prime-members-video-channels-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-19T11:18Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/06/Prime-videos-630x383.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Prime Videoチャンネルが月額わずか0.99ドルから！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Prime Videoチャンネルが月額わずか0.99ドルから！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "5ba574726272",
-   "title": "Viral Medicube Skincare from $9.xx on Amazon | Over 80K Sold Last Month!",
-   "link": "https://thefreebieguy.com/medicube-sale-on-amazon/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-19T10:50Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/medicube-skincare-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "話題のMediCubeスキンケアがAmazonで$xxから | 先月8万個以上を販売！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "話題のMediCubeスキンケアがAmazonで$xxから | 先月8万個以上を販売！",
     "when": "",
     "cond": ""
    }
