@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T22:20Z",
- "count": 1724,
+ "updated": "2026-12-04T09:43Z",
+ "count": 1711,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 0
+   "added": 14
   },
   "h2s-free": {
    "read": 100,
@@ -20,11 +20,11 @@
   },
   "msm": {
    "read": 75,
-   "added": 2
+   "added": 0
   },
   "tfg": {
    "read": 40,
-   "added": 1
+   "added": 2
   },
   "mws": {
    "read": 20,
@@ -55,15 +55,566 @@
    "added": 0
   },
   "ja": {
-   "gemini": 7,
+   "gemini": 0,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 4,
-   "model": "gemini-flash-latest"
+   "geminiToday": 1,
+   "model": "gemini-flash-latest",
+   "geminiError": "HTTP Error 503: Service Unavailable {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "92dc17d8fca1",
+   "title": "Crayola Acrylic Markers Just $8 Shipped on Amazon (Reg. $15) – Great for Crafts & Gifts!",
+   "link": "https://hip2save.com/deals/crayola-acrylic-markers/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T04:30Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/amazon-crayola-paint-makers.png?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 47,
+   "price": 8.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "CrayolaアクリルマーカーがAmazonで送料込みわずか8ドル（通常価格 （通常価格15ドル）– 手芸やギフトに最適！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "CrayolaアクリルマーカーがAmazonで送料込みわずか8ドル（通常価格 （通常価格15ドル）– 手芸やギフトに最適！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "8f9cbbcde3da",
+   "title": "Star Wars Little Golden Book Library Just $14.57 on Amazon (Reg. $25)",
+   "link": "https://hip2save.com/deals/star-wars-little-golden-book-library/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T03:30Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/Star-Wars-Little-Golden-Book-Library.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 42,
+   "price": 14.57,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "スター・ウォーズ・リトル・ゴールデン・ブック・ライブラリーがAmazonでたったの$14.57（通常価格$25）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "スター・ウォーズ・リトル・ゴールデン・ブック・ライブラリーがAmazonでたったの$14.57（通常価格$25）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "bb6eb80d7706",
+   "title": "Duck Brand Duct Tape Only $3.50 on Amazon (Regularly $6)",
+   "link": "https://hip2save.com/deals/duck-duct-tape/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T03:10Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/Duck-Colored-Duct-Tape-.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Duck BrandのダクトテープがAmazonでたったの$3.50（通常価格$6）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Duck BrandのダクトテープがAmazonでたったの$3.50（通常価格$6）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "b406734ead27",
+   "title": "Brawny Paper Towels 6-Count Double Rolls Just $10 Shipped on Amazon",
+   "link": "https://hip2save.com/deals/brawny-paper-towels/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T02:50Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/Brawny-Paper-Towels-2.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Brawnyペーパータオル ダブルロール6個入りがAmazonで送料込みでわずか10ドル",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Brawnyペーパータオル ダブルロール6個入りがAmazonで送料込みでわずか10ドル",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "5ceab356467c",
+   "title": "wet n wild Multi-Stick Only $1.84 Shipped on Amazon (Teen Stocking Stuffer!)",
+   "link": "https://hip2save.com/deals/wet-n-wild-cosmetics/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T02:30Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/03/wet-n-wild-Color-Icon-Multi-Stick.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "wet n wildマルチスティックがAmazonで送料込みわずか1.84ドル（ティーンのクリスマスプレゼントに！）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "wet n wildマルチスティックがAmazonで送料込みわずか1.84ドル（ティーンのクリスマスプレゼントに！）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "687ae6e931a5",
+   "title": "Mini Nilla Wafers 10-Pack Just $3.63 Shipped on Amazon",
+   "link": "https://hip2save.com/deals/nilla-wafers/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T02:10Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/04/mini-nilla-wafers-box.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ミニニラウエハース10パックがAmazonで送料込みわずか$3.63",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "ミニニラウエハース10パックがAmazonで送料込みわずか$3.63",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "d44376144027",
+   "title": "Initial Hanging Toiletry Bag Sets Just $12.99 on Amazon (Reg. $26)",
+   "link": "https://hip2save.com/deals/amazon-toiletry-bag/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T01:50Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/hanging-travel-toiletry-makeup-bag-sets-pink.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 50,
+   "price": 12.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "イニシャル入り吊り下げ式コスメポーチセットがAmazonでわずか$12.99（通常価格$26）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "イニシャル入り吊り下げ式コスメポーチセットがAmazonでわずか$12.99（通常価格$26）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "3410d1455a08",
+   "title": "Duncan Hines Dolly Parton Cake Mix Only $1.67 Shipped on Amazon",
+   "link": "https://hip2save.com/deals/duncan-hines-dolly-parton/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T01:30Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/07/Duncan-Hines-Dolly-Parton-Yellow-Cake-Mix.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ダンカン・ハインズのドリー・パートン・ケーキミックスがAmazonで送料込み1.67ドル",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "ダンカン・ハインズのドリー・パートン・ケーキミックスがAmazonで送料込み1.67ドル",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "acde90969ec8",
+   "title": "Ulta Holiday Squishy Available on December 12th (One Day Only!)",
+   "link": "https://hip2save.com/deals/ulta-squishy/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T01:25Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": "2026-12-12",
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/ULTA-Squishy.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Ulta"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Ultaホリデー・スクイシー12月12日発売（1日限り！）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Ulta",
+    "item": "Ultaホリデー・スクイシー12月12日発売（1日限り！）",
+    "when": "12/12(土)まで",
+    "cond": ""
+   },
+   "date": "2026-12-12"
+  },
+  {
+   "id": "6b8a1b0320e1",
+   "title": "Amazon Grocery Chewy Granola Bars 6-Count Just $1.49 Shipped",
+   "link": "https://hip2save.com/deals/amazon-grocery-granola-bars/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T01:10Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/04/amazon-chewy-granola.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Amazon食品・生鮮食品 Chewyグラノーラバー6本入りが送料込みでわずか$1.49",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Amazon食品・生鮮食品 Chewyグラノーラバー6本入りが送料込みでわずか$1.49",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "b0d344e67707",
+   "title": "Kids Karaoke Machine w/ 2 Microphones Only $9.99 on Amazon",
+   "link": "https://hip2save.com/deals/kids-karaoke-machine/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T00:50Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Portable-Karaoke-Machine.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "キッズカラオケマシン（マイク2本付き）がAmazonでたったの$9.99",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "キッズカラオケマシン（マイク2本付き）がAmazonでたったの$9.99",
+    "when": "",
+    "cond": "子ども向け"
+   },
+   "date": null
+  },
+  {
+   "id": "ad6db4e5e935",
+   "title": "Beet Root Gummies Just $12.96 Shipped on Amazon | Supports Circulation & Heart Health",
+   "link": "https://hip2save.com/deals/vitaup-beet-root-gummies/",
+   "source": "Hip2Save",
+   "posted": "2026-12-04T00:10Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/VitaIUp-Beetroot-Gummies.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ビートルートグミがAmazonで送料込み12.96ドル | 血行と心臓の健康をサポート",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "ビートルートグミがAmazonで送料込み12.96ドル | 血行と心臓の健康をサポート",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "27de03d881fe",
+   "title": "Now Your Elf on the Shelf Can Fly! Get a Drone for $9.99 on Amazon",
+   "link": "https://hip2save.com/deals/amazon-elf-drone/",
+   "source": "Hip2Save",
+   "posted": "2026-12-03T23:50Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/DynaVoltra-Elf-Drone-1.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "これで「Elf on the Shelf」が飛べるようになりました！Amazonでドローンを9.99ドルで購入",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "これで「Elf on the Shelf」が飛べるようになりました！Amazonでドローンを9.99ドルで購入",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "1d1f8059d14b",
+   "title": "Weighted Eye Mask Just $5.99 on Amazon (Reg. $10)",
+   "link": "https://hip2save.com/deals/weighted-eye-mask/",
+   "source": "Hip2Save",
+   "posted": "2026-12-03T23:30Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Focbeo-weighted-eye-mask.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 40,
+   "price": 5.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "重みのあるアイマスクがAmazonでわずか$5.99（通常価格$10）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "重みのあるアイマスクがAmazonでわずか$5.99（通常価格$10）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "416ffa643455",
+   "title": "Scooter’s Coffee Deals | Free Squish Giveaway on December 8th!",
+   "link": "https://thefreebieguy.com/scooters-coffee-deals/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-03T23:08Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": "2026-12-08",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Scooters-Coffee-Free-Squish-Giveaway-on-December-8th-thefreebieguy-840x630.png",
+   "hot": true,
+   "stores": [
+    "Scooter's Coffee"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": "2026-12-08"
+   },
+   "ja": "Scooter’s Coffee のお得情報 | 12 月 8 日に Squish を無料でプレゼント！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Scooter's Coffee",
+    "item": "Scooter’s Coffee のお得情報 | 12 月 8 日に Squish を無料でプレゼント！",
+    "when": "12/8(火)",
+    "cond": ""
+   },
+   "date": "2026-12-08"
+  },
+  {
+   "id": "fb51494ff369",
+   "title": "Shake Shack Deals | Free ShackBurger with +$10 Order through December 7th",
+   "link": "https://thefreebieguy.com/shake-shack-deals/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-03T22:30Z",
+   "firstSeen": "2026-12-04T09:43Z",
+   "expires": "2026-12-07",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Shake-Shack-Free-Sandwiches-in-October-thefreebieguy-840x630.png",
+   "hot": true,
+   "stores": [
+    "Shake Shack"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": "2026-12-07"
+   },
+   "ja": "シェイク シャックのお得な情報 | 12 月 7 日まで、10 ドル以上のご注文でシャックバーガーが無料",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Shake Shack",
+    "item": "シェイク シャックのお得な情報 | 12 月 7 日まで、10 ドル以上のご注文でシャックバーガーが無料",
+    "when": "12/7(月)",
+    "cond": ""
+   },
+   "date": "2026-12-07"
+  },
   {
    "id": "7dc2e9d55556",
    "title": "Dollar General $5 Off $25 Scenarios for Saturday December 5th!",
@@ -1530,41 +2081,6 @@
    "jaVia": "gemini"
   },
   {
-   "id": "552490e8f559",
-   "title": "Cinnabon: Classic Roll just $1.25 from 12-4PM Today!",
-   "link": "https://moneysavingmom.com/cinnabon-one-dollar-cinnamon-roll/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-03T18:01Z",
-   "firstSeen": "2026-12-03T18:14Z",
-   "expires": "2026-12-03",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/02/Screenshot-2025-02-05-at-7.13.04 AM-630x824.jpg",
-   "hot": false,
-   "stores": [
-    "Cinnabon"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-03",
-   "ja": "シナボン：クラシックロールが本日午後12時から4時まで1.25ドル！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Cinnabon",
-    "item": "シナボン：クラシックロールが本日午後12時から4時まで1.25ドル！",
-    "when": "12/3(木)まで 12-4PM",
-    "cond": ""
-   },
-   "dup": "d60db6a74990"
-  },
-  {
    "id": "a113fb059b50",
    "title": "Enjoy Your Favorite Christmas Music & More w/ 3 FREE Months of SiriusXM (Up to $78 Value)",
    "link": "https://hip2save.com/deals/sirius-xm-free/",
@@ -2170,13 +2686,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマートでクリスマスソックスに入れるプレゼントが1ドル | ほとんどの商品は1時間以内に配達可能",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマートでクリスマスソックスに入れるプレゼントが1ドル | ほとんどの商品は1時間以内に配達可能",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d72f52bcde5e",
@@ -2202,13 +2720,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Aviaのレディースクォータージッププルオーバーまたはボンバージャケットがわずか$10、その他多数！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Aviaのレディースクォータージッププルオーバーまたはボンバージャケットがわずか$10、その他多数！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ddd0b3e3cfd2",
@@ -3392,78 +3912,6 @@
    "date": null
   },
   {
-   "id": "7e45bcc0a4fc",
-   "title": "Panera Bread Deals | FREE Snowman Cup on 12/3 + 12 Days of App Deals!",
-   "link": "https://thefreebieguy.com/panera-bread-deal-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-03T12:24Z",
-   "firstSeen": "2026-12-03T18:14Z",
-   "expires": "2026-12-03",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Panera-Bread-New-Collection-Mystery-Glass-Snowman-Cup-840x630.jpg",
-   "hot": true,
-   "stores": [
-    "Panera"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-03"
-   },
-   "sum": {
-    "store": "Panera Bread",
-    "item": "スノーマンカップ無料",
-    "when": "12/3",
-    "cond": "アプリ",
-    "what": "無料カップ",
-    "where": "Panera Bread"
-   },
-   "date": "2026-12-03",
-   "ja": "スノーマンカップ無料",
-   "jaVia": "gemini"
-  },
-  {
-   "id": "f962530fc32a",
-   "title": "GO! 50% Off Luggage at Target – Today Only!",
-   "link": "https://hip2save.com/deals/target-daily-deals/",
-   "source": "Hip2Save",
-   "posted": "2026-12-03T12:23Z",
-   "firstSeen": "2026-12-03T21:51Z",
-   "expires": "2026-12-03",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Swiss-Gear-Rolling-Suitcases.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Target",
-    "item": "",
-    "when": "12/3(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-03",
-   "dup": "ef8d078e91f4"
-  },
-  {
    "id": "1485c41becb2",
    "title": "Cheap Food Deals for Thursday – Panera, Cinnabon, & More!",
    "link": "https://thefreebieguy.com/cheap-thursday-food-deals/",
@@ -3654,39 +4102,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "4075b216fa7c",
-   "title": "*HOT* 50% off Luggage at Target! Today only!",
-   "link": "https://moneysavingmom.com/hot-50-off-luggage-at-target-today-only/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-03T11:47Z",
-   "firstSeen": "2026-12-03T18:14Z",
-   "expires": "2026-12-03",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Luggage.jpg",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Target",
-    "item": "",
-    "when": "12/3(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-03",
-   "dup": "17d26d54e5a2"
   },
   {
    "id": "6eb38aa1ad84",
@@ -5012,40 +5427,6 @@
    },
    "date": null,
    "dup": "79e7083267ce"
-  },
-  {
-   "id": "d60db6a74990",
-   "title": "Score a Cinnabon Classic Cinnamon Roll for JUST $1.25 on 12/3 ONLY",
-   "link": "https://hip2save.com/deals/cinnabon/",
-   "source": "Hip2Save",
-   "posted": "2026-12-02T16:50Z",
-   "firstSeen": "2026-12-02T17:53Z",
-   "expires": "2026-12-03",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/cinnabon-roll.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Cinnabon"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "12月3日限定で、シナボンクラシックシナモンロールがたったの1.25ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Cinnabon",
-    "item": "12月3日限定で、シナボンクラシックシナモンロールがたったの1.25ドル",
-    "when": "12/3(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-03"
   },
   {
    "id": "6da00ac12cda",
@@ -6594,45 +6975,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "12f496e2120d",
-   "title": "FREE Panera Glass Snowman Cup w/ $25 Purchase on 12/3 ONLY (Just 12 Per Cafe!)",
-   "link": "https://hip2save.com/deals/panera-snowman-cup/",
-   "source": "Hip2Save",
-   "posted": "2026-12-02T13:29Z",
-   "firstSeen": "2026-12-02T16:11Z",
-   "expires": "2026-12-03",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Panera-Snowman-Cups.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Panera"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-03"
-   },
-   "sum": {
-    "store": "Panera",
-    "item": "スノーマンカップ",
-    "when": "12/3",
-    "cond": "$25以上購入・各店先着12名",
-    "what": "無料カップ",
-    "where": "Panera"
-   },
-   "ja": "スノーマンカップ",
-   "jaVia": "gemini",
-   "date": "2026-12-03"
   },
   {
    "id": "bc9d627571cc",
@@ -27871,40 +28213,6 @@
    }
   },
   {
-   "id": "aa9da84f6eb7",
-   "title": "Cinnabon Deals | $1.25 Classic Roll on December 3rd!",
-   "link": "https://thefreebieguy.com/cinnabon-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-26T19:50Z",
-   "firstSeen": "2026-11-27T02:52Z",
-   "expires": "2026-12-03",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Cinnabon-Classic-Roll-Deal-on-December-3rd-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Cinnabon"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-03",
-   "ja": "シナボンのお得情報 | 12 月 3 日はクラシックロールが 1.25 ドル！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Cinnabon",
-    "item": "シナボンのお得情報 | 12 月 3 日はクラシックロールが 1.25 ドル！",
-    "when": "12/3(木)まで",
-    "cond": ""
-   }
-  },
-  {
    "id": "d9083b966166",
    "title": "Kohl’s Black Friday Vacuum Deals | Prices From $17.99 (Reg. $60)",
    "link": "https://thefreebieguy.com/kohls-vacuum-deals/",
@@ -28007,42 +28315,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "d27b573a3935",
-   "title": "Free PC Games on the Epic Game Store through 12/3!",
-   "link": "https://thefreebieguy.com/free-pc-game-on-epic-games/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-26T19:40Z",
-   "firstSeen": "2026-11-27T02:52Z",
-   "expires": "2026-12-03",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Epic-Games--840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-03"
-   },
-   "sum": {
-    "store": "Epic Games Store",
-    "item": "Epic Games Store のPCゲーム無料配布",
-    "when": "〜12/3(木)",
-    "what": "無料PCゲーム",
-    "where": "Epic Games"
-   },
-   "ja": "Epic Games Store のPCゲーム無料配布",
-   "jaVia": "claude",
-   "date": "2026-12-03"
   },
   {
    "id": "f72fd19a99a6",
@@ -30617,44 +30889,6 @@
     "when": "",
     "cond": ""
    },
-   "date": null
-  },
-  {
-   "id": "c1ab2919d8cb",
-   "title": "Best Black Friday Gift Card Deals 2026 – Discounts, Free Bonus Cards & More!",
-   "link": "https://thefreebieguy.com/huge-list-of-discounted-gift-cards-gift-cards-w-bonus-offers/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-26T00:13Z",
-   "firstSeen": "2026-11-26T00:23Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Gift-Cards-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free",
-    "gc"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "gift": {
-    "grocery": false
-   },
-   "sum": {
-    "item": "ギフトカード割引や特典",
-    "what": "ギフト券お得",
-    "where": "各種店舗"
-   },
-   "ja": "ギフトカード割引や特典",
-   "jaVia": "gemini",
    "date": null
   },
   {
@@ -35064,49 +35298,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "dd6d4b1cbc7e",
-   "title": "Holiday Magic at Sue Haswell Memorial Park",
-   "link": "https://www.destinationbryan.com/events/holiday-magic-at-sue-haswell-memorial-park-3-2/",
-   "source": "Destination Bryan",
-   "posted": "2026-11-24T23:32Z",
-   "firstSeen": "2026-11-24T23:32Z",
-   "expires": "2026-12-03",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-03",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Holiday Events"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Sue Haswell Park",
-    "item": "公園のクリスマスイルミネーション",
-    "when": "12/3(木) 17:30",
-    "cond": "家族向け",
-    "what": "公園のイルミ",
-    "where": "Haswell公園"
-   },
-   "ja": "公園のクリスマスイルミネーション",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-03",
-   "freebie": null
   },
   {
    "id": "5a2cbca55317",
@@ -53021,51 +53212,6 @@
    "date": null
   },
   {
-   "id": "f4664bbe91e5",
-   "title": "Twin Peaks Restaurant Giving Away Free Christmas Trees!",
-   "link": "https://wtaw.com/twin-peaks-restaurant-giving-away-free-christmas-trees/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-11-19T22:56Z",
-   "firstSeen": "2026-11-20T03:20Z",
-   "expires": "2026-12-03",
-   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/11/19161804/volunteers_640x360-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": true,
-   "stores": [
-    "レストラン全般"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Twin Peaks",
-    "item": "Twin Peaks でクリスマスツリー無料配布",
-    "when": "12/3(木)",
-    "cond": "数量限定",
-    "what": "ツリー無料",
-    "where": "Twin Peaks"
-   },
-   "ja": "Twin Peaks でクリスマスツリー無料配布",
-   "jaVia": "claude-ev",
-   "date": "2026-12-03"
-  },
-  {
    "id": "201a27cc2ff4",
    "title": "Revolution Makeup 24-Day Advent Calendar Only $45.xx on Amazon (Reg $65)",
    "link": "https://thefreebieguy.com/revolution-makeup-advent-calendar/",
@@ -57726,449 +57872,6 @@
    }
   },
   {
-   "id": "6e1216bc9a32",
-   "title": "Amazon Haul Black Friday Sale – Items for 11¢ Each!",
-   "link": "https://thefreebieguy.com/amazon-haul/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-19T08:33Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/kendall-with-amazon-boxes-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Amazon",
-    "item": "11¢のアイテムセール",
-    "cond": "Haul限定",
-    "what": "11¢セール",
-    "where": "Amazon"
-   },
-   "ja": "11¢のアイテムセール",
-   "jaVia": "gemini",
-   "date": null
-  },
-  {
-   "id": "2f5bec02cd94",
-   "title": "Targus Backpacks Only $9.99 at Best Buy (Reg. $40)",
-   "link": "https://thefreebieguy.com/targus-backpacks-best-buy/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-19T07:36Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/08/targus-backpacks-840x630.png",
-   "hot": true,
-   "stores": [
-    "Best Buy"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 75,
-   "price": 9.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Targusのバックパックがベストバイでたったの$9.99（通常価格$40）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Best Buy",
-    "item": "Targusのバックパックがベストバイでたったの$9.99（通常価格$40）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "d8228c9c9e60",
-   "title": "Beats 360 Headphones Just $249.xx Shipped at Best Buy (Reg. $350)",
-   "link": "https://thefreebieguy.com/best-buy-beats/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-19T07:32Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Beats-360-840x630.png",
-   "hot": false,
-   "stores": [
-    "Best Buy"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 29,
-   "price": 249.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Beats 360ヘッドフォンがベストバイでわずか249.xxドル（通常価格350ドル）で送料無料",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Best Buy",
-    "item": "Beats 360ヘッドフォンがベストバイでわずか249.xxドル（通常価格350ドル）で送料無料",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "04e586aa285c",
-   "title": "Insignia 70″ 4K Smart Fire TV Only $299.99 at Best Buy (Reg. $500)",
-   "link": "https://thefreebieguy.com/insignia-fire-tv/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-19T07:29Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/03/Insignia-7022-4K-Smart-Fire-TV--840x630.jpg",
-   "hot": false,
-   "stores": [
-    "Best Buy"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": 299.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Insignia 70インチ4KスマートFire TVがBest Buyでわずか299.99ドル（通常価格500ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Best Buy",
-    "item": "Insignia 70インチ4KスマートFire TVがBest Buyでわずか299.99ドル（通常価格500ドル）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "7b51408804f3",
-   "title": "HP 14″ Laptop Just $179.99 Shipped at Best Buy (Reg. $350)",
-   "link": "https://thefreebieguy.com/hp-14-laptop/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-19T07:23Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/HP-1422-Laptop-Intel-Celeron-4GB-Memory-840x630.jpg",
-   "hot": false,
-   "stores": [
-    "Best Buy"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 49,
-   "price": 179.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "HP 14インチノートパソコンがBest Buyで送料込みわずか179.99ドル（通常価格350ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Best Buy",
-    "item": "HP 14インチノートパソコンがBest Buyで送料込みわずか179.99ドル（通常価格350ドル）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "753f2cd90107",
-   "title": "Bella PRO SmartCrisp 8-qt. Touchscreen Air Fryer Only $49.xx Shipped (Reg. $130)",
-   "link": "https://thefreebieguy.com/bella-pro-smartcrisp-8-qt-touchscreen-air-fryer/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-19T07:20Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/09/bella-PRO-SmartCrisp-8-qt.-Touchscreen-Air-Fryer-840x630.png",
-   "hot": false,
-   "stores": [
-    "Best Buy"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 62,
-   "price": 49.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Bella PRO SmartCrisp 8クォート タッチスクリーンエアフライヤーが送料込みでわずか$49.xx（通常価格$130）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Best Buy",
-    "item": "Bella PRO SmartCrisp 8クォート タッチスクリーンエアフライヤーが送料込みでわずか$49.xx（通常価格$130）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "8b1f3dc257f2",
-   "title": "Hisense 65″ Class QD5 Hi-QLED 4K UHD Smart Roku TV Only $299.xx on Best Buy (Reg $550)",
-   "link": "https://thefreebieguy.com/hisense-65qd5sr-65-class-qd5-smart-roku-tv/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-19T07:15Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Hisense-65_-QD5-Hi-QLED-4K-UHD-Smart-Roku-TV-840x630.png",
-   "hot": false,
-   "stores": [
-    "Best Buy"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 46,
-   "price": 299.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ハイセンス65インチクラスQD5 Hi-QLED 4K UHDスマートRokuテレビがベストバイでわずか$299.xx（通常価格$550）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Best Buy",
-    "item": "ハイセンス65インチクラスQD5 Hi-QLED 4K UHDスマートRokuテレビがベストバイでわずか$299.xx（通常価格$550）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "d3423e4a0c03",
-   "title": "Wireless Label Maker Only $7.59 on Amazon | Compact & Easy to Use",
-   "link": "https://hip2save.com/deals/wireless-label-maker/",
-   "source": "Hip2Save",
-   "posted": "2026-11-19T03:50Z",
-   "firstSeen": "2026-11-19T03:52Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/03/niimbot-label-maker.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ワイヤレスラベルメーカーがAmazonでたったの$7.59 | コンパクトで使いやすい",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ワイヤレスラベルメーカーがAmazonでたったの$7.59 | コンパクトで使いやすい",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "8d20ffbc91b4",
-   "title": "Amazon Grocery Au Gratin or Scalloped Potatoes Only $1 Shipped",
-   "link": "https://hip2save.com/deals/amazon-grocery-potatoes/",
-   "source": "Hip2Save",
-   "posted": "2026-11-19T03:10Z",
-   "firstSeen": "2026-11-19T03:32Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/Amazon-Grocery-Au-Gratin-Potatoes.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Amazon食品・生鮮食品のグラタンまたはスカロップドポテトが送料込みでたったの1ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazon食品・生鮮食品のグラタンまたはスカロップドポテトが送料込みでたったの1ドル",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "95027a865b98",
-   "title": "Comfrt Early Black Friday Sale is Live! Save BIG on Viral Oversized Hoodies & Sweatpants",
-   "link": "https://hip2save.com/deals/comfrt-clothing/",
-   "source": "Hip2Save",
-   "posted": "2026-11-19T02:40Z",
-   "firstSeen": "2026-11-19T03:32Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/comfrt-hoodie-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": true,
-   "freebie": null,
-   "ja": "パーカーやスウェットパンツ",
-   "jaVia": "gemini",
-   "sum": {
-    "store": "Comfrt",
-    "item": "パーカーやスウェットパンツ",
-    "when": "",
-    "cond": "アーリーBFセール",
-    "what": "アパレル割引",
-    "where": "Comfrt"
-   },
-   "date": null
-  },
-  {
-   "id": "012c7d1b0466",
-   "title": "Ocean Spray Craisins 48oz Bag Just $5 Shipped on Amazon",
-   "link": "https://hip2save.com/deals/ocean-spray-craisins/",
-   "source": "Hip2Save",
-   "posted": "2026-11-19T02:30Z",
-   "firstSeen": "2026-11-19T03:52Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/06/craisins-ocean-spray.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "オーシャン・スプレイのクレーズン（48オンス入り袋）がAmazonで送料込みわずか5ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "オーシャン・スプレイのクレーズン（48オンス入り袋）がAmazonで送料込みわずか5ドル",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "d3c0517602c5",
-   "title": "Gua Sha & Jade Roller Set Just $3.99 on Amazon | Beauty Lovers Stocking Stuffer",
-   "link": "https://hip2save.com/product-reviews/gua-sha-skincare-tool/",
-   "source": "Hip2Save",
-   "posted": "2026-11-19T01:55Z",
-   "firstSeen": "2026-11-19T03:32Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2022/05/baimei-jade-roller-gua-sha-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "かっさと翡翠ローラーのセットがAmazonでたったの$3.99 | 美容好きのためのクリスマスプレゼント",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "かっさと翡翠ローラーのセットがAmazonでたったの$3.99 | 美容好きのためのクリスマスプレゼント",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "0f893eb64f95",
-   "title": "Walmart Dropped Christmas Vacation & Home Alone Sweatshirts! (WILL Sell Out)",
-   "link": "https://hip2save.com/deals/walmart-christmas-sweatshirt/",
-   "source": "Hip2Save",
-   "posted": "2026-11-19T00:40Z",
-   "firstSeen": "2026-11-19T03:32Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Walmart-Christmas-Vacation-Sweatshirt.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ウォルマートが『クリスマス・ストーリー』と『ホーム・アローン』のスウェットシャツを発売！（売り切れ必至）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ウォルマートが『クリスマス・ストーリー』と『ホーム・アローン』のスウェットシャツを発売！（売り切れ必至）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
    "id": "7b581f721896",
    "title": "Lowe’s is Giving Away Free Holiday Mugs on December 5th!",
    "link": "https://thefreebieguy.com/lowes-freebies/",
@@ -58206,142 +57909,6 @@
    "ja": "Lowe'sでホリデーマグカップを無料配布",
    "jaVia": "claude",
    "date": "2026-12-05"
-  },
-  {
-   "id": "e2d2c2472771",
-   "title": "Be Someone’s Secret Santa! Shop Amazon Wish Lists for 6 Deserving Families This Christmas",
-   "link": "https://hip2save.com/tips/christmas-cheer/",
-   "source": "Hip2Save",
-   "posted": "2026-11-18T23:22Z",
-   "firstSeen": "2026-11-19T03:32Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/collin-christmas-gifts.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "誰かのシークレットサンタになりましょう！このクリスマス、6組の支援を必要とする家族のためにAmazonのウィッシュリストから買い物をしましょう",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "誰かのシークレットサンタになりましょう！このクリスマス、6組の支援を必要とする家族のためにAmazonのウィッシュリストから買い物をしましょう",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "523239b677e7",
-   "title": "Ashwagandha 1-Month Supply Only $12.46 Shipped on Amazon | Supports Relaxation & Focus",
-   "link": "https://hip2save.com/deals/vitaup-ashwagandha/",
-   "source": "Hip2Save",
-   "posted": "2026-11-18T23:10Z",
-   "firstSeen": "2026-11-19T03:32Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/05/VitaUp-Ashwaganda.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "アシュワガンダ1か月分がAmazonで送料込みわずか$12.46 | リラクゼーションと集中力をサポート",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "アシュワガンダ1か月分がAmazonで送料込みわずか$12.46 | リラクゼーションと集中力をサポート",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "ba345f5a3dab",
-   "title": "Lysol Disinfecting Wipes, 80 ct 4 Pack Only $10.xx on Amazon (Reg $17)",
-   "link": "https://thefreebieguy.com/lysol-disinfectant-wipes/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-18T23:04Z",
-   "firstSeen": "2026-11-19T03:32Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Lysol-Wipes-1-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 41,
-   "price": 10.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ライゾール除菌ウェットティッシュ80枚入り4パックがAmazonでたったの$10.xx（通常価格$17）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ライゾール除菌ウェットティッシュ80枚入り4パックがAmazonでたったの$10.xx（通常価格$17）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "3cac821c5978",
-   "title": "RebatesMe Black Friday Game – Get Extra Cashback & Unlock By Spending $30+",
-   "link": "https://www.doctorofcredit.com/rebatesme-black-friday-game-get-extra-cashback-unlock-by-spending-30/",
-   "source": "Doctor of Credit",
-   "posted": "2026-11-18T22:37Z",
-   "firstSeen": "2026-11-19T03:32Z",
-   "expires": null,
-   "thumb": null,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "ja": "追加キャッシュバック",
-   "jaVia": "gemini",
-   "sum": {
-    "store": "RebatesMe",
-    "item": "追加キャッシュバック",
-    "when": "",
-    "cond": "$30以上購入",
-    "what": "還元率アップ",
-    "where": "RebatesMe"
-   },
-   "date": null
   },
   {
    "id": "cb7c188fd75e",
@@ -58625,44 +58192,6 @@
     "cond": ""
    },
    "dup": "f747791c1e2f"
-  },
-  {
-   "id": "8cebf8836663",
-   "title": "Michaels Has Free Craft Classes! Head in for Community Yarn Night on 12/3!",
-   "link": "https://thefreebieguy.com/michaels-free-craft-classes/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-16T14:40Z",
-   "firstSeen": "2026-11-16T22:07Z",
-   "expires": "2026-12-03",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/Michaels-Store-TFG-840x630.png",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-03"
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "クラフト教室参加無料",
-    "when": "12/3",
-    "what": "無料クラス",
-    "where": "Michaels"
-   },
-   "ja": "クラフト教室参加無料",
-   "jaVia": "gemini",
-   "date": "2026-12-03"
   },
   {
    "id": "dd0b1bd4468a",
