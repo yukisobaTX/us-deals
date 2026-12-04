@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T11:19Z",
- "count": 1709,
+ "updated": "2026-12-04T11:41Z",
+ "count": 1706,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 3
+   "added": 2
   },
   "h2s-free": {
    "read": 100,
@@ -55,10 +55,10 @@
    "added": 0
   },
   "ja": {
-   "gemini": 9,
+   "gemini": 8,
    "geminiEvent": 1,
    "mymemory": 25,
-   "geminiToday": 3,
+   "geminiToday": 5,
    "model": "gemini-flash-latest"
   }
  },
@@ -460,13 +460,15 @@
    "event": "cyber-monday",
    "eventNews": false,
    "freebie": null,
-   "ja": "Comfrtのサイバーマンデーセール延長 = さらに30%オフのオファー（話題のスウェットスーツとパジャマを含む）",
-   "jaVia": "mymemory",
+   "ja": "全品さらに30%OFF",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "Comfrtのサイバーマンデーセール延長 = さらに30%オフのオファー（話題のスウェットスーツとパジャマを含む）",
-    "when": "",
-    "cond": ""
+    "store": "Comfrt",
+    "item": "全品さらに30%OFF",
+    "when": "〜2026/12/03",
+    "cond": "",
+    "what": "30%OFF",
+    "where": "Comfrt"
    },
    "date": null
   },
@@ -3650,13 +3652,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Great GrainsシリアルがCVSでたったの1.99ドル（通常価格7ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "Great GrainsシリアルがCVSでたったの1.99ドル（通常価格7ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f91ccaae5cc4",
@@ -3682,13 +3686,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "再入荷！Lowe'sのスクイシーバケットが送料込みでわずか$9.98（通常価格$17）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "再入荷！Lowe'sのスクイシーバケットが送料込みでわずか$9.98（通常価格$17）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f6961db15c19",
@@ -3720,13 +3726,15 @@
     "kind": "food"
    },
    "freebie": null,
+   "date": null,
+   "ja": "マクドナルドとポケモンのコラボを楽しむには、旅行が必要です",
+   "jaVia": "mymemory",
    "sum": {
     "store": "McDonald's",
-    "item": "",
+    "item": "マクドナルドとポケモンのコラボを楽しむには、旅行が必要です",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2232414aee9b",
@@ -3752,13 +3760,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "キンダージョイエッグ6個入りが、送料込みでたったの$6.44！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "キンダージョイエッグ6個入りが、送料込みでたったの$6.44！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "91473ef95088",
@@ -3784,13 +3794,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "色が変わる柔らかいナイトライトがLowes.comで送料込みわずか$9.98",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "色が変わる柔らかいナイトライトがLowes.comで送料込みわずか$9.98",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5195cd9c0de9",
@@ -3816,13 +3828,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Ekouaerのレディース長袖シャツがAmazonでたったの$5.xx（通常価格$20）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Ekouaerのレディース長袖シャツがAmazonでたったの$5.xx（通常価格$20）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "cb73c87e4797",
@@ -3848,13 +3862,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Lowe'sのスクイッシーバケットトイの再入荷（＋2.98ドルからの楽しいスクイッシー各種、送料無料）に今すぐ登録",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Lowe'sのスクイッシーバケットトイの再入荷（＋2.98ドルからの楽しいスクイッシー各種、送料無料）に今すぐ登録",
     "when": "",
     "cond": "要登録"
-   },
-   "date": null
+   }
   },
   {
    "id": "d7bdfa2b8b93",
@@ -3918,13 +3934,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "かっさ＆翡翠ローラーのフェイシャルトゥールがたったの$4.39！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "かっさ＆翡翠ローラーのフェイシャルトゥールがたったの$4.39！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2daab0e7e152",
@@ -3950,13 +3968,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Ekouaer レディース 長袖パジャマ2点セット ルームウェアセットがAmazonでわずか$11.xx（通常価格$29）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Ekouaer レディース 長袖パジャマ2点セット ルームウェアセットがAmazonでわずか$11.xx（通常価格$29）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "522250d7faa9",
@@ -3982,13 +4002,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "イエス・スクイシーがAmazonでたったの9.99ドル（ユニークなクリスマスプレゼントのアイデア！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "イエス・スクイシーがAmazonでたったの9.99ドル（ユニークなクリスマスプレゼントのアイデア！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "1485c41becb2",
@@ -4015,13 +4037,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "木曜日の格安フードのお得情報 – パネラ、シナボンなど！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Panera・Cinnabon",
-    "item": "",
+    "item": "木曜日の格安フードのお得情報 – パネラ、シナボンなど！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b64a5f5b3fb3",
@@ -4047,13 +4071,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ティックタックのミニボックス60個入りジャイアントボックスがAmazonで送料込みわずか$22.99（1パックあたりわずか38セント！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ティックタックのミニボックス60個入りジャイアントボックスがAmazonで送料込みわずか$22.99（1パックあたりわずか38セント！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "92f5febef083",
@@ -4079,13 +4105,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ジャンボ スクイシー餃子がわずか$12.95で再入荷、その他にも！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "ジャンボ スクイシー餃子がわずか$12.95で再入荷、その他にも！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "57037ad1749e",
@@ -4111,13 +4139,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ハイウエストレギンスがAmazonで4.79ドルから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ハイウエストレギンスがAmazonで4.79ドルから",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "f04d81d04eaf"
   },
   {
@@ -4142,13 +4172,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "登録栄養士を自己負担ゼロで雇う＋Nourishに関する私の正直なレビュー",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "登録栄養士を自己負担ゼロで雇う＋Nourishに関する私の正直なレビュー",
     "when": "",
     "cond": "要登録"
-   },
-   "date": null
+   }
   },
   {
    "id": "d385e57c4514",
@@ -4174,13 +4206,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "グッディのスライドプルーフヘアピン、50本入り、送料込みでわずか1.26ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "グッディのスライドプルーフヘアピン、50本入り、送料込みでわずか1.26ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6eb38aa1ad84",
@@ -4206,13 +4240,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "LEGOボタニカルシリーズのオオイヌノフグリの花のセットが送料込みでわずか$39.95 + $10のウォルマートキャッシュ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "LEGOボタニカルシリーズのオオイヌノフグリの花のセットが送料込みでわずか$39.95 + $10のウォルマートキャッシュ！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "66dc65403899",
@@ -4277,13 +4313,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "『グリンチ』ハードカバー本がAmazonでたったの$7.99（通常価格$20）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "『グリンチ』ハードカバー本がAmazonでたったの$7.99（通常価格$20）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "84843412611e",
@@ -4309,13 +4347,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "すごい！ウォルマートのラルフローレン風クルーネックセーターがたったの10ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "すごい！ウォルマートのラルフローレン風クルーネックセーターがたったの10ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "27c4882b1c32",
@@ -4341,13 +4381,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Puffs Plus Lotion 8パックがAmazonで送料込みわずか$9.58（通常価格$18）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Puffs Plus Lotion 8パックがAmazonで送料込みわずか$9.58（通常価格$18）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "fc1817b95790"
   },
   {
@@ -4374,13 +4416,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "当チームのお気に入りKodakカメラがまれに見る値下げ（ティーンへの最高のギフト！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "当チームのお気に入りKodakカメラがまれに見る値下げ（ティーンへの最高のギフト！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "286456c90e39",
@@ -30489,40 +30533,6 @@
    "sum": {
     "store": "Kohl's",
     "item": "Kohl'sのBig Oneベッド用枕が2.39ドルから、店舗での受け取りが無料",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "6c07949d89a5",
-   "title": "Rare Savings on Costco Memberships + FREE $45 Costco Shop Card!",
-   "link": "https://hip2save.com/deals/groupon-costco/",
-   "source": "Hip2Save",
-   "posted": "2026-11-26T11:36Z",
-   "firstSeen": "2026-11-26T19:38Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/05/costco-gold-star-card.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Costco"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "コストコ会員特典の希少な割引＋45ドル分のコストコショップカードを無料でプレゼント！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Costco",
-    "item": "コストコ会員特典の希少な割引＋45ドル分のコストコショップカードを無料でプレゼント！",
     "when": "",
     "cond": ""
    }
@@ -57779,74 +57789,6 @@
    "ja": "ブラックフライデー開催中",
    "jaVia": "gemini",
    "date": null
-  },
-  {
-   "id": "1f68b4266a38",
-   "title": "LEGO Creator 3 in 1 Wild Animals: Majestic Rhino with Birds only $26.99 shipped, plus more!",
-   "link": "https://moneysavingmom.com/lego-creator-wild-animals-majestic-rhino-with-birds-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-19T11:34Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/LEGO-Creator-3-in-1-Wild-Animals-Majestic-Rhino-with-Birds--630x579.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "レゴ クリエイター 3in1 ワイルド・アニマルズ：雄大なサイと鳥たち 送料込みでわずか$26.99、その他多数！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "レゴ クリエイター 3in1 ワイルド・アニマルズ：雄大なサイと鳥たち 送料込みでわずか$26.99、その他多数！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "aaac7ad6c485",
-   "title": "Laifen SE Lite Hair Dryer Only $69.xx Shipped on Amazon (Reg. $120)",
-   "link": "https://thefreebieguy.com/laifen-blow-dryer/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-19T11:24Z",
-   "firstSeen": "2026-11-19T13:14Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Laifen-SE-Lite-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 43,
-   "price": 69.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Laifen SE LiteヘアドライヤーがAmazonで送料込みわずか$69.xx（通常価格$120）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Laifen SE LiteヘアドライヤーがAmazonで送料込みわずか$69.xx（通常価格$120）",
-    "when": "",
-    "cond": ""
-   }
   },
   {
    "id": "7b581f721896",
