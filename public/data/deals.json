@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T04:45Z",
- "count": 1678,
+ "updated": "2026-12-05T10:46Z",
+ "count": 1660,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 1
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
@@ -56,11 +56,10 @@
   },
   "ja": {
    "gemini": 6,
-   "geminiEvent": 0,
-   "mymemory": 0,
-   "geminiToday": 12,
-   "model": "gemini-flash-latest",
-   "mymemoryError": "HTTP Error 429: Too Many Requests"
+   "geminiEvent": 1,
+   "mymemory": 25,
+   "geminiToday": 2,
+   "model": "gemini-flash-latest"
   }
  },
  "errors": [],
@@ -89,13 +88,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "調節可能なウエイトベンチがAmazonで送料込み43.79ドルのみ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "調節可能なウエイトベンチがAmazonで送料込み43.79ドルのみ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b08ba7224332",
@@ -1877,40 +1878,6 @@
    "date": null
   },
   {
-   "id": "2b71078ae688",
-   "title": "Apple Airpods 5 $99 Shipped on BestBuy.com (Reg. $129) – Today Only!",
-   "link": "https://hip2save.com/deals/apple-airpods-5/",
-   "source": "Hip2Save",
-   "posted": "2026-12-04T18:08Z",
-   "firstSeen": "2026-12-04T19:07Z",
-   "expires": "2026-12-04",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/airpods-5-bestbuy.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Best Buy"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 23,
-   "price": 99.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Apple AirPodsが5台99ドルでBestBuy.comから発送（通常価格 129ドル） – 今日限り！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Best Buy",
-    "item": "Apple AirPodsが5台99ドルでBestBuy.comから発送（通常価格 129ドル） – 今日限り！",
-    "when": "12/4(金)まで",
-    "cond": ""
-   },
-   "date": "2026-12-04"
-  },
-  {
    "id": "ccb94a987c96",
    "title": "Women’s Oversized Hoodies Only $13.99 on Amazon (Reg. $37)",
    "link": "https://hip2save.com/deals/athmile-fashion/",
@@ -3390,13 +3357,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースのモックタートルネック・スウェットシャツがAmazonでわずか$9.xx（通常価格$19）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "レディースのモックタートルネック・スウェットシャツがAmazonでわずか$9.xx（通常価格$19）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "62ff8ce230db",
@@ -3422,13 +3391,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Huggiesベビーワイプ6パックがAmazonで送料込みでわずか$9（通常価格 （通常価格18ドル）– おむつバッグのマストハブ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Huggiesベビーワイプ6パックがAmazonで送料込みでわずか$9（通常価格 （通常価格18ドル）– おむつバッグのマストハブ！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5f67682c0e98",
@@ -3454,13 +3425,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Apple Watch用ソフトシリコンバンド15本セットがAmazonでわずか$7.xx（通常価格$16）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Apple Watch用ソフトシリコンバンド15本セットがAmazonでわずか$7.xx（通常価格$16）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4cb980bf4586",
@@ -3486,13 +3459,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "フットポケット付きウェアラブル電気毛布がAmazonで送料込み42.99ドル（通常価格66ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "フットポケット付きウェアラブル電気毛布がAmazonで送料込み42.99ドル（通常価格66ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6296918fa3c3",
@@ -3518,46 +3493,16 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レイヤードイニシャルブレスレットがAmazonでたったの$4.99",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "レイヤードイニシャルブレスレットがAmazonでたったの$4.99",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "9108ebab410c"
-  },
-  {
-   "id": "21716616cca5",
-   "title": "Our Generation K-Pop Dolls Only $20.99 at Target – Today ONLY",
-   "link": "https://hip2save.com/deals/our-generation-dolls/",
-   "source": "Hip2Save",
-   "posted": "2026-12-04T14:07Z",
-   "firstSeen": "2026-12-04T19:07Z",
-   "expires": "2026-12-04",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/kpop-demon-hunters-target.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Target",
-    "item": "",
-    "when": "12/4(金)まで",
-    "cond": ""
-   },
-   "date": "2026-12-04"
   },
   {
    "id": "bced5bbe1330",
@@ -3583,13 +3528,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "DEWALT TOUGH GRIPドライバービットセット120ピースがLowe'sでたったの$29（通常価格$50）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "DEWALT TOUGH GRIPドライバービットセット120ピースがLowe'sでたったの$29（通常価格$50）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "73cd69856de1",
@@ -3615,13 +3562,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "5.8クォートのガラス製エアフライヤー＆屋内用グリルがAmazonでわずか$99.xx（通常価格$799）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "5.8クォートのガラス製エアフライヤー＆屋内用グリルがAmazonでわずか$99.xx（通常価格$799）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "472ea8f55bdb",
@@ -3649,13 +3598,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonでスターバックス・リフレッシャーズ・コンセントレートが1本5ドル – 3本購入するだけ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Starbucks・Amazon",
-    "item": "",
+    "item": "Amazonでスターバックス・リフレッシャーズ・コンセントレートが1本5ドル – 3本購入するだけ！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "85dedcec63e6",
@@ -3685,13 +3636,15 @@
    "gift": {
     "grocery": false
    },
+   "date": null,
+   "ja": "DashPass メンバー限定の割引ギフトカード | Bath & Body Works、ULTA など",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Ulta",
-    "item": "",
+    "item": "DashPass メンバー限定の割引ギフトカード | Bath & Body Works、ULTA など",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "e2a4b57cc7b4",
@@ -3717,13 +3670,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "IZZE 24缶バラエティパックがAmazonで送料込みでわずか$11（通常価格$22）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "IZZE 24缶バラエティパックがAmazonで送料込みでわずか$11（通常価格$22）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "2f49a8048ebf"
   },
   {
@@ -3792,78 +3747,16 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ポケット付き断熱ランチボックスがAmazonでわずか$4.xx（通常価格$13）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ポケット付き断熱ランチボックスがAmazonでわずか$4.xx（通常価格$13）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "cfc06a9d6968"
-  },
-  {
-   "id": "3651a8980319",
-   "title": "10 Random Things We Bought on Amazon Today!",
-   "link": "https://hip2save.com/product-reviews/best-things-to-buy-on-amazon/",
-   "source": "Hip2Save",
-   "posted": "2026-12-04T13:45Z",
-   "firstSeen": "2026-12-04T19:07Z",
-   "expires": "2026-12-04",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/amazon-boxes.jpeg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Amazon",
-    "item": "",
-    "when": "12/4(金)まで",
-    "cond": ""
-   },
-   "date": "2026-12-04"
-  },
-  {
-   "id": "89b08e7b7f4d",
-   "title": "Kobalt Stubby 50 -Piece Tool Sets Only $19.98 at Lowe’s Today Only (Reg. $35)",
-   "link": "https://thefreebieguy.com/kobalt-stubby-50-piece-tool-set/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-04T13:45Z",
-   "firstSeen": "2026-12-04T19:07Z",
-   "expires": "2026-12-04",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/Kobalt-Stubby-50-Piece-Tool-Sets-840x630.png",
-   "hot": false,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 43,
-   "price": 19.98,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Lowe's",
-    "item": "",
-    "when": "12/4(金)まで",
-    "cond": ""
-   },
-   "date": "2026-12-04"
   },
   {
    "id": "7f05da2a9ee2",
@@ -3889,43 +3782,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Celestial Seasoningsのホワイトチョコレートペパーミントティー（20個入り）が送料込みでわずか1.71ドル、その他にもお得な商品があります！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Celestial Seasoningsのホワイトチョコレートペパーミントティー（20個入り）が送料込みでわずか1.71ドル、その他にもお得な商品があります！",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "bccc0793456d",
-   "title": "Send Someone Special a FREE Delivery of Pepperidge Farm Cookies Today!",
-   "link": "https://thefreebieguy.com/send-someone-special-a-free-delivery-of-pepperidge-farm-cookies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-04T13:42Z",
-   "firstSeen": "2026-12-04T19:07Z",
-   "expires": "2026-12-04",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Pepperidge-Farm-Holiday-Delight-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "",
-    "item": "",
-    "when": "12/4(金)まで",
-    "cond": ""
-   },
-   "date": "2026-12-04"
+   }
   },
   {
    "id": "dab07b16439a",
@@ -3951,13 +3816,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "LED72個付き60mの屋外用常設ライトがAmazonでわずか44.xxドル（通常価格150ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "LED72個付き60mの屋外用常設ライトがAmazonでわずか44.xxドル（通常価格150ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "657196d96fed",
@@ -3983,13 +3850,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "お子様用ミニカラオケマシンがたったの$9.99！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "お子様用ミニカラオケマシンがたったの$9.99！",
     "when": "",
     "cond": "子ども向け"
    },
-   "date": null,
    "dup": "b0d344e67707"
   },
   {
@@ -4019,13 +3888,15 @@
    "gift": {
     "grocery": false
    },
+   "date": null,
+   "ja": "今週末はターゲットギフトカードが10%オフ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "今週末はターゲットギフトカードが10%オフ！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "621a802b7fe2"
   },
   {
@@ -4052,13 +3923,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walmart.comで快適なスリッパが5ドルから（KPopデーモンハンターやグリンチのデザインあり）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Walmart.comで快適なスリッパが5ドルから（KPopデーモンハンターやグリンチのデザインあり）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c50cc823803f",
@@ -4084,49 +3957,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "BTFBMレディース・フラワープリントパフスリーブブラウスがたったの$8.99！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "BTFBMレディース・フラワープリントパフスリーブブラウスがたったの$8.99！",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "fad583c6a386",
-   "title": "National Cookie Day 2026 | Best Freebies & Deals on December 4th!",
-   "link": "https://thefreebieguy.com/national-cookie-day-freebies-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-04T12:50Z",
-   "firstSeen": "2026-12-04T19:07Z",
-   "expires": "2026-12-04",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/National-Cookie-Day-Freebies-and-Deals-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-04",
-    "roundup": true
-   },
-   "sum": {
-    "item": "クッキー無料・割引",
-    "when": "12/4",
-    "what": "無料クッキー",
-    "where": "各店舗"
-   },
-   "ja": "クッキー無料・割引",
-   "jaVia": "gemini",
-   "date": "2026-12-04"
+   }
   },
   {
    "id": "c36e645dba39",
@@ -4152,13 +3991,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonプライム会員は、毎週金曜日にガソリン1ガロンあたり20セントお得に",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonプライム会員は、毎週金曜日にガソリン1ガロンあたり20セントお得に",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "13f0f22198f9",
@@ -4223,13 +4064,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ターゲットデイリーセール | Our Generation人形＆アクセサリーが30%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ターゲットデイリーセール | Our Generation人形＆アクセサリーが30%オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "026b3eee5a87",
@@ -4268,44 +4111,6 @@
    "date": null
   },
   {
-   "id": "a3977bcabbc2",
-   "title": "Score a Free $10 Gift Card for Holiday Shopping From Verizon Rewards Today!",
-   "link": "https://thefreebieguy.com/possible-freebie-from-verizon/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-04T12:42Z",
-   "firstSeen": "2026-12-04T19:07Z",
-   "expires": "2026-12-04",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Verizon-Store-Front-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free",
-    "gc"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-04"
-   },
-   "sum": {
-    "store": "Verizon",
-    "item": "$10ギフトカード無料",
-    "when": "12/4",
-    "cond": "リワード会員",
-    "what": "無料ギフト",
-    "where": "Verizon"
-   },
-   "ja": "$10ギフトカード無料",
-   "jaVia": "gemini",
-   "date": "2026-12-04"
-  },
-  {
    "id": "e66dc6013496",
    "title": "CVS Weekly Ad Preview (12/6/26 – 12/12/26) | We’ve Circled Our Faves!",
    "link": "https://hip2save.com/deals/cvs-weekly-ad/",
@@ -4329,13 +4134,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-12",
+   "ja": "CVS週間広告プレビュー（2026年12月6日～12月12日）| お得情報に印をつけました！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "CVS週間広告プレビュー（2026年12月6日～12月12日）| お得情報に印をつけました！",
     "when": "12/12(土)まで",
     "cond": ""
-   },
-   "date": "2026-12-12"
+   }
   },
   {
    "id": "9c44d8dbf4e8",
@@ -5469,46 +5276,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "18e98c852a35",
-   "title": "Jimmy John’s Deals | Buy a Sandwich, Get A Free Cookie – December 4th Only!",
-   "link": "https://thefreebieguy.com/jimmy-johns-deals-and-codes/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-03T20:00Z",
-   "firstSeen": "2026-12-03T21:51Z",
-   "expires": "2026-12-04",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Jimmy-Johns-National-Lampoons-Christmas-Vacations-Collab-and-Dickie-Freebie-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Jimmy John's"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-04",
-    "bogo": true
-   },
-   "sum": {
-    "store": "Jimmy John’s",
-    "item": "サンド購入でクッキー無料",
-    "when": "12/4",
-    "cond": "サンド購入",
-    "what": "無料クッキー",
-    "where": "Jimmy John's"
-   },
-   "ja": "サンド購入でクッキー無料",
-   "jaVia": "gemini",
-   "date": "2026-12-04"
   },
   {
    "id": "fd409b675d51",
@@ -10592,44 +10359,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "0ec713869573",
-   "title": "National Cookie Day Is December 4th! Here’s Where to Get FREE Cookies",
-   "link": "https://hip2save.com/deals/national-cookie-day/",
-   "source": "Hip2Save",
-   "posted": "2026-12-02T15:35Z",
-   "firstSeen": "2026-12-02T16:11Z",
-   "expires": "2026-12-04",
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/02/woman-holding-sourdough-cookies-on-a-cooling-rack-1.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "レストラン全般"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-04"
-   },
-   "sum": {
-    "item": "クッキー各種",
-    "when": "12/4",
-    "cond": "National Cookie Day",
-    "what": "無料クッキー",
-    "where": "各店舗"
-   },
-   "ja": "クッキー各種",
-   "jaVia": "gemini",
-   "date": "2026-12-04"
   },
   {
    "id": "722c5f149f62",
@@ -17536,45 +17265,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "1b735b191030",
-   "title": "Dunkin’ Deals & Freebies | Free Donut Fridays + New Holiday Menu Coming 12/2!",
-   "link": "https://thefreebieguy.com/best-dunkin-deals-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-30T21:00Z",
-   "firstSeen": "2026-12-01T12:19Z",
-   "expires": "2026-12-04",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/04/Free-Iced-Coffee-Dunkin-TFG-840x630.png",
-   "hot": true,
-   "stores": [
-    "Dunkin'"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-02"
-   },
-   "sum": {
-    "store": "Dunkin'",
-    "item": "Dunkin' 金曜はドーナツ無料、12/2から新ホリデーメニュー",
-    "cond": "会員限定",
-    "what": "金曜ドーナツ無料",
-    "where": "Dunkin'",
-    "when": "毎週金曜・12/2新メニュー"
-   },
-   "ja": "Dunkin' 金曜はドーナツ無料、12/2から新ホリデーメニュー",
-   "jaVia": "claude",
-   "date": "2026-12-02"
   },
   {
    "id": "230dcfebd791",
@@ -30686,40 +30376,6 @@
    "date": null
   },
   {
-   "id": "8b3a2314193b",
-   "title": "FREE Lowe’s Bucket Giveaway at 6AM ($100 Value) + Win a $2,000 Appliance!",
-   "link": "https://hip2save.com/deals/lowes-freebies/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-11-27T09:32Z",
-   "firstSeen": "2026-11-28T20:57Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/lowes-black-friday-bucket-of-gifts.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "午前6時にLowe'sのバケツを無料でプレゼント（100ドル相当）＋2,000ドルの家電が当たる！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Lowe's",
-    "item": "午前6時にLowe'sのバケツを無料でプレゼント（100ドル相当）＋2,000ドルの家電が当たる！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
    "id": "4d5f66f8fc1e",
    "title": "FREE Liquid I.V. at Target on December 5th",
    "link": "https://hip2save.com/deals/target-store-event/",
@@ -30757,48 +30413,6 @@
     "where": "Target"
    },
    "date": "2026-12-05"
-  },
-  {
-   "id": "19408e3bd511",
-   "title": "Black Friday Freebies to Watch for in 2027 | Gift Cards, Free Appliances, & More!",
-   "link": "https://hip2save.com/deals/black-friday-freebies/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-11-27T09:20Z",
-   "firstSeen": "2026-12-03T18:14Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2021/12/stetson.jpeg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Target",
-    "Lowe's",
-    "Kohl's",
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Target・Lowe's",
-    "item": "2027年ブラックフライデーの無料品まとめ",
-    "when": "",
-    "cond": "事前情報",
-    "what": "BF無料品予告",
-    "where": "オンライン"
-   },
-   "date": null,
-   "ja": "2027年ブラックフライデーの無料品まとめ",
-   "jaVia": "claude"
   },
   {
    "id": "f7b70980ccac",
@@ -39326,132 +38940,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "5a2cbca55317",
-   "title": "First Friday in Historic Downtown Bryan",
-   "link": "https://www.destinationbryan.com/events/first-friday-event/",
-   "source": "Destination Bryan",
-   "posted": "2026-11-24T23:32Z",
-   "firstSeen": "2026-11-24T23:32Z",
-   "expires": "2026-12-04",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-04",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Fairs & Festivals"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Historic Downtown Bryan",
-    "item": "毎月第1金曜のダウンタウン路上イベント",
-    "when": "12/4(金) 17時",
-    "cond": "無料",
-    "what": "ファーストフライデー",
-    "where": "ダウンタウン"
-   },
-   "ja": "毎月第1金曜のダウンタウン路上イベント",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-04",
-   "freebie": null
-  },
-  {
-   "id": "a11da9a9a9fe",
-   "title": "Pictures with Santa at First Friday",
-   "link": "https://www.destinationbryan.com/events/voices-for-children-pictures-with-santa/",
-   "source": "Destination Bryan",
-   "posted": "2026-11-24T23:32Z",
-   "firstSeen": "2026-11-24T23:32Z",
-   "expires": "2026-12-04",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-04",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Holiday Events"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Voices for Children",
-    "item": "ファーストフライデーでサンタと写真",
-    "when": "12/4(金)",
-    "cond": "子供向け",
-    "what": "サンタと撮影",
-    "where": "ダウンタウン"
-   },
-   "ja": "ファーストフライデーでサンタと写真",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-04",
-   "freebie": null
-  },
-  {
-   "id": "2df72a5082e0",
-   "title": "The Market Off Main: Holiday Market and Food Drive at Polite Coffee",
-   "link": "https://www.destinationbryan.com/events/the-market-off-main-at-polite-coffee-2/",
-   "source": "Destination Bryan",
-   "posted": "2026-11-24T23:32Z",
-   "firstSeen": "2026-11-24T23:32Z",
-   "expires": "2026-12-04",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-04",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Market"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Polite Coffee Roasters",
-    "item": "フードドライブ付きホリデーマーケット",
-    "when": "12/4(金)",
-    "what": "ホリデーマーケット",
-    "where": "Polite Coffee",
-    "cond": "無料"
-   },
-   "ja": "フードドライブ付きホリデーマーケット",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-04",
-   "freebie": null
   },
   {
    "id": "f9619dcfd370",
@@ -57180,133 +56668,6 @@
     "cond": ""
    },
    "dup": "f747791c1e2f"
-  },
-  {
-   "id": "dd0b1bd4468a",
-   "title": "Lake Walk Run Club",
-   "link": "https://www.destinationbryan.com/events/lake-walk-run-club/",
-   "source": "Destination Bryan",
-   "posted": "2026-11-07T23:32Z",
-   "firstSeen": "2026-11-07T23:32Z",
-   "expires": "2026-12-04",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-04",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Fitness"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Lake Walk",
-    "item": "Lake Walkの週例ランニング会",
-    "when": "12/4(金)",
-    "what": "ランクラブ",
-    "where": "Lake Walk",
-    "cond": "無料"
-   },
-   "ja": "Lake Walkの週例ランニング会",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "スポーツ"
-   ],
-   "family": true,
-   "date": "2026-12-04",
-   "freebie": null
-  },
-  {
-   "id": "03d46ebd934d",
-   "title": "Festival of Trees at The Kimbell",
-   "link": "https://www.destinationbryan.com/events/festival-of-trees/",
-   "source": "Destination Bryan",
-   "posted": "2026-11-07T23:32Z",
-   "firstSeen": "2026-11-07T23:32Z",
-   "expires": "2026-12-04",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-02",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Holiday Events"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "The Kimbell",
-    "item": "ダウンタウンのクリスマスツリー展(〜12/4)",
-    "when": "12/2(水)〜12/4(金)",
-    "what": "クリスマスツリー展",
-    "where": "The Kimbell",
-    "cond": "家族向け"
-   },
-   "ja": "ダウンタウンのクリスマスツリー展(〜12/4)",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-02",
-   "freebie": null
-  },
-  {
-   "id": "58b12e46b401",
-   "title": "Music Play at St. Andrew's Episcopal Church",
-   "link": "https://www.destinationbryan.com/events/music-play-st-andrews-church/",
-   "source": "Destination Bryan",
-   "posted": "2026-11-01T23:33Z",
-   "firstSeen": "2026-11-01T23:33Z",
-   "expires": "2026-12-04",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-04",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Arts & Culture"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "St. Andrew's Episcopal Church",
-    "item": "St. Andrew's 教会の音楽あそび",
-    "when": "12/4(金)",
-    "cond": "子供向け",
-    "what": "子供の音楽遊び",
-    "where": "St. Andrew's教会"
-   },
-   "ja": "St. Andrew's 教会の音楽あそび",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-04",
-   "freebie": null
   },
   {
    "id": "84995c4651df",
