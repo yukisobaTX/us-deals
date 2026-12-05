@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T03:53Z",
+ "updated": "2026-12-05T04:45Z",
  "count": 1678,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 3
+   "added": 1
   },
   "h2s-free": {
    "read": 100,
@@ -24,7 +24,7 @@
   },
   "tfg": {
    "read": 40,
-   "added": 1
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -56,14 +56,47 @@
   },
   "ja": {
    "gemini": 6,
-   "geminiEvent": 1,
-   "mymemory": 25,
-   "geminiToday": 11,
-   "model": "gemini-flash-latest"
+   "geminiEvent": 0,
+   "mymemory": 0,
+   "geminiToday": 12,
+   "model": "gemini-flash-latest",
+   "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "3ce626a8459f",
+   "title": "Adjustable Weight Bench Only $43.79 Shipped on Amazon",
+   "link": "https://hip2save.com/deals/adjustable-weight-bench/",
+   "source": "Hip2Save",
+   "posted": "2026-12-05T04:10Z",
+   "firstSeen": "2026-12-05T04:45Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/04/NicePeople-Adjustable-Weight-Bench.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "b08ba7224332",
    "title": "Active Mold Stain Remover Only $9.98 Shipped on Amazon (Reg. $22)",
@@ -39848,8 +39881,7 @@
     "item": "フィニッシュ・ジェットドライ食洗機用リンス剤がAmazonでたったの$2.xx（通常価格$5）",
     "when": "",
     "cond": ""
-   },
-   "dup": "350d152f832a"
+   }
   },
   {
    "id": "2ffaca386df4",
@@ -56824,40 +56856,6 @@
     "cond": "Amazon",
     "what": "BFセール",
     "where": "Amazon"
-   },
-   "date": null
-  },
-  {
-   "id": "b4cdda57d504",
-   "title": "Amazon Saltine Crackers Just $1.51 Shipped",
-   "link": "https://hip2save.com/deals/saltine-crackers/",
-   "source": "Hip2Save",
-   "posted": "2026-11-20T04:00Z",
-   "firstSeen": "2026-11-20T04:22Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2024/06/Amazon-Saver-saltine-crackers.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Amazonの塩味クラッカーが送料込みでわずか1.51ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonの塩味クラッカーが送料込みでわずか1.51ドル",
-    "when": "",
-    "cond": ""
    },
    "date": null
   },
