@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T03:33Z",
- "count": 1608,
+ "updated": "2026-12-06T04:19Z",
+ "count": 1605,
  "stats": {
   "h2s": {
    "read": 100,
@@ -8,7 +8,7 @@
   },
   "h2s-free": {
    "read": 100,
-   "added": 12
+   "added": 11
   },
   "doc": {
    "read": 15,
@@ -20,15 +20,15 @@
   },
   "msm": {
    "read": 75,
-   "added": 1
+   "added": 0
   },
   "tfg": {
    "read": 40,
-   "added": 1
+   "added": 0
   },
   "mws": {
    "read": 20,
-   "added": 1
+   "added": 2
   },
   "wtaw": {
    "read": 20,
@@ -55,10 +55,10 @@
    "added": 0
   },
   "ja": {
-   "gemini": 8,
+   "gemini": 6,
    "geminiEvent": 1,
    "mymemory": 25,
-   "geminiToday": 8,
+   "geminiToday": 10,
    "model": "gemini-flash-latest"
   }
  },
@@ -2691,13 +2691,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "今週のおすすめ食品・生鮮食品・家庭用品のお買い得情報：シリアル、スナック、ティッシュペーパーなど！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "今週のおすすめ食品・生鮮食品・家庭用品のお買い得情報：シリアル、スナック、ティッシュペーパーなど！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "55c29a7e04ad",
@@ -2927,13 +2929,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Vertvieのレディースワイヤレス・ジェリーブラがAmazonでたったの$8.xx（通常価格$27）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Vertvieのレディースワイヤレス・ジェリーブラがAmazonでたったの$8.xx（通常価格$27）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "cd3afe262d8d",
@@ -5715,44 +5719,6 @@
    }
   },
   {
-   "id": "0ec713869573",
-   "title": "It’s National Cookie Day | We Rounded Up the Sweetest Freebies & Deals",
-   "link": "https://hip2save.com/deals/national-cookie-day/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-04T13:57Z",
-   "firstSeen": "2026-12-06T03:33Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Crumbl-Value-Menu-2.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "レストラン全般"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null,
-    "roundup": true
-   },
-   "sum": {
-    "item": "クッキー無料・お得情報",
-    "when": "12/4",
-    "what": "無料クッキー",
-    "where": "各店舗"
-   },
-   "ja": "クッキー無料・お得情報",
-   "jaVia": "gemini",
-   "date": "2026-12-04"
-  },
-  {
    "id": "e2a4b57cc7b4",
    "title": "IZZE 24-Count Variety Pack Only $11 Shipped on Amazon (Regularly $22)",
    "link": "https://hip2save.com/deals/izze/",
@@ -6274,13 +6240,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "グリッター シッティング アキョロトル スクイシー（スローライジング）がたったの$5.99！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "グリッター シッティング アキョロトル スクイシー（スローライジング）がたったの$5.99！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "347026f5b38a",
@@ -6306,13 +6274,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "急いで！Amazonで人気のLEGOセットが最大45%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "急いで！Amazonで人気のLEGOセットが最大45%オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b06f0bb9f72d",
@@ -6340,13 +6310,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ターゲットでOur Generationのドールとアクセサリーが30%オフ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target・Amazon",
-    "item": "",
+    "item": "ターゲットでOur Generationのドールとアクセサリーが30%オフ！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "f962530fc32a"
   },
   {
@@ -10663,13 +10635,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "VitaUpビオチン グミ60粒入りがAmazonで送料込みわずか$12.96（通常価格$28）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "VitaUpビオチン グミ60粒入りがAmazonで送料込みわずか$12.96（通常価格$28）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5838201be2e6",
@@ -10695,13 +10669,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kool-Aid Jammers 30本パックがAmazonで送料込みわずか$5.93（1本あたり20セント）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Kool-Aid Jammers 30本パックがAmazonで送料込みわずか$5.93（1本あたり20セント）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c64a70e18174",
@@ -10727,13 +10703,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "充電式アヒルナイトライトがAmazonでたったの$8.49（通常価格$17）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "充電式アヒルナイトライトがAmazonでたったの$8.49（通常価格$17）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "53127ef0a253",
@@ -10759,13 +10737,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "イオン式ヘアドライヤーがAmazonでたったの$19.99（通常価格$50）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "イオン式ヘアドライヤーがAmazonでたったの$19.99（通常価格$50）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "ed6f076ff0c0"
   },
   {
@@ -10792,13 +10772,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "スクラビングバブルス ドロップイン 5個パックがAmazonで送料込みわずか$4",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "スクラビングバブルス ドロップイン 5個パックがAmazonで送料込みわずか$4",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "28c097143539",
@@ -10824,13 +10806,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ピラティスリフォーマーボードセットがAmazonで送料込み24.99ドル（通常価格60ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ピラティスリフォーマーボードセットがAmazonで送料込み24.99ドル（通常価格60ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "95ad57400c49",
@@ -10897,13 +10881,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Tarteのマラクーヤ プランピングリップオイルが送料込みでわずか$9.50！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Tarteのマラクーヤ プランピングリップオイルが送料込みでわずか$9.50！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "af655d8987f6"
   },
   {
@@ -10930,13 +10916,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazon：ヘルス＆ビューティー用品（タイレノール、ハンドクリーム、リステリン、絆創膏など）を20ドル分ご購入いただくと、10ドルがキャッシュバックされます。",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazon：ヘルス＆ビューティー用品（タイレノール、ハンドクリーム、リステリン、絆創膏など）を20ドル分ご購入いただくと、10ドルがキャッシュバックされます。",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "41e625018f3a",
@@ -10962,13 +10950,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Celestial Seasoningsのアソートフルーツハーブティーサンプル（18個入り）が送料込みでわずか$1.71、その他にも！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Celestial Seasoningsのアソートフルーツハーブティーサンプル（18個入り）が送料込みでわずか$1.71、その他にも！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "eae490b37e5b",
@@ -10994,13 +10984,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマートのウィンタービューティーボックスが送料込みでわずか8.98ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマートのウィンタービューティーボックスが送料込みでわずか8.98ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "66c1b1ebc076",
@@ -11026,13 +11018,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ドリトストルティーヤチップス、ナチョチーズ（10パック）が送料込みでわずか3.88ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ドリトストルティーヤチップス、ナチョチーズ（10パック）が送料込みでわずか3.88ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e25989874637",
@@ -11058,13 +11052,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "パワーエイド スポーツドリンク8本セットが送料込みでわずか$2.74、その他にも！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "パワーエイド スポーツドリンク8本セットが送料込みでわずか$2.74、その他にも！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "07d8520f48f2",
@@ -11823,13 +11819,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ライト付き4フィートの白樺の木（2本セット）が送料込みでわずか$21.59（通常価格$60！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ライト付き4フィートの白樺の木（2本セット）が送料込みでわずか$21.59（通常価格$60！）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "f4580014ea54"
   },
   {
@@ -12208,13 +12206,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "フェイスマスクバラエティパック（14枚入り）が送料込みでわずか6.82ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "フェイスマスクバラエティパック（14枚入り）が送料込みでわずか6.82ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5c68d3aa5f15",
@@ -13075,13 +13075,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walmart.comでVeraのフェイクファーのスローが50ドルオフ（Lolaブランケットに似ていて、ずっとお得！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Walmart.comでVeraのフェイクファーのスローが50ドルオフ（Lolaブランケットに似ていて、ずっとお得！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "7ccefa046d93",
@@ -13107,13 +13109,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディース長袖ボタンダウンブラウスがたったの$16.49！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "レディース長袖ボタンダウンブラウスがたったの$16.49！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f04d81d04eaf",
@@ -13139,13 +13143,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースハイウエストレギンスがAmazonでたったの4.xxドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "レディースハイウエストレギンスがAmazonでたったの4.xxドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "0e0958934a0e",
@@ -13171,13 +13177,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*お得情報* ウォルマートで10人分のクリスマスディナーが25ドル？！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "*お得情報* ウォルマートで10人分のクリスマスディナーが25ドル？！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "aee8cd5131ec",
@@ -13203,13 +13211,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Lowes.comでBlackstoneのアクセサリーが50%オフ＋送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Lowes.comでBlackstoneのアクセサリーが50%オフ＋送料無料",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4fb208d8b821",
@@ -13235,13 +13245,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Lowe'sでホリデーデコレーションが最大30%オフ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Lowe'sでホリデーデコレーションが最大30%オフ！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2d8ae34ceec3",
@@ -27254,40 +27266,6 @@
    "jaVia": "gemini",
    "date": null,
    "dup": "ed494a77ee78"
-  },
-  {
-   "id": "e9e7e1b4ed79",
-   "title": "[YMMV] Free My Best Buy Plus Membership [Now Available Via Verizon Shine As Well]",
-   "link": "https://www.doctorofcredit.com/ymmv-free-my-best-buy-plus-membership/",
-   "source": "Doctor of Credit",
-   "posted": "2026-11-28T04:12Z",
-   "firstSeen": "2026-11-29T02:06Z",
-   "expires": null,
-   "thumb": null,
-   "hot": true,
-   "stores": [
-    "Best Buy"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "[YMMV] 無料のMy Best Buy Plusメンバーシップ [Verizon Shineでも利用可能になりました]",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Best Buy",
-    "item": "[YMMV] 無料のMy Best Buy Plusメンバーシップ [Verizon Shineでも利用可能になりました]",
-    "when": "",
-    "cond": ""
-   }
   },
   {
    "id": "a0b620f219d3",
@@ -54552,40 +54530,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "cf5735eb4f03",
-   "title": "EIGHT Shower Steamers Only $2.99 on Amazon",
-   "link": "https://hip2save.com/deals/shower-steamers/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T03:40Z",
-   "firstSeen": "2026-11-21T04:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/rusmle-shower-steamers.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "シャワー用バスボム8個がAmazonでたったの$2.99",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "シャワー用バスボム8個がAmazonでたったの$2.99",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
   },
   {
    "id": "7b581f721896",
