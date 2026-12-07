@@ -1,42 +1,42 @@
 {
- "updated": "2026-12-06T19:17Z",
- "count": 1569,
+ "updated": "2026-12-07T01:53Z",
+ "count": 1557,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 25
+   "added": 6
   },
   "h2s-free": {
    "read": 100,
-   "added": 13
+   "added": 14
   },
   "doc": {
    "read": 15,
-   "added": 3
+   "added": 2
   },
   "ffp": {
-   "read": 20,
-   "added": 10
+   "read": 0,
+   "added": 0
   },
   "msm": {
    "read": 75,
-   "added": 1
+   "added": 2
   },
   "tfg": {
    "read": 40,
-   "added": 11
+   "added": 2
   },
   "mws": {
    "read": 20,
-   "added": 2
+   "added": 3
   },
   "wtaw": {
    "read": 20,
-   "added": 4
+   "added": 2
   },
   "cstx": {
    "read": 5,
-   "added": 1
+   "added": 0
   },
   "bcslib": {
    "read": 0,
@@ -56,14 +56,342 @@
   },
   "ja": {
    "gemini": 11,
-   "geminiEvent": 1,
-   "mymemory": 25,
-   "geminiToday": 4,
-   "model": "gemini-flash-latest"
+   "geminiEvent": 5,
+   "mymemory": 0,
+   "geminiToday": 6,
+   "model": "gemini-flash-latest",
+   "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
- "errors": [],
+ "errors": [
+  "Fast Food Post: https://www.fastfoodpost.com/feed/: HTTP Error 403: Forbidden"
+ ],
  "items": [
+  {
+   "id": "2cf8048e23d6",
+   "title": "2-Pack Kraft Mac and Cheese Dinner Original Flavor 7.25oz Just $1.xx on Amazon!",
+   "link": "https://thefreebieguy.com/kraft-mac-cheese/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-06T23:39Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Kraft-Mac-and-Cheese-2-pack-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "308e084c1de7",
+   "title": "6 Pack of Jif Creamy Peanut Butter Only $8.xx on Amazon! (Reg. $14)",
+   "link": "https://thefreebieguy.com/jif-creamy-peanut-butter/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-06T22:58Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Jif_20261206_175619_0000-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 43,
+   "price": 8.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "56b31fe71d46",
+   "title": "Still Need Christmas Cards? Score Photo Cards From Just 41¢ Each (Some Ready in an Hour!)",
+   "link": "https://hip2save.com/deals/best-photo-christmas-cards/",
+   "source": "Hip2Save",
+   "posted": "2026-12-06T21:00Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2022/11/costco-photo-christmas-cards.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Walmart",
+    "Costco",
+    "Walgreens"
+   ],
+   "cats": [
+    "grocery",
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Walmart・Costco",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "502ce041095c",
+   "title": "Buy 1, Get 1 FREE Walgreens Christmas Candy",
+   "link": "https://hip2save.com/deals/walgreens-christmas-candy/",
+   "source": "Hip2Save",
+   "posted": "2026-12-06T20:50Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/Walgreens-Buy-1-Get-1-Candy.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Walgreens"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Walgreens",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "e6ef16cf1e61",
+   "title": "Panera Bread: Get $10 Bonus Card For Every $50 In Giftcards Purchased",
+   "link": "https://www.doctorofcredit.com/panera-bread-get-10-bonus-card-for-every-50-in-giftcards-purchased-11-9-12-31/",
+   "source": "Doctor of Credit",
+   "posted": "2026-12-06T20:42Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": null,
+   "hot": false,
+   "stores": [
+    "Panera"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Panera",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "327f8b50fa7e",
+   "title": "Inflatable Paddle Board w/ Accessories from $70.99 Shipped on Amazon (Reg. $200)",
+   "link": "https://hip2save.com/deals/inflatable-paddle-board/",
+   "source": "Hip2Save",
+   "posted": "2026-12-06T20:40Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/paddle-board.png?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 65,
+   "price": 70.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "f4d65442a8a7",
+   "title": "Christmas Ornaments from $3.59 on Kohls.com (Reg. $13)",
+   "link": "https://hip2save.com/deals/kohls-christmas-ornaments/",
+   "source": "Hip2Save",
+   "posted": "2026-12-06T19:50Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/02/Kurt-Adler-Coca-Cola-Can-Christmas-Ornament.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Kohl's"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 72,
+   "price": 3.59,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Kohl's",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "ea2d18267cf2",
+   "title": "Wooden Monster Truck Train Set Only $16.99 Shipped on Amazon (Reg. $34)",
+   "link": "https://hip2save.com/deals/wooden-train-set/",
+   "source": "Hip2Save",
+   "posted": "2026-12-06T19:40Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Wooden-Monster-Truck-Train-Set.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 50,
+   "price": 16.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "1c37ce4accf6",
+   "title": "DoorDash Promo Codes: $5 Off $15 At Select Restaurants, DashPass Only",
+   "link": "https://www.doctorofcredit.com/doordash-promo-codes-25-off-with-25off4u-20-maximum-savings/",
+   "source": "Doctor of Credit",
+   "posted": "2026-12-06T19:34Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": null,
+   "hot": false,
+   "stores": [
+    "DoorDash"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "DoorDash",
+    "item": "",
+    "when": "",
+    "cond": "コード入力"
+   },
+   "date": null
+  },
+  {
+   "id": "17d16b8ee5a8",
+   "title": "High-Quality 16×20 Customized Canvas ONLY $20.99 Shipped (+ Get a FREE Canvas Later!)",
+   "link": "https://hip2save.com/deals/easy-canvas-prints/",
+   "source": "Hip2Save",
+   "posted": "2026-12-06T19:15Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/easy-canvas-16-x-20.jpg?resize=306,182",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "item": "16×20キャンバスが$20.99送込",
+    "what": "格安キャンバス",
+    "where": "オンライン"
+   },
+   "ja": "16×20キャンバスが$20.99送込",
+   "jaVia": "gemini",
+   "date": null
+  },
   {
    "id": "cf2c03bc9d51",
    "title": "(12/11) Dollar General: 15% Off Giftcards For Starbucks, McDonald’s, Ulta & More",
@@ -409,8 +737,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "d86f1af68339",
-   "date": null
+   "date": null,
+   "dup": "d86f1af68339"
   },
   {
    "id": "8f0ececf4cdf",
@@ -478,8 +806,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "eae490b37e5b",
-   "date": null
+   "date": null,
+   "dup": "eae490b37e5b"
   },
   {
    "id": "ae479182c14f",
@@ -513,8 +841,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "85e6482e7110",
-   "date": null
+   "date": null,
+   "dup": "85e6482e7110"
   },
   {
    "id": "fa3c3a51da24",
@@ -951,8 +1279,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "eae490b37e5b",
-   "date": null
+   "date": null,
+   "dup": "eae490b37e5b"
   },
   {
    "id": "be330c54e48b",
@@ -984,8 +1312,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "141e01a09c62",
-   "date": null
+   "date": null,
+   "dup": "141e01a09c62"
   },
   {
    "id": "d61246bce393",
@@ -2423,8 +2751,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "cb6f23cde30e"
+   "date": null
   },
   {
    "id": "8d2ebb51e688",
@@ -3144,6 +3471,38 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "9dca10bb21b8",
+   "title": "Sam’s Club Membership Deal: Get $20 in Sam’s Cash (A Surprising Number of People Are Eligible)",
+   "link": "https://momswhosave.com/sams-club-membership-discount-deal-eligible-groups/",
+   "source": "Moms Who Save",
+   "posted": "2026-12-05T05:18Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": "https://momswhosave.com/wp-content/uploads/2026/05/sams-club-membership-20-Pinterest-2.jpg",
+   "hot": false,
+   "stores": [
+    "Sam's Club"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Sam's Club",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "3ce626a8459f",
@@ -6163,45 +6522,6 @@
    }
   },
   {
-   "id": "b90b5f17dc8b",
-   "title": "All the info you need for College Station’s Christmas Parade on Saturday",
-   "link": "https://wtaw.com/all-the-info-you-need-for-college-stations-christmas-parade-on-saturday/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-04T15:18Z",
-   "firstSeen": "2026-12-06T19:17Z",
-   "expires": null,
-   "thumb": "https://wtaw.com/wp-content/uploads/2026/08/CollegeStationLogo-300x168.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "localDate": "2026-12-05",
-   "freebie": null,
-   "ja": "土曜日に開催されるカレッジステーションのクリスマスパレードに関する必要な情報がすべてここに",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "土曜日に開催されるカレッジステーションのクリスマスパレードに関する必要な情報がすべてここに",
-    "when": "12/5(土)",
-    "cond": ""
-   },
-   "date": "2026-12-05"
-  },
-  {
    "id": "96673ce8aea1",
    "title": "Honey Nut Cheerios Cereal Just $1.64 Shipped on Amazon",
    "link": "https://hip2save.com/deals/honey-nut-cheerios/",
@@ -6792,6 +7112,44 @@
     "when": "",
     "cond": "会員限定"
    }
+  },
+  {
+   "id": "0ec713869573",
+   "title": "It’s National Cookie Day | We Rounded Up the Sweetest Freebies & Deals",
+   "link": "https://hip2save.com/deals/national-cookie-day/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-04T13:57Z",
+   "firstSeen": "2026-12-07T01:53Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Crumbl-Value-Menu-2.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "レストラン全般"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null,
+    "roundup": true
+   },
+   "sum": {
+    "item": "クッキー無料・割引情報",
+    "when": "12/4(金)",
+    "what": "無料クッキー等",
+    "where": "各店舗"
+   },
+   "ja": "クッキー無料・割引情報",
+   "jaVia": "gemini",
+   "date": "2026-12-04"
   },
   {
    "id": "e2a4b57cc7b4",
@@ -11781,8 +12139,7 @@
     "item": "イオン式ヘアドライヤーがAmazonでたったの$19.99（通常価格$50）",
     "when": "",
     "cond": ""
-   },
-   "dup": "ed6f076ff0c0"
+   }
   },
   {
    "id": "f64f3e9a517e",
@@ -11851,45 +12208,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "95ad57400c49",
-   "title": "College Station Hosts Several Holiday Themed Events on Saturday",
-   "link": "https://wtaw.com/college-station-hosts-several-holiday-themed-events-on-saturday/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-02T21:52Z",
-   "firstSeen": "2026-12-06T19:17Z",
-   "expires": null,
-   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/02154941/CollegeStationChristmas-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "localDate": "2026-12-05",
-   "freebie": null,
-   "ja": "カレッジステーションで土曜日に複数のホリデーをテーマにしたイベントが開催されます",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "カレッジステーションで土曜日に複数のホリデーをテーマにしたイベントが開催されます",
-    "when": "12/5(土)",
-    "cond": ""
-   },
-   "date": "2026-12-05"
   },
   {
    "id": "5c87fc9290bd",
@@ -20638,47 +20956,6 @@
    "date": "2026-12-01"
   },
   {
-   "id": "4b22dac3f045",
-   "title": "Saturday’s Parade, Christmas in the Park event (with a colorful drone show!) promise family fun",
-   "link": "https://blog.cstx.gov/2026/11/30/saturdays-parade-christmas-in-the-park-event-with-a-colorful-drone-show-promise-family-fun/",
-   "source": "カレッジステーション市",
-   "posted": "2026-11-30T20:24Z",
-   "firstSeen": "2026-12-06T19:17Z",
-   "expires": null,
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "公園・屋外",
-    "エンタメ",
-    "子供向け"
-   ],
-   "family": true,
-   "localDate": "2026-12-05",
-   "freebie": null,
-   "ja": "土曜日のパレード、クリスマス・イン・ザ・パークのイベント（カラフルなドローンショー付き！）は、家族で楽しめること間違いなしです。",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "土曜日のパレード、クリスマス・イン・ザ・パークのイベント（カラフルなドローンショー付き！）は、家族で楽しめること間違いなしです。",
-    "when": "12/5(土)",
-    "cond": ""
-   },
-   "date": "2026-12-05"
-  },
-  {
    "id": "96f6d9667de5",
    "title": "Accio Sugar! Harry Potter Finishing Sugars Only $2 Shipped on Amazon",
    "link": "https://hip2save.com/deals/mccormick-harry-potter-finishing-sugars/",
@@ -25074,41 +25351,6 @@
    "date": null
   },
   {
-   "id": "3631647ecff7",
-   "title": "Get 250 Loads of Nontoxic Laundry Wash for $39 (+ FREE Wrinkle Release!)",
-   "link": "https://moneysavingmom.com/get-250-loads-of-nontoxic-laundry-wash-for-39-free-wrinkle-release/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-29T00:25Z",
-   "firstSeen": "2026-11-30T11:40Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/IMG_3323-480x640-1.jpg",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "item": "洗剤250回分が$39＋無料特典",
-    "when": "11/28〜",
-    "what": "$39洗剤セット",
-    "where": "オンライン"
-   },
-   "ja": "洗剤250回分が$39＋無料特典",
-   "jaVia": "gemini",
-   "date": "2026-11-28"
-  },
-  {
    "id": "80e0de6b3202",
    "title": "SkinnyPop Elf Maple Syrup Popcorn Just $2.91 on Amazon (Buddy Approved!)",
    "link": "https://hip2save.com/deals/skinny-pop-popcorn/",
@@ -25208,44 +25450,6 @@
     "when": "",
     "cond": ""
    },
-   "date": null
-  },
-  {
-   "id": "a4addb28b107",
-   "title": "ULTA 25 Days of Beauty Advent Calendar Just $140 Shipped + Free 6-Piece Gift",
-   "link": "https://thefreebieguy.com/ulta-beauty-advent-calendars/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-28T21:26Z",
-   "firstSeen": "2026-11-29T02:06Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/ULTA-Beauty-Advent-840x630.png",
-   "hot": true,
-   "stores": [
-    "Ulta"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "ULTA",
-    "item": "アドベントカレンダーが$140",
-    "cond": "送料無料・ギフト付き",
-    "what": "カレンダー割引",
-    "where": "ULTA"
-   },
-   "ja": "アドベントカレンダーが$140",
-   "jaVia": "gemini",
    "date": null
   },
   {
@@ -33119,8 +33323,7 @@
     "item": "スコット トイレットペーパー 36ロール入りトリプルロールがAmazonで送料込みわずか11ドル",
     "when": "",
     "cond": ""
-   },
-   "dup": "120a717056f6"
+   }
   },
   {
    "id": "a891f9565deb",
@@ -51630,8 +51833,7 @@
     "what": "最大50%オフ",
     "where": "Under Armour"
    },
-   "date": null,
-   "dup": "cf0f8daaf5cc"
+   "date": null
   },
   {
    "id": "d294f2f0202d",
@@ -52630,652 +52832,6 @@
     "cond": "ブラックフライデー",
     "what": "コスメ特価",
     "where": "Ulta"
-   },
-   "date": null
-  },
-  {
-   "id": "54c3b1f909cc",
-   "title": "My Little Golden Book About the ’80s Just $5.99 on Amazon",
-   "link": "https://hip2save.com/deals/my-little-golden-book-about-the-80s/",
-   "source": "Hip2Save",
-   "posted": "2026-11-22T01:30Z",
-   "firstSeen": "2026-11-22T02:41Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/My-Little-Golden-Book-About-the-80s-and-90s-Hardcover-Books.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "『My Little Golden Book About the ’80s』がAmazonでわずか5.99ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "『My Little Golden Book About the ’80s』がAmazonでわずか5.99ドル",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "944e5891023c",
-   "title": "Jet-Puffed Mini Marshmallows Only 70¢ Shipped on Amazon",
-   "link": "https://hip2save.com/deals/jet-puffed-marshmallows/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T22:30Z",
-   "firstSeen": "2026-11-22T03:31Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/04/Jet-Puffed-Mini-Marshmallows.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Jet-PuffedミニマシュマロがAmazonで送料込みでわずか70セント",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Jet-PuffedミニマシュマロがAmazonで送料込みでわずか70セント",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "47e9aa391666",
-   "title": "Soundcore by Anker Noice Cancelling Headphones Only $37.xx on Amazon (Reg. $140)",
-   "link": "https://thefreebieguy.com/soundcore-by-anker-q20i-hybrid-active-noise-cancelling-headphones/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-21T22:27Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/04/Soundcore-by-Anker-Q20i-Hybrid-Active-Noise-Cancelling-Headphones-840x630.png",
-   "hot": true,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 74,
-   "price": 37.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "AnkerのSoundcoreノイズキャンセリングヘッドホンがAmazonでわずか$37.xx（通常価格$140）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "AnkerのSoundcoreノイズキャンセリングヘッドホンがAmazonでわずか$37.xx（通常価格$140）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "bf83cbdc0028",
-   "title": "Soundcore V20i by Anker Open-Ear Headphones Only $24.xx on Amazon (Reg. $50)",
-   "link": "https://thefreebieguy.com/soundcore-v20i-by-anker-open-ear-headphones/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-21T22:22Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/anker-headphones-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 52,
-   "price": 24.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "AnkerのSoundcore V20iオープンイヤーヘッドホンがAmazonでわずか$24.xx（通常価格$50）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "AnkerのSoundcore V20iオープンイヤーヘッドホンがAmazonでわずか$24.xx（通常価格$50）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "1ff3e0704eb1",
-   "title": "Turtle Beach Nintendo Switch Controllers Just $39.xx on Amazon (Reg $60)",
-   "link": "https://thefreebieguy.com/turtle-beach-nintendo-switch-controllers/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-21T22:08Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Nintendo-Switch-Controllers-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 35,
-   "price": 39.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Turtle BeachのNintendo SwitchコントローラーがAmazonでわずか$39.xx（通常価格$60）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Turtle BeachのNintendo SwitchコントローラーがAmazonでわずか$39.xx（通常価格$60）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "20e09fcc7a8e",
-   "title": "Turn Your Phone Into a Retro Game Controller (Great Gift Idea!)",
-   "link": "https://hip2save.com/deals/amazon-pocket-android-game-controller/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T21:50Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/gamesir-pocket-taco-game-controller.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "スマートフォンをレトロゲームコントローラーに変えましょう（素晴らしいギフトのアイデア！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "スマートフォンをレトロゲームコントローラーに変えましょう（素晴らしいギフトのアイデア！）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "d5d13ceb7705",
-   "title": "Sour Jacks Sour Gummy Wedges Variety Pack 75 Count Only $8.xx on Amazon (Reg $16)",
-   "link": "https://thefreebieguy.com/sour-jacks-sour-gummy-wedges-variety-pack/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-21T21:29Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Sour-Jacks-Sour-Gummy-Wedges-Variety-Pack-0.5-oz-75-Ct-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": 8.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "サワー・ジャックス・サワー・グミ・ウェッジ・バラエティパック75個入りがAmazonでたったの$8.xx（通常価格$16）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "サワー・ジャックス・サワー・グミ・ウェッジ・バラエティパック75個入りがAmazonでたったの$8.xx（通常価格$16）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "3d066a00e652",
-   "title": "Who Knew Storage Could Be This Cute? Pink Lowe’s Finds From $1.98",
-   "link": "https://thefreebieguy.com/lowes-pink-finds/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-21T21:22Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Lowes-Pink-Takeover-840x630.png",
-   "hot": false,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "収納がこんなにかわいいなんて、誰が想像できたでしょうか？Lowe'sのピンクアイテムが1.98ドルから",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Lowe's",
-    "item": "収納がこんなにかわいいなんて、誰が想像できたでしょうか？Lowe'sのピンクアイテムが1.98ドルから",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "e73f3f591839",
-   "title": "12 Boxes of Kleenex Tissues Only $11.76 Shipped on Amazon (Just 94¢ Per Box!)",
-   "link": "https://hip2save.com/deals/kleenex-tissues/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T21:20Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Kleenex-Tissues.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Amazonでクリネックスティッシュ12箱が送料込みでわずか11.76ドル（1箱あたりわずか94セント！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonでクリネックスティッシュ12箱が送料込みでわずか11.76ドル（1箱あたりわずか94セント！）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "093a3b3542be",
-   "title": "These Amazon Wide Leg Pants Pass for Vuori (AND Will Save You $90!)",
-   "link": "https://hip2save.com/deals/amazon-womens-wide-leg-pants/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T21:15Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/ODODOS-Womens-High-Rise-Wide-Leg-Pants.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "このAmazonのワイドレッグパンツはVuoriに見える（しかも90ドルお得！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "このAmazonのワイドレッグパンツはVuoriに見える（しかも90ドルお得！）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "c4115f484773",
-   "title": "Elegant Comfort 10-Piece Bed-in-a-Bag Comforter Set Only $28.xx at Walmart (Reg. $60)",
-   "link": "https://thefreebieguy.com/elegant-comfort-10-piece-bed-in-a-bag/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-21T20:51Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Elegant-Comfort-10-Piece-Bed-in-a-Bag-Multi-Ruffle-Comforter-Set-840x630.png",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 53,
-   "price": 28.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "エレガントコンフォート10点セット掛け布団セットがウォルマートでわずか$28.xx（通常価格$60）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "エレガントコンフォート10点セット掛け布団セットがウォルマートでわずか$28.xx（通常価格$60）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "eea64e126fa3",
-   "title": "Large Room Smart Air Purifier Only $59.99 Shipped on Amazon (Works w/ Alexa)",
-   "link": "https://hip2save.com/deals/govee-smart-air-purifier/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T20:40Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2024/09/govee-life-air-purifier.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "大部屋用スマート空気清浄機がAmazonで送料込み59.99ドル（Alexa対応）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "大部屋用スマート空気清浄機がAmazonで送料込み59.99ドル（Alexa対応）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "88967ebbec95",
-   "title": "Extended Gaming Mouse Pad Only $12.99 on Amazon (Reg. $30)",
-   "link": "https://hip2save.com/deals/amazon-corsair-mouse-pad/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T20:30Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Corsair-Extended-Gaming-Mouse-Pad.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 57,
-   "price": 12.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "エクステンデッドゲーミングマウスパッドがAmazonでたったの$12.99（通常価格$30）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "エクステンデッドゲーミングマウスパッドがAmazonでたったの$12.99（通常価格$30）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "5af0b256c866",
-   "title": "Amazon Grocery Canned Corn 4-Pack Only $2.24 Shipped + More",
-   "link": "https://hip2save.com/deals/amazon-grocery-canned-vegetables/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T20:20Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/Amazon-Grocery-Canned-Corn.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Amazon食品・生鮮食品 コーン缶4缶パックが送料込みでわずか2.24ドル＋その他",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazon食品・生鮮食品 コーン缶4缶パックが送料込みでわずか2.24ドル＋その他",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "f6c1d2aca7b3",
-   "title": "Amazon Echo Pop Kids Newest Model Only $19.xx on Amazon (Reg $50)",
-   "link": "https://thefreebieguy.com/amazon-echo-pop-kids-newest-model/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-21T20:12Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/echo-pop-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 62,
-   "price": 19.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Amazon Echo Pop Kids最新モデルがAmazonでわずか$19.xx（通常価格$50）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazon Echo Pop Kids最新モデルがAmazonでわずか$19.xx（通常価格$50）",
-    "when": "",
-    "cond": "子ども向け"
-   },
-   "date": null
-  },
-  {
-   "id": "d3c1e2930334",
-   "title": "Govee Indoor & Outdoor Lights from $9.99 on Amazon",
-   "link": "https://hip2save.com/deals/govee-lights/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T20:10Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Govee-LED-Strip-Lights.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Goveeの屋内・屋外用ライトがAmazonで9.99ドルから",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Goveeの屋内・屋外用ライトがAmazonで9.99ドルから",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "343846711b9a",
-   "title": "Play-Doh Swirlin’ Smoothies Blender Just $5.59 on Amazon (Reg. $10)",
-   "link": "https://hip2save.com/deals/amazon-play-doh-blender/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T19:50Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Play-Doh-Swirlin-Smoothies-Blender-Playset.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 44,
-   "price": 5.59,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "プレイ・ドー スワールインスムージー ブレンダーがAmazonでたったの$5.59（通常価格$10）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "プレイ・ドー スワールインスムージー ブレンダーがAmazonでたったの$5.59（通常価格$10）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "b2f1794bbb3c",
-   "title": "Cute Animal Magnetic Letters 78-Piece Set Just $6.64 Shipped on Amazon",
-   "link": "https://hip2save.com/deals/jupitearth-animal-magnetic-letters/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T19:30Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/JUPITEARTH_Animal_Shaped_Fridge_Magnets_.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "かわいい動物のマグネット文字78ピースセットがAmazonで送料込み6.64ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "かわいい動物のマグネット文字78ピースセットがAmazonで送料込み6.64ドル",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "eb2c4f9f7708",
-   "title": "Electric Air Duster Only $19 Shipped for Amazon Prime Members",
-   "link": "https://hip2save.com/deals/electric-air-duster/",
-   "source": "Hip2Save",
-   "posted": "2026-11-21T19:25Z",
-   "firstSeen": "2026-11-21T23:21Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/ZANXELORR-Compressed-Electric-Air-Duster-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Amazonプライム会員なら、電動エアダスターが送料込みでわずか19ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonプライム会員なら、電動エアダスターが送料込みでわずか19ドル",
-    "when": "",
-    "cond": "会員限定"
    },
    "date": null
   },
