@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-07T01:53Z",
- "count": 1557,
+ "updated": "2026-12-07T03:50Z",
+ "count": 1558,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 6
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
-   "added": 14
+   "added": 13
   },
   "doc": {
    "read": 15,
-   "added": 2
+   "added": 0
   },
   "ffp": {
-   "read": 0,
-   "added": 0
+   "read": 20,
+   "added": 10
   },
   "msm": {
    "read": 75,
@@ -24,19 +24,19 @@
   },
   "tfg": {
    "read": 40,
-   "added": 2
+   "added": 0
   },
   "mws": {
    "read": 20,
-   "added": 3
+   "added": 2
   },
   "wtaw": {
    "read": 20,
-   "added": 2
+   "added": 4
   },
   "cstx": {
    "read": 5,
-   "added": 0
+   "added": 1
   },
   "bcslib": {
    "read": 0,
@@ -55,17 +55,14 @@
    "added": 0
   },
   "ja": {
-   "gemini": 11,
-   "geminiEvent": 5,
-   "mymemory": 0,
-   "geminiToday": 6,
-   "model": "gemini-flash-latest",
-   "mymemoryError": "HTTP Error 429: Too Many Requests"
+   "gemini": 9,
+   "geminiEvent": 1,
+   "mymemory": 25,
+   "geminiToday": 8,
+   "model": "gemini-flash-latest"
   }
  },
- "errors": [
-  "Fast Food Post: https://www.fastfoodpost.com/feed/: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "items": [
   {
    "id": "2cf8048e23d6",
@@ -91,13 +88,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "クラフトのマカロニ＆チーズディナー オリジナルフレーバー 7.25オンス 2パックがAmazonでたったの$1.xx！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "クラフトのマカロニ＆チーズディナー オリジナルフレーバー 7.25オンス 2パックがAmazonでたったの$1.xx！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "308e084c1de7",
@@ -123,13 +122,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Jifクリーミーピーナッツバター6個セットがAmazonでたったの$8.xx！（通常価格$14）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Jifクリーミーピーナッツバター6個セットがAmazonでたったの$8.xx！（通常価格$14）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "56b31fe71d46",
@@ -158,13 +159,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "まだクリスマスカードが必要ですか？フォトカードが1枚わずか41セントから（一部は1時間で準備完了！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart・Costco",
-    "item": "",
+    "item": "まだクリスマスカードが必要ですか？フォトカードが1枚わずか41セントから（一部は1時間で準備完了！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "502ce041095c",
@@ -190,13 +193,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreensのクリスマスキャンディを1個購入すると、もう1個が無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreensのクリスマスキャンディを1個購入すると、もう1個が無料",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e6ef16cf1e61",
@@ -222,13 +227,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Panera Bread：ギフトカードを50ドル分ご購入ごとに、10ドルのボーナスカードをプレゼント",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Panera",
-    "item": "",
+    "item": "Panera Bread：ギフトカードを50ドル分ご購入ごとに、10ドルのボーナスカードをプレゼント",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "327f8b50fa7e",
@@ -254,13 +261,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "インフレータブルパドルボード（付属品付き）がAmazonで70.99ドルから送料無料（通常価格200ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "インフレータブルパドルボード（付属品付き）がAmazonで70.99ドルから送料無料（通常価格200ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f4d65442a8a7",
@@ -286,13 +295,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kohls.comでクリスマスオーナメントが3.59ドルから（通常価格13ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Kohls.comでクリスマスオーナメントが3.59ドルから（通常価格13ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ea2d18267cf2",
@@ -318,13 +329,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "木製モンスタートラック列車セットがAmazonで送料込み16.99ドル（通常価格34ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "木製モンスタートラック列車セットがAmazonで送料込み16.99ドル（通常価格34ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "1c37ce4accf6",
@@ -350,13 +363,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "DoorDashプロモーションコード：対象レストランで15ドル以上のご注文が5ドルオフ、DashPass限定",
+   "jaVia": "mymemory",
    "sum": {
     "store": "DoorDash",
-    "item": "",
+    "item": "DoorDashプロモーションコード：対象レストランで15ドル以上のご注文が5ドルオフ、DashPass限定",
     "when": "",
     "cond": "コード入力"
-   },
-   "date": null
+   }
   },
   {
    "id": "17d16b8ee5a8",
@@ -1177,13 +1192,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ナショナルジオグラフィックのキットがAmazonで10.99ドルから | 楽しいギフトのアイデア",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ナショナルジオグラフィックのキットがAmazonで10.99ドルから | 楽しいギフトのアイデア",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ddaa50aeab98",
@@ -1209,13 +1226,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "これらの定番ボードゲームがWalgreensでたったの4.50ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "これらの定番ボードゲームがWalgreensでたったの4.50ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6b89ed66bdda",
@@ -1241,13 +1260,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ラベルとペッパーミル付きガラス製スパイス瓶24個セットがAmazonでわずか$15.xx（通常価格$65）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ラベルとペッパーミル付きガラス製スパイス瓶24個セットがAmazonでわずか$15.xx（通常価格$65）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d5f33e7946d7",
@@ -1273,13 +1294,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマートのウィンタービューティーボックスが送料込みでわずか$8.98（$27相当）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマートのウィンタービューティーボックスが送料込みでわずか$8.98（$27相当）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "eae490b37e5b"
   },
   {
@@ -1306,13 +1329,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Core Power Fairlifeプロテインシェイク12パックがAmazonでわずか$17.xx（通常価格$42）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Core Power Fairlifeプロテインシェイク12パックがAmazonでわずか$17.xx（通常価格$42）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "141e01a09c62"
   },
   {
@@ -1339,13 +1364,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "新登場Amazon Alexaタブレット11が送料込み174.99ドルから（通常価格329ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "新登場Amazon Alexaタブレット11が送料込み174.99ドルから（通常価格329ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "761e5d07fc75",
@@ -1409,13 +1436,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "可愛いクリスマスプレゼントのアイデア：スライムキーホルダーセットがTarget.comでたったの4.99ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "可愛いクリスマスプレゼントのアイデア：スライムキーホルダーセットがTarget.comでたったの4.99ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "8b3a2314193b",
@@ -1441,13 +1470,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-19",
+   "ja": "12月19日、Lowe'sのミニクーラーカップをプレゼント（先着120名様のみ）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "12月19日、Lowe'sのミニクーラーカップをプレゼント（先着120名様のみ）",
     "when": "12/19(土)まで",
     "cond": "先着120名"
-   },
-   "date": "2026-12-19"
+   }
   },
   {
    "id": "9b5cfd0b205d",
@@ -1473,13 +1504,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Lowe'sのシーリングライトが最大80%オフ | スタイル各種29ドルから、送料無料！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Lowe'sのシーリングライトが最大80%オフ | スタイル各種29ドルから、送料無料！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "8c41fb177148",
@@ -1505,13 +1538,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "CVSカスタムフォトパネルがたったの$5（祖父母への簡単なギフトに！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "CVSカスタムフォトパネルがたったの$5（祖父母への簡単なギフトに！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "820aba673122",
@@ -1539,13 +1574,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Apple AirPods Pro 3がAmazonまたはWalmartで送料込み149ドル（通常価格249ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart・Amazon",
-    "item": "",
+    "item": "Apple AirPods Pro 3がAmazonまたはWalmartで送料込み149ドル（通常価格249ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "0ee91d3c2277",
@@ -1571,13 +1608,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreensで食品保存用バッグがたったの88セント（通常価格3ドル）！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreensで食品保存用バッグがたったの88セント（通常価格3ドル）！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "68a1b8e18af3",
@@ -6522,6 +6561,45 @@
    }
   },
   {
+   "id": "b90b5f17dc8b",
+   "title": "All the info you need for College Station’s Christmas Parade on Saturday",
+   "link": "https://wtaw.com/all-the-info-you-need-for-college-stations-christmas-parade-on-saturday/",
+   "source": "WTAW(カレッジステーション)",
+   "posted": "2026-12-04T15:18Z",
+   "firstSeen": "2026-12-07T03:50Z",
+   "expires": null,
+   "thumb": "https://wtaw.com/wp-content/uploads/2026/08/CollegeStationLogo-300x168.jpg",
+   "noAlert": true,
+   "region": "College Station",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "localDate": "2026-12-05",
+   "freebie": null,
+   "ja": "土曜日に開催されるカレッジステーションのクリスマスパレードに関する必要な情報すべて",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "土曜日に開催されるカレッジステーションのクリスマスパレードに関する必要な情報すべて",
+    "when": "12/5(土)",
+    "cond": ""
+   },
+   "date": "2026-12-05"
+  },
+  {
    "id": "96673ce8aea1",
    "title": "Honey Nut Cheerios Cereal Just $1.64 Shipped on Amazon",
    "link": "https://hip2save.com/deals/honey-nut-cheerios/",
@@ -7112,44 +7190,6 @@
     "when": "",
     "cond": "会員限定"
    }
-  },
-  {
-   "id": "0ec713869573",
-   "title": "It’s National Cookie Day | We Rounded Up the Sweetest Freebies & Deals",
-   "link": "https://hip2save.com/deals/national-cookie-day/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-04T13:57Z",
-   "firstSeen": "2026-12-07T01:53Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Crumbl-Value-Menu-2.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "レストラン全般"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null,
-    "roundup": true
-   },
-   "sum": {
-    "item": "クッキー無料・割引情報",
-    "when": "12/4(金)",
-    "what": "無料クッキー等",
-    "where": "各店舗"
-   },
-   "ja": "クッキー無料・割引情報",
-   "jaVia": "gemini",
-   "date": "2026-12-04"
   },
   {
    "id": "e2a4b57cc7b4",
@@ -12208,6 +12248,45 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "95ad57400c49",
+   "title": "College Station Hosts Several Holiday Themed Events on Saturday",
+   "link": "https://wtaw.com/college-station-hosts-several-holiday-themed-events-on-saturday/",
+   "source": "WTAW(カレッジステーション)",
+   "posted": "2026-12-02T21:52Z",
+   "firstSeen": "2026-12-07T03:50Z",
+   "expires": null,
+   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/02154941/CollegeStationChristmas-300x169.jpg",
+   "noAlert": true,
+   "region": "College Station",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "localDate": "2026-12-05",
+   "freebie": null,
+   "ja": "カレッジステーションで土曜日に複数のホリデーをテーマにしたイベントが開催されます",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "カレッジステーションで土曜日に複数のホリデーをテーマにしたイベントが開催されます",
+    "when": "12/5(土)",
+    "cond": ""
+   },
+   "date": "2026-12-05"
   },
   {
    "id": "5c87fc9290bd",
@@ -20954,6 +21033,47 @@
    "ja": "毎日無料オファー",
    "jaVia": "gemini",
    "date": "2026-12-01"
+  },
+  {
+   "id": "4b22dac3f045",
+   "title": "Saturday’s Parade, Christmas in the Park event (with a colorful drone show!) promise family fun",
+   "link": "https://blog.cstx.gov/2026/11/30/saturdays-parade-christmas-in-the-park-event-with-a-colorful-drone-show-promise-family-fun/",
+   "source": "カレッジステーション市",
+   "posted": "2026-11-30T20:24Z",
+   "firstSeen": "2026-12-07T03:50Z",
+   "expires": null,
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "outing": [
+    "公園・屋外",
+    "エンタメ",
+    "子供向け"
+   ],
+   "family": true,
+   "localDate": "2026-12-05",
+   "freebie": null,
+   "ja": "土曜日のパレード、クリスマス・イン・ザ・パーク・イベント（カラフルなドローンショー付き！）は、家族で楽しめること間違いなしです。",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "土曜日のパレード、クリスマス・イン・ザ・パーク・イベント（カラフルなドローンショー付き！）は、家族で楽しめること間違いなしです。",
+    "when": "12/5(土)",
+    "cond": ""
+   },
+   "date": "2026-12-05"
   },
   {
    "id": "96f6d9667de5",
@@ -52798,42 +52918,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "77a772824770",
-   "title": "Ulta Black Friday Deal | Daisy Delight Beauty Box Just $19.99 (Reg $30)",
-   "link": "https://thefreebieguy.com/ulta-beauty-box/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-22T03:06Z",
-   "firstSeen": "2026-11-22T03:31Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Ulta-Daisy-Box-840x630.png",
-   "hot": false,
-   "stores": [
-    "Ulta"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 33,
-   "price": 19.99,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ビューティーボックス $19.99",
-   "jaVia": "gemini",
-   "sum": {
-    "store": "Ulta",
-    "item": "ビューティーボックス $19.99",
-    "when": "",
-    "cond": "ブラックフライデー",
-    "what": "コスメ特価",
-    "where": "Ulta"
-   },
-   "date": null
   },
   {
    "id": "b89ac5e0437c",
