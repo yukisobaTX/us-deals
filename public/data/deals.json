@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-08T13:17Z",
- "count": 1542,
+ "count": 1554,
  "stats": {
   "h2s": {
    "read": 100,
@@ -262,13 +262,15 @@
     "kind": "coupon",
     "when": null
    },
-   "ja": "ローラ・ゲラーのリップスティックが無料（送料のみご負担ください！）– 24ドル相当！",
-   "jaVia": "mymemory",
+   "ja": "Laura Gellerの口紅($24相当)が無料",
+   "jaVia": "claude",
    "sum": {
-    "store": "",
-    "item": "ローラ・ゲラーのリップスティックが無料（送料のみご負担ください！）– 24ドル相当！",
+    "store": "Laura Geller",
+    "item": "Laura Gellerの口紅($24相当)が無料",
     "when": "",
-    "cond": ""
+    "cond": "送料のみ負担",
+    "what": "口紅無料",
+    "where": "Laura Geller"
    },
    "date": null
   },
@@ -430,13 +432,15 @@
    "event": "black-friday",
    "eventNews": false,
    "freebie": null,
-   "ja": "Fableticsのブラックフライデーセールで最大80%オフ＋レギンス2枚で$24！",
-   "jaVia": "mymemory",
+   "ja": "Fableticsのセールで最大80%オフ、レギンス2枚$24",
+   "jaVia": "claude",
    "sum": {
-    "store": "",
-    "item": "Fableticsのブラックフライデーセールで最大80%オフ＋レギンス2枚で$24！",
+    "store": "Fabletics",
+    "item": "Fableticsのセールで最大80%オフ、レギンス2枚$24",
     "when": "",
-    "cond": ""
+    "cond": "オンライン",
+    "what": "最大80%オフ",
+    "where": "Fabletics"
    },
    "date": null
   },
@@ -573,14 +577,14 @@
     "roundup": true
    },
    "sum": {
-    "store": "Dutch Bros, Scooter’s Coffee",
-    "item": "フード・ドリンクのお得情報",
-    "when": "12/09(火)",
-    "what": "お得なフード",
+    "store": "Dutch Bros、Scooter's Coffee",
+    "item": "火曜のフード無料・格安情報まとめ",
+    "when": "12/8(火)",
+    "what": "火曜の格安飲食",
     "where": "Dutch Bros等"
    },
-   "ja": "フード・ドリンクのお得情報",
-   "jaVia": "gemini",
+   "ja": "火曜のフード無料・格安情報まとめ",
+   "jaVia": "claude",
    "date": "2026-12-09"
   },
   {
@@ -686,13 +690,14 @@
    },
    "sum": {
     "store": "Whataburger",
-    "item": "無料Mサイズポテト",
+    "item": "WhataburgerでMサイズポテト無料",
     "when": "〜12/11",
-    "what": "無料ポテト",
-    "where": "Whataburger"
+    "what": "ポテトM無料",
+    "where": "Whataburger",
+    "cond": "アプリ"
    },
-   "ja": "無料Mサイズポテト",
-   "jaVia": "gemini",
+   "ja": "WhataburgerでMサイズポテト無料",
+   "jaVia": "claude",
    "date": "2026-12-11"
   },
   {
@@ -724,12 +729,13 @@
    },
    "sum": {
     "store": "Chipotle",
-    "item": "無料チップス・ワカモレなど",
-    "what": "無料チップス",
-    "where": "Chipotle"
+    "item": "Chipotleの無料チップス・ワカモレなどまとめ",
+    "what": "チップス無料",
+    "where": "Chipotle",
+    "cond": "アプリ会員"
    },
-   "ja": "無料チップス・ワカモレなど",
-   "jaVia": "gemini",
+   "ja": "Chipotleの無料チップス・ワカモレなどまとめ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -759,13 +765,13 @@
    },
    "sum": {
     "store": "Supercuts",
-    "item": "ヒゲ・前髪カット無料",
+    "item": "Supercutsでヒゲ・前髪カットが無料",
     "when": "12/15",
-    "what": "無料カット",
+    "what": "ヒゲ前髪カット",
     "where": "Supercuts"
    },
-   "ja": "ヒゲ・前髪カット無料",
-   "jaVia": "gemini",
+   "ja": "Supercutsでヒゲ・前髪カットが無料",
+   "jaVia": "claude",
    "date": "2026-12-15"
   },
   {
@@ -1066,13 +1072,15 @@
    "event": "black-friday",
    "eventNews": false,
    "freebie": null,
-   "ja": "*注目* AARPブラックフライデーセール：会員費が年間わずか9ドル（通常20ドル！）",
-   "jaVia": "mymemory",
+   "ja": "AARPの年会費が$9(通常$20)",
+   "jaVia": "claude",
    "sum": {
-    "store": "",
-    "item": "*注目* AARPブラックフライデーセール：会員費が年間わずか9ドル（通常20ドル！）",
+    "store": "AARP",
+    "item": "AARPの年会費が$9(通常$20)",
     "when": "",
-    "cond": ""
+    "cond": "新規・更新",
+    "what": "会費年$9",
+    "where": "AARP"
    },
    "date": null
   },
@@ -1109,16 +1117,16 @@
     "when": null
    },
    "sum": {
-    "store": "Veterans Park and Athletic Complex (カレッジステーション)",
-    "item": "「Texas Native Tree Giveaway」自生樹木の無料配布",
-    "when": "12/12(土) 9〜14時",
+    "store": "Veterans Park and Athletic Co…",
+    "item": "CS市が自生樹木の苗木を無料配布",
+    "when": "12/12(土)",
     "cond": "無料・先着順",
-    "what": "樹木無料配布",
-    "where": "ベテランズ公園"
+    "what": "苗木無料配布",
+    "where": "Veterans Park"
    },
    "date": "2026-12-12",
-   "ja": "「Texas Native Tree Giveaway」自生樹木の無料配布",
-   "jaVia": "gemini-ev"
+   "ja": "CS市が自生樹木の苗木を無料配布",
+   "jaVia": "claude-ev"
   },
   {
    "id": "894dde4c77d8",
@@ -3666,13 +3674,14 @@
    },
    "sum": {
     "store": "Roblox",
-    "item": "12月のRoblox無料アイテム",
+    "item": "12月のRoblox無料アイテムまとめ",
     "when": "12月",
     "what": "無料アイテム",
-    "where": "Roblox"
+    "where": "Roblox",
+    "cond": "コード入力"
    },
-   "ja": "12月のRoblox無料アイテム",
-   "jaVia": "gemini",
+   "ja": "12月のRoblox無料アイテムまとめ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -3832,12 +3841,13 @@
    },
    "sum": {
     "store": "Walgreens",
-    "item": "写真プリント5枚",
-    "what": "無料プリント",
-    "where": "Walgreens"
+    "item": "Walgreensの写真プリント5枚無料",
+    "what": "写真5枚無料",
+    "where": "Walgreens",
+    "cond": "コード入力"
    },
-   "ja": "写真プリント5枚",
-   "jaVia": "gemini",
+   "ja": "Walgreensの写真プリント5枚無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -3898,15 +3908,15 @@
     "when": "2026-12-17"
    },
    "sum": {
-    "store": "Nintendo Switch",
-    "item": "無料ゲーム11タイトル",
+    "store": "Nintendo eShop",
+    "item": "Switch向け無料ゲーム11本",
     "when": "〜12/17",
     "cond": "Switch所有者",
-    "what": "無料ゲーム",
+    "what": "ゲーム11本無料",
     "where": "Nintendo"
    },
-   "ja": "無料ゲーム11タイトル",
-   "jaVia": "gemini",
+   "ja": "Switch向け無料ゲーム11本",
+   "jaVia": "claude",
    "date": "2026-12-17"
   },
   {
@@ -4071,13 +4081,13 @@
    },
    "sum": {
     "store": "Walgreens",
-    "item": "4x6プリント5枚",
-    "cond": "プロモコード",
-    "what": "無料写真プリント",
+    "item": "Walgreensで4×6写真5枚無料(コードFIVE46)",
+    "cond": "コードFIVE46",
+    "what": "写真5枚無料",
     "where": "Walgreens"
    },
-   "ja": "4x6プリント5枚",
-   "jaVia": "gemini",
+   "ja": "Walgreensで4×6写真5枚無料(コードFIVE46)",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -4447,12 +4457,14 @@
     "when": null
    },
    "sum": {
-    "item": "16×20キャンバスが$20.99送込",
-    "what": "格安キャンバス",
-    "where": "オンライン"
+    "item": "16×20の写真キャンバスが送料込$20.99",
+    "what": "キャンバス$20.…",
+    "where": "Easy Canvas",
+    "store": "Easy Canvas Prints",
+    "cond": "後日もう1枚無料"
    },
-   "ja": "16×20キャンバスが$20.99送込",
-   "jaVia": "gemini",
+   "ja": "16×20の写真キャンバスが送料込$20.99",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -5001,14 +5013,14 @@
    },
    "sum": {
     "store": "Last Bottle Wines",
-    "item": "ワイン1本無料",
+    "item": "Last Bottle Winesで紹介経由ワイン1本無料",
     "when": "12/10〜12/11",
-    "cond": "紹介経由",
-    "what": "無料ワイン",
-    "where": "Last Bottle Wines"
+    "cond": "紹介リンク経由",
+    "what": "ワイン無料",
+    "where": "Last Bottle"
    },
-   "ja": "ワイン1本無料",
-   "jaVia": "gemini",
+   "ja": "Last Bottle Winesで紹介経由ワイン1本無料",
+   "jaVia": "claude",
    "date": "2026-12-10"
   },
   {
@@ -5482,15 +5494,15 @@
     "when": null
    },
    "sum": {
-    "store": "Macy’s",
-    "item": "無料ギフトカード",
+    "store": "Macy's",
+    "item": "Macy'sの週末宝探しで無料ギフト券",
     "when": "週末",
-    "cond": "宝探しイベント参加",
-    "what": "無料ギフト券",
+    "cond": "店頭の宝探し参加",
+    "what": "ギフト券宝探し",
     "where": "Macy's"
    },
-   "ja": "無料ギフトカード",
-   "jaVia": "gemini",
+   "ja": "Macy'sの週末宝探しで無料ギフト券",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -6320,12 +6332,12 @@
    },
    "sum": {
     "store": "Starbucks",
-    "item": "ベアリスタオーナメント",
-    "what": "無料オーナメント",
+    "item": "Starbucksでベアリスタのオーナメントを無料配布",
+    "what": "クマの飾り無料",
     "where": "Starbucks"
    },
-   "ja": "ベアリスタオーナメント",
-   "jaVia": "gemini",
+   "ja": "Starbucksでベアリスタのオーナメントを無料配布",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -6528,13 +6540,14 @@
     "when": null
    },
    "sum": {
-    "item": "40種以上の誕生日特典",
+    "item": "誕生日にもらえる無料特典40以上まとめ",
     "when": "誕生日",
-    "what": "誕生日無料特典",
-    "where": "各種店舗"
+    "what": "誕生日の無料",
+    "where": "各店",
+    "cond": "会員登録"
    },
-   "ja": "40種以上の誕生日特典",
-   "jaVia": "gemini",
+   "ja": "誕生日にもらえる無料特典40以上まとめ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -7823,14 +7836,14 @@
    },
    "sum": {
     "store": "Dell",
-    "item": "500リワードポイント",
+    "item": "Dell Rewardsの500ポイントが無料",
     "when": "今週",
-    "cond": "会員限定",
-    "what": "無料ポイント",
+    "cond": "会員登録",
+    "what": "500pt無料",
     "where": "Dell"
    },
-   "ja": "500リワードポイント",
-   "jaVia": "gemini",
+   "ja": "Dell Rewardsの500ポイントが無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -7938,13 +7951,13 @@
    "eventNews": false,
    "sum": {
     "store": "The Queen Theatre",
-    "item": "クイーン劇場で映画「エルフ」上映",
+    "item": "クリスマス映画「エルフ」の上映",
     "when": "12/9(水)",
     "cond": "家族向け",
-    "what": "映画「エルフ」上映",
-    "where": "Queen Theatre"
+    "what": "映画「エルフ」",
+    "where": "The Queen Thea…"
    },
-   "ja": "クイーン劇場で映画「エルフ」上映",
+   "ja": "クリスマス映画「エルフ」の上映",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -8021,14 +8034,14 @@
    "event": null,
    "eventNews": false,
    "sum": {
-    "store": "Downtown Bryan",
-    "item": "ダウンタウンのホリデー散策イベント",
-    "when": "12/13(日)〜12/17(木)",
+    "store": "Historic Downtown Bryan",
+    "item": "ブライアン旧市街のホリデーストロール(〜12/17)",
+    "when": "12/13(日) 16時〜12/17",
     "cond": "家族向け",
-    "what": "ダウンタウン散策",
-    "where": "Downtown Bryan"
+    "what": "ホリデー散策",
+    "where": "ブライアン旧市街"
    },
-   "ja": "ダウンタウンのホリデー散策イベント",
+   "ja": "ブライアン旧市街のホリデーストロール(〜12/17)",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -8063,14 +8076,14 @@
    "event": null,
    "eventNews": false,
    "sum": {
-    "store": "Bryan",
-    "item": "街の家々の飾りを歩いて楽しむ",
+    "store": "Heritage Park",
+    "item": "歴史地区の家々のホリデー飾りを歩いて楽しむ催し",
     "when": "12/13(日) 16時",
     "cond": "家族向け",
-    "what": "ポーチ飾り散策",
-    "where": "Bryan"
+    "what": "ポーチの飾り散策",
+    "where": "East Side歴史地区"
    },
-   "ja": "街の家々の飾りを歩いて楽しむ",
+   "ja": "歴史地区の家々のホリデー飾りを歩いて楽しむ催し",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -8584,14 +8597,14 @@
    },
    "sum": {
     "store": "Uber",
-    "item": "荷物配達（最大$26分）",
+    "item": "Uberが元恋人の荷物を無料配達(最大$26)",
     "when": "12/11",
     "cond": "最大$26まで",
-    "what": "無料配達",
+    "what": "配達無料",
     "where": "Uber"
    },
-   "ja": "荷物配達（最大$26分）",
-   "jaVia": "gemini",
+   "ja": "Uberが元恋人の荷物を無料配達(最大$26)",
+   "jaVia": "claude",
    "date": "2026-12-11"
   },
   {
@@ -8760,13 +8773,13 @@
    },
    "sum": {
     "store": "Verizon",
-    "item": "$10 T.J. Maxxギフトカード",
-    "cond": "会員限定",
-    "what": "無料ギフト券",
+    "item": "Verizon会員に$10 T.J. Maxxギフト券を無料進呈",
+    "cond": "Verizon会員",
+    "what": "$10ギフト券",
     "where": "Verizon"
    },
-   "ja": "$10 T.J. Maxxギフトカード",
-   "jaVia": "gemini",
+   "ja": "Verizon会員に$10 T.J. Maxxギフト券を無料進呈",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -11145,13 +11158,15 @@
     "when": null,
     "roundup": true
    },
-   "ja": "今日は全米クッキーの日 | 最も甘い無料特典とセールを集めました",
-   "jaVia": "mymemory",
+   "ja": "全米クッキーの日の無料・お得まとめ",
+   "jaVia": "claude",
    "sum": {
     "store": "",
-    "item": "今日は全米クッキーの日 | 最も甘い無料特典とセールを集めました",
-    "when": "",
-    "cond": ""
+    "item": "全米クッキーの日の無料・お得まとめ",
+    "when": "12/4(金)",
+    "cond": "",
+    "what": "クッキー無料",
+    "where": "各店"
    },
    "date": null
   },
@@ -18822,13 +18837,15 @@
     "kind": "coupon",
     "when": null
    },
-   "ja": "ラストチャンス：Walgreensの8×10インチ写真プリントが無料、当日受け取り可",
-   "jaVia": "mymemory",
+   "ja": "Walgreensの8×10写真プリント1枚無料(最終)",
+   "jaVia": "claude",
    "sum": {
     "store": "Walgreens",
-    "item": "ラストチャンス：Walgreensの8×10インチ写真プリントが無料、当日受け取り可",
+    "item": "Walgreensの8×10写真プリント1枚無料(最終)",
     "when": "",
-    "cond": ""
+    "cond": "当日店頭受取",
+    "what": "8×10写真無料",
+    "where": "Walgreens"
    },
    "date": null
   },
@@ -19570,14 +19587,14 @@
    "event": null,
    "eventNews": false,
    "sum": {
-    "store": "Downtown Bryan",
-    "item": "ダウンタウンの電飾クリスマスパレード",
+    "store": "Historic Downtown Bryan",
+    "item": "旧市街を電飾の山車が進むクリスマスパレード",
     "when": "12/17(木) 19時",
-    "cond": "家族向け・無料",
-    "what": "電飾パレード",
-    "where": "Downtown Bryan"
+    "cond": "家族向け",
+    "what": "光のパレード",
+    "where": "ブライアン旧市街"
    },
-   "ja": "ダウンタウンの電飾クリスマスパレード",
+   "ja": "旧市街を電飾の山車が進むクリスマスパレード",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -35889,13 +35906,15 @@
    "gift": {
     "grocery": false
    },
-   "ja": "Amazonプライム：100ドル分のMastercard eギフトカードと実物のギフトカードが100ドル（1枚限り）",
-   "jaVia": "mymemory",
+   "ja": "$100 Mastercardギフト券が手数料なし$100",
+   "jaVia": "claude",
    "sum": {
     "store": "Amazon",
-    "item": "Amazonプライム：100ドル分のMastercard eギフトカードと実物のギフトカードが100ドル（1枚限り）",
+    "item": "$100 Mastercardギフト券が手数料なし$100",
     "when": "",
-    "cond": ""
+    "cond": "Prime会員・1枚まで",
+    "what": "手数料無料",
+    "where": "Amazon"
    },
    "date": null
   },
@@ -38673,13 +38692,15 @@
     "grocery": false
    },
    "date": null,
-   "ja": "Giftcards.com：100ドルのギフトカード（Visa、Mastercard、Disney、Ulta、Kohl'sなど）を購入すると、10ドルのボーナスギフトカードがもらえます",
-   "jaVia": "mymemory",
+   "ja": "$100分購入で$10ギフト券(Visa・Kohl's等)",
+   "jaVia": "claude",
    "sum": {
-    "store": "Kohl's・Ulta",
-    "item": "Giftcards.com：100ドルのギフトカード（Visa、Mastercard、Disney、Ulta、Kohl'sなど）を購入すると、10ドルのボーナスギフトカードがもらえます",
+    "store": "Giftcards.com",
+    "item": "$100分購入で$10ギフト券(Visa・Kohl's等)",
     "when": "",
-    "cond": ""
+    "cond": "",
+    "what": "$100で$10還元",
+    "where": "Giftcards.com"
    }
   },
   {
@@ -40245,13 +40266,15 @@
    "gift": {
     "grocery": false
    },
-   "ja": "Amazon：100ドルのOne4all Ultimate実物ギフトカードが90ドル",
-   "jaVia": "mymemory",
+   "ja": "One4all $100ギフト券が$90",
+   "jaVia": "claude",
    "sum": {
     "store": "Amazon",
-    "item": "Amazon：100ドルのOne4all Ultimate実物ギフトカードが90ドル",
+    "item": "One4all $100ギフト券が$90",
     "when": "",
-    "cond": ""
+    "cond": "実物カード",
+    "what": "$100を$90",
+    "where": "Amazon"
    },
    "date": null
   },
@@ -41412,12 +41435,13 @@
     "grocery": false
    },
    "sum": {
-    "item": "レストランギフトカードの特典",
-    "what": "ギフト券お得",
-    "where": "レストラン各店"
+    "item": "レストランのギフト券ボーナス特典まとめ",
+    "what": "ギフト券ボーナス",
+    "where": "レストラン各店",
+    "store": "Texas Roadhouse、Applebee's等"
    },
-   "ja": "レストランギフトカードの特典",
-   "jaVia": "gemini",
+   "ja": "レストランのギフト券ボーナス特典まとめ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -52588,7 +52612,7 @@
    "expires": "2027-05-16",
    "thumb": null,
    "noAlert": true,
-   "localDate": "2026-12-05",
+   "localDate": "2026-12-08",
    "calendar": true,
    "hot": false,
    "stores": [],
@@ -52604,13 +52628,13 @@
    "eventNews": false,
    "sum": {
     "store": "George H.W. Bush Presidential…",
-    "item": "ブッシュ大統領図書館の特別展",
-    "when": "〜5/16(日)",
-    "what": "ブッシュ図書館展",
-    "where": "Bush Library",
+    "item": "アメリカの歩みをたどる特別展(〜2027/5/16)",
+    "when": "〜2027/5/16",
+    "what": "米国史の特別展",
+    "where": "ブッシュ図書館博物館",
     "cond": "入館料は要確認"
    },
-   "ja": "ブッシュ大統領図書館の特別展",
+   "ja": "アメリカの歩みをたどる特別展(〜2027/5/16)",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -52619,6 +52643,500 @@
    "freebie": null,
    "region": "College Station",
    "family": true
+  },
+  {
+   "id": "81e98988ad90",
+   "title": "Merry & Bright Marketplace at Legends Event Center",
+   "link": "https://www.destinationbryan.com/events/merry-and-bright-marketplace-at-legends-event-center/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-13",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-12",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Market"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Legends Event Center",
+    "item": "ホリデー雑貨・食べ物の屋内マーケット(2日間)",
+    "when": "12/12(土)〜12/13(日) 11時",
+    "cond": "家族向け",
+    "what": "冬のマーケット",
+    "where": "Legends Event …"
+   },
+   "ja": "ホリデー雑貨・食べ物の屋内マーケット(2日間)",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "58b12e46b401",
+   "title": "Music Play at St. Andrew's Episcopal Church",
+   "link": "https://www.destinationbryan.com/events/music-play-st-andrews-church/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-11",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-11",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Family-Friendly"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "St. Andrew's Episcopal Church",
+    "item": "小さな子供向けの音楽遊びの会",
+    "when": "12/11(金)",
+    "cond": "子供向け",
+    "what": "親子の音楽遊び",
+    "where": "St. Andrew's教会"
+   },
+   "ja": "小さな子供向けの音楽遊びの会",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ",
+    "子供向け"
+   ],
+   "family": true,
+   "date": "2026-12-11"
+  },
+  {
+   "id": "f9619dcfd370",
+   "title": "Rudolph The Red-Nosed Reindeer at The Theatre Company",
+   "link": "https://www.destinationbryan.com/events/rudolph-the-rednosed-reindeer-at-theatre-company/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-13",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-11",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Arts & Culture"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "The Theatre Company of Bryan/…",
+    "item": "家族で観られる舞台「赤鼻のトナカイ」(昼公演あり)",
+    "when": "12/11(金)〜12/13(日)",
+    "cond": "有料・子供向け",
+    "what": "劇「赤鼻のトナカイ」",
+    "where": "Theatre Company"
+   },
+   "ja": "家族で観られる舞台「赤鼻のトナカイ」(昼公演あり)",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-11"
+  },
+  {
+   "id": "dd0b1bd4468a",
+   "title": "Lake Walk Run Club",
+   "link": "https://www.destinationbryan.com/events/lake-walk-run-club/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-11",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-11",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Fitness"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Lake Walk",
+    "item": "Lake Walkで走る地域のランクラブ",
+    "when": "12/11(金)",
+    "what": "ランニング会",
+    "where": "Lake Walk"
+   },
+   "ja": "Lake Walkで走る地域のランクラブ",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "スポーツ"
+   ],
+   "family": true,
+   "date": "2026-12-11"
+  },
+  {
+   "id": "74f8cf90347a",
+   "title": "The Farmers' Market in Brazos County",
+   "link": "https://www.destinationbryan.com/events/the-farmers-market-in-brazos-county/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-12",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-12",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Market"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Midtown Park",
+    "item": "毎週土曜のファーマーズマーケット",
+    "when": "12/12(土)・毎週土曜",
+    "what": "朝市",
+    "where": "Midtown Park"
+   },
+   "ja": "毎週土曜のファーマーズマーケット",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "32d4aceeb0f9",
+   "title": "Community Yoga at Lake Walk",
+   "link": "https://www.destinationbryan.com/events/yoga-at-lake-walk/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-12",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-12",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Fitness"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Lake Walk",
+    "item": "Lake Walkの屋外コミュニティヨガ",
+    "when": "12/12(土)",
+    "what": "屋外ヨガ",
+    "where": "Lake Walk"
+   },
+   "ja": "Lake Walkの屋外コミュニティヨガ",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "スポーツ"
+   ],
+   "family": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "7bf968e08c71",
+   "title": "Letters to Santa with Mrs. Claus at Wonderful Words Bookshoppe",
+   "link": "https://www.destinationbryan.com/events/letters-to-santa-with-mrs-claus-craft/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-12",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-12",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Family-Friendly"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Wonderful Words Bookshoppe",
+    "item": "ミセス・クロースとサンタへの手紙を書く工作の会",
+    "when": "12/12(土)",
+    "cond": "子供向け",
+    "what": "サンタへの手紙",
+    "where": "Wonderful Words"
+   },
+   "ja": "ミセス・クロースとサンタへの手紙を書く工作の会",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ",
+    "子供向け"
+   ],
+   "family": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "fadc4d000f54",
+   "title": "Rountree Market at Midtown Park",
+   "link": "https://www.destinationbryan.com/events/sunday-market-at-rountree/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-13",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-13",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Market"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Midtown Park",
+    "item": "Midtown Parkの日曜マーケット",
+    "when": "12/13(日)",
+    "what": "日曜マーケット",
+    "where": "Midtown Park"
+   },
+   "ja": "Midtown Parkの日曜マーケット",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-13"
+  },
+  {
+   "id": "df07783d7b44",
+   "title": "Dinner with Santa at Casa Monarca",
+   "link": "https://www.destinationbryan.com/events/dinner-with-santa-at-casa-monarca/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-15",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-15",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Holiday Events"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Casa Monarca",
+    "item": "サンタと一緒に夕食を楽しむ会",
+    "when": "12/15(火)",
+    "cond": "家族向け",
+    "what": "サンタと夕食",
+    "where": "Casa Monarca"
+   },
+   "ja": "サンタと一緒に夕食を楽しむ会",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-15"
+  },
+  {
+   "id": "076ee460f9a9",
+   "title": "Polar Express Pajama Party at Wonderful Words Bookshoppe",
+   "link": "https://www.destinationbryan.com/events/polar-express-pajama-party/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-15",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-15",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Family-Friendly"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Wonderful Words Bookshoppe",
+    "item": "「ポーラー・エクスプレス」のパジャマパーティー",
+    "when": "12/15(火)",
+    "cond": "子供向け",
+    "what": "パジャマ会",
+    "where": "Wonderful Words"
+   },
+   "ja": "「ポーラー・エクスプレス」のパジャマパーティー",
+   "jaVia": "claude-ev",
+   "outing": [
+    "子供向け"
+   ],
+   "family": true,
+   "date": "2026-12-15"
+  },
+  {
+   "id": "482bc3eccbc6",
+   "title": "Christmas Stories & Craft Night at Wonderful Words Bookshoppe",
+   "link": "https://www.destinationbryan.com/events/christmas-stories-craft-night-wonderful-words-bookshoppe/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-15",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-15",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Family-Friendly"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Wonderful Words Bookshoppe",
+    "item": "クリスマスの読み聞かせと工作の夜",
+    "when": "12/15(火)",
+    "cond": "子供向け",
+    "what": "読み聞かせと工作",
+    "where": "Wonderful Words"
+   },
+   "ja": "クリスマスの読み聞かせと工作の夜",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ",
+    "子供向け"
+   ],
+   "family": true,
+   "date": "2026-12-15"
+  },
+  {
+   "id": "9f7ba7cb08e3",
+   "title": "Holiday History Tour with The Carnegie History Center",
+   "link": "https://www.destinationbryan.com/events/ghost-tour-carnegie-2/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-08T23:33Z",
+   "firstSeen": "2026-12-08T23:33Z",
+   "expires": "2026-12-15",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-15",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Arts & Culture"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Carnegie History Center",
+    "item": "旧市街のホリデー歴史ツアー",
+    "when": "12/15(火)",
+    "what": "歴史ツアー",
+    "where": "Carnegie Histo…"
+   },
+   "ja": "旧市街のホリデー歴史ツアー",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-15"
   }
  ]
 }
