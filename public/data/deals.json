@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-08T08:38Z",
- "count": 1562,
+ "updated": "2026-12-08T13:17Z",
+ "count": 1542,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 3
+   "added": 4
   },
   "h2s-free": {
    "read": 100,
-   "added": 11
+   "added": 12
   },
   "doc": {
    "read": 15,
@@ -20,7 +20,7 @@
   },
   "msm": {
    "read": 75,
-   "added": 5
+   "added": 7
   },
   "tfg": {
    "read": 40,
@@ -32,11 +32,11 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 4
+   "added": 0
   },
   "cstx": {
    "read": 5,
-   "added": 1
+   "added": 0
   },
   "bcslib": {
    "read": 0,
@@ -55,30 +55,134 @@
    "added": 0
   },
   "ja": {
-   "gemini": 16,
-   "geminiEvent": 1,
-   "mymemory": 25,
-   "geminiToday": 4,
-   "model": "gemini-flash-latest"
+   "gemini": 0,
+   "geminiEvent": 4,
+   "mymemory": 23,
+   "geminiToday": 6,
+   "model": "gemini-flash-latest",
+   "geminiError": "HTTP Error 503: Service Unavailable {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}"
   }
  },
  "errors": [],
  "items": [
   {
-   "id": "3be218a4236f",
-   "title": "Brazos County TSMC Town Hall 12/07/2026: The Highlights",
-   "link": "https://wtaw.com/brazos-county-tsmc-town-hall-12-07-2026-the-highlights/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-08T08:09Z",
-   "firstSeen": "2026-12-08T08:38Z",
-   "expires": null,
-   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/08020624/TSMC-Town-Hall_-The-Highlights-300x169.png",
-   "noAlert": true,
-   "region": "College Station",
+   "id": "fb630246f628",
+   "title": "Today Only! 40% off Ember Mugs & Tumblers!",
+   "link": "https://moneysavingmom.com/today-only-40-off-ember-mugs-tumblers/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-08T13:01Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": "2026-12-08",
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Ember-Mug-630x607.jpg",
    "hot": false,
-   "stores": [],
+   "stores": [
+    "Target"
+   ],
    "cats": [
-    "other"
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 40,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "本日限り！Emberマグカップ＆タンブラーが40%オフ！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Target",
+    "item": "本日限り！Emberマグカップ＆タンブラーが40%オフ！",
+    "when": "12/8(火)まで",
+    "cond": ""
+   },
+   "date": "2026-12-08"
+  },
+  {
+   "id": "2b71078ae688",
+   "title": "*HOT* Apple Airpods 5 Just $89 Shipped on Amazon (Reg. $129)",
+   "link": "https://hip2save.com/deals/apple-airpods-5/",
+   "source": "Hip2Save",
+   "posted": "2026-12-08T13:00Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/air-pod-5.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 31,
+   "price": 89.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "*大人気* Apple AirPods 5がAmazonで送料込み89ドル（通常価格129ドル）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "*大人気* Apple AirPods 5がAmazonで送料込み89ドル（通常価格129ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "dup": "820aba673122",
+   "date": null
+  },
+  {
+   "id": "bac358ce8d51",
+   "title": "Ekouaer Women’s Fleece-Lined Thermal Set Only $8.xx on Amazon (Reg $20)",
+   "link": "https://thefreebieguy.com/ekouaer-womens-fleece-lined-thermal-set/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-08T12:34Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Ekouaer-Thermal-Underwear-set-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 60,
+   "price": 8.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Ekouaerのレディースフリース裏地付き保温セットがAmazonでたったの$8.xx（通常価格$20）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Ekouaerのレディースフリース裏地付き保温セットがAmazonでたったの$8.xx（通常価格$20）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "840a4ad83f1b",
+   "title": "My Texas House Twinkly Icy Beaded Trees ONLY $59 Shipped on Walmart.com + More Styles Available",
+   "link": "https://hip2save.com/deals/my-texas-house-led-trees/",
+   "source": "Hip2Save",
+   "posted": "2026-12-08T12:25Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/twinkly-trees.png?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
    ],
    "types": [
     "sale"
@@ -87,21 +191,120 @@
    "price": null,
    "event": null,
    "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "localDate": "2026-12-07",
    "freebie": null,
-   "ja": "ブラゾス郡TSMCタウンホール 2026年12月7日：ハイライト",
+   "ja": "My Texas Houseのきらめく氷のビーズツリーがWalmart.comで送料込みでわずか$59 + 他のスタイルも揃っています",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walmart",
+    "item": "My Texas Houseのきらめく氷のビーズツリーがWalmart.comで送料込みでわずか$59 + 他のスタイルも揃っています",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "e451b2b55324",
+   "title": "*HOT* LEGO Christmas Table Decoration Set only $24.99 (Reg. $45!)",
+   "link": "https://moneysavingmom.com/lego-christmas-building-set-deal/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-08T12:10Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/02/Lego-christmas-630x840.jpg",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 44,
+   "price": 24.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "*大人気* LEGOクリスマス・テーブルデコレーションセットがたったの$24.99（通常価格$45！）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "*大人気* LEGOクリスマス・テーブルデコレーションセットがたったの$24.99（通常価格$45！）",
+    "when": "",
+    "cond": ""
+   },
+   "dup": "1ea58657829d",
+   "date": null
+  },
+  {
+   "id": "5b4001c212f5",
+   "title": "FREE Laura Geller Lipstick (Just pay shipping!) – A $24 Value!",
+   "link": "https://moneysavingmom.com/free-laura-geller-lipstick-just-pay-shipping/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-08T11:16Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/ITALIAN-MARBLE-LIPSTICK-630x897.jpg",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "ja": "ローラ・ゲラーのリップスティックが無料（送料のみご負担ください！）– 24ドル相当！",
    "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "ブラゾス郡TSMCタウンホール 2026年12月7日：ハイライト",
-    "when": "12/7(月)",
+    "item": "ローラ・ゲラーのリップスティックが無料（送料のみご負担ください！）– 24ドル相当！",
+    "when": "",
     "cond": ""
    },
-   "date": "2026-12-07"
+   "date": null
+  },
+  {
+   "id": "dd8869875f1f",
+   "title": "Dream Pairs Women’s Slippers only $24.99 shipped, plus more!",
+   "link": "https://moneysavingmom.com/dream-pairs-womens-slippers-cute/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-08T11:13Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/10/Slippers-630x648.jpg",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Dream Pairsレディーススリッパが送料込みでわずか$24.99、その他多数！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Dream Pairsレディーススリッパが送料込みでわずか$24.99、その他多数！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "5d5fcc41628a",
@@ -200,6 +403,38 @@
    "sum": {
     "store": "Amazon",
     "item": "保湿ジェルソックスがAmazonで送料込み6.98ドル（通常価格12ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "a44df07ec6e1",
+   "title": "Up to 80% Off Fabletics Black Friday Sale + 2 for $24 Leggings!",
+   "link": "https://hip2save.com/deals/fabletics-black-friday/",
+   "source": "Hip2Save",
+   "posted": "2026-12-08T01:40Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/fabletics-jacket.jpg?resize=306,182",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 80,
+   "price": null,
+   "event": "black-friday",
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Fableticsのブラックフライデーセールで最大80%オフ＋レギンス2枚で$24！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "Fableticsのブラックフライデーセールで最大80%オフ＋レギンス2枚で$24！",
     "when": "",
     "cond": ""
    },
@@ -806,6 +1041,38 @@
     "item": "Amazonファッションのプロモーションコードベスト10 | 20ドル未満のシャツジャケット！",
     "when": "",
     "cond": "コード入力"
+   },
+   "date": null
+  },
+  {
+   "id": "eff28cf13624",
+   "title": "*HOT* AARP Black Friday Day Sale: Membership only $9 per year (Reg. $20!)",
+   "link": "https://moneysavingmom.com/aarp-black-friday-sale-membership/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-07T20:39Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/09/AARP-630x367.jpg",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 55,
+   "price": 9.0,
+   "event": "black-friday",
+   "eventNews": false,
+   "freebie": null,
+   "ja": "*注目* AARPブラックフライデーセール：会員費が年間わずか9ドル（通常20ドル！）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "*注目* AARPブラックフライデーセール：会員費が年間わずか9ドル（通常20ドル！）",
+    "when": "",
+    "cond": ""
    },
    "date": null
   },
@@ -2636,13 +2903,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Jifクリーミーピーナッツバター6個セットがAmazonでたったの$8.xx（通常価格$14）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Jifクリーミーピーナッツバター6個セットがAmazonでたったの$8.xx（通常価格$14）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "07feecfc13bc",
@@ -2668,13 +2937,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ジョリーランチャー サワーグミボックスがAmazonでたったの0.85ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ジョリーランチャー サワーグミボックスがAmazonでたったの0.85ドル！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "013e414de0f6"
   },
   {
@@ -3328,6 +3599,43 @@
    },
    "ja": "ボディ・ビューティー用品が無料〜",
    "jaVia": "gemini",
+   "date": null
+  },
+  {
+   "id": "12a63d4b22c1",
+   "title": "7 Brew Holiday Deal: FREE Drink Reward When You Buy $25+ in Gift Cards!",
+   "link": "https://hip2save.com/deals/7brew/",
+   "source": "Hip2Save",
+   "posted": "2026-12-07T14:26Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/7-brew-drinks.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "7 Brew"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "ja": "7 Brewのホリデーセール：ギフトカードを25ドル以上ご購入いただくと、ドリンク特典が無料になります！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "7 Brew",
+    "item": "7 Brewのホリデーセール：ギフトカードを25ドル以上ご購入いただくと、ドリンク特典が無料になります！",
+    "when": "",
+    "cond": ""
+   },
    "date": null
   },
   {
@@ -10218,45 +10526,6 @@
    }
   },
   {
-   "id": "b90b5f17dc8b",
-   "title": "All the info you need for College Station’s Christmas Parade on Saturday",
-   "link": "https://wtaw.com/all-the-info-you-need-for-college-stations-christmas-parade-on-saturday/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-04T15:18Z",
-   "firstSeen": "2026-12-08T08:38Z",
-   "expires": null,
-   "thumb": "https://wtaw.com/wp-content/uploads/2026/08/CollegeStationLogo-300x168.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "localDate": "2026-12-05",
-   "freebie": null,
-   "ja": "土曜日に開催されるカレッジステーションのクリスマスパレードに関する必要な情報がすべてここに",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "土曜日に開催されるカレッジステーションのクリスマスパレードに関する必要な情報がすべてここに",
-    "when": "12/5(土)",
-    "cond": ""
-   },
-   "date": "2026-12-05"
-  },
-  {
    "id": "96673ce8aea1",
    "title": "Honey Nut Cheerios Cereal Just $1.64 Shipped on Amazon",
    "link": "https://hip2save.com/deals/honey-nut-cheerios/",
@@ -10847,6 +11116,44 @@
     "when": "",
     "cond": "会員限定"
    }
+  },
+  {
+   "id": "0ec713869573",
+   "title": "It’s National Cookie Day | We Rounded Up the Sweetest Freebies & Deals",
+   "link": "https://hip2save.com/deals/national-cookie-day/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-04T13:57Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Crumbl-Value-Menu-2.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "レストラン全般"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null,
+    "roundup": true
+   },
+   "ja": "今日は全米クッキーの日 | 最も甘い無料特典とセールを集めました",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "今日は全米クッキーの日 | 最も甘い無料特典とセールを集めました",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "e2a4b57cc7b4",
@@ -15753,45 +16060,6 @@
    }
   },
   {
-   "id": "95ad57400c49",
-   "title": "College Station Hosts Several Holiday Themed Events on Saturday",
-   "link": "https://wtaw.com/college-station-hosts-several-holiday-themed-events-on-saturday/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-02T21:52Z",
-   "firstSeen": "2026-12-08T08:38Z",
-   "expires": null,
-   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/02154941/CollegeStationChristmas-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "localDate": "2026-12-05",
-   "freebie": null,
-   "ja": "カレッジステーションで土曜日に複数のホリデーをテーマにしたイベントが開催されます",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "カレッジステーションで土曜日に複数のホリデーをテーマにしたイベントが開催されます",
-    "when": "12/5(土)",
-    "cond": ""
-   },
-   "date": "2026-12-05"
-  },
-  {
    "id": "5c87fc9290bd",
    "title": "Tarte Maracuja Plumping Lip Oil only $9.50 shipped!",
    "link": "https://moneysavingmom.com/tarte-maracuja-plumping-lip-oil-deal/",
@@ -18526,6 +18794,43 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "24fbd62f70f5",
+   "title": "Last Chance: FREE Walgreens 8×10 Photo Print w/ Same-Day Pickup",
+   "link": "https://hip2save.com/deals/walgreens-free-8x10/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-02T12:30Z",
+   "firstSeen": "2026-12-08T13:17Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2021/12/Walgreens-8x10-1.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Walgreens"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "ja": "ラストチャンス：Walgreensの8×10インチ写真プリントが無料、当日受け取り可",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walgreens",
+    "item": "ラストチャンス：Walgreensの8×10インチ写真プリントが無料、当日受け取り可",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "e8dd2acfc639",
@@ -24533,47 +24838,6 @@
    "date": "2026-12-01"
   },
   {
-   "id": "4b22dac3f045",
-   "title": "Saturday’s Parade, Christmas in the Park event (with a colorful drone show!) promise family fun",
-   "link": "https://blog.cstx.gov/2026/11/30/saturdays-parade-christmas-in-the-park-event-with-a-colorful-drone-show-promise-family-fun/",
-   "source": "カレッジステーション市",
-   "posted": "2026-11-30T20:24Z",
-   "firstSeen": "2026-12-08T08:38Z",
-   "expires": null,
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "公園・屋外",
-    "エンタメ",
-    "子供向け"
-   ],
-   "family": true,
-   "localDate": "2026-12-05",
-   "freebie": null,
-   "ja": "土曜日のパレード、クリスマス・イン・ザ・パーク・イベント（カラフルなドローンショー付き！）は、家族で楽しめること間違いなしです。",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "土曜日のパレード、クリスマス・イン・ザ・パーク・イベント（カラフルなドローンショー付き！）は、家族で楽しめること間違いなしです。",
-    "when": "12/5(土)",
-    "cond": ""
-   },
-   "date": "2026-12-05"
-  },
-  {
    "id": "96f6d9667de5",
    "title": "Accio Sugar! Harry Potter Finishing Sugars Only $2 Shipped on Amazon",
    "link": "https://hip2save.com/deals/mccormick-harry-potter-finishing-sugars/",
@@ -26042,38 +26306,6 @@
    "date": null
   },
   {
-   "id": "61006b29bdca",
-   "title": "Shutterfly: 10 Free Personalized Photo Cards + Free Shipping!",
-   "link": "https://moneysavingmom.com/shutterfly-10-free-personalized-photo-cards-just-pay-shipping/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-30T11:37Z",
-   "firstSeen": "2026-11-30T11:40Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/01/Cards-630x424.jpg",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Shutterfly：パーソナライズされたフォトカード10枚無料＋送料無料！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "Shutterfly：パーソナライズされたフォトカード10枚無料＋送料無料！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
    "id": "5fa55ff994e4",
    "title": "Funko Pop! Cyber Week Sale : Up to 70% Off + Buy More, Save More!",
    "link": "https://hip2save.com/deals/funko-pop-figures/",
@@ -26104,40 +26336,6 @@
     "cond": "まとめ買い割引あり",
     "what": "最大70%オフ",
     "where": "Funko"
-   },
-   "date": null
-  },
-  {
-   "id": "d674896cff6d",
-   "title": "FREE 8×10 Walgreens Photo Print (with free in-store pickup!)",
-   "link": "https://moneysavingmom.com/free-walgreens-photo-print-with-free-in-store-pickup/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-30T11:23Z",
-   "firstSeen": "2026-11-30T11:40Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/11/Screenshot-2025-11-03-at-7.16.27 PM-630x844.jpg",
-   "hot": true,
-   "stores": [
-    "Walgreens"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Walgreensの写真プリント8×10を無料で（店舗での受け取りも無料！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walgreens",
-    "item": "Walgreensの写真プリント8×10を無料で（店舗での受け取りも無料！）",
-    "when": "",
-    "cond": ""
    },
    "date": null
   },
@@ -26208,40 +26406,6 @@
    "sum": {
     "store": "Walmart・Costco",
     "item": "Nintendo Switch 2を最安値で手に入れる最後のチャンス",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "41edf9116965",
-   "title": "BOGO 50% Off Target Beauty Sets | Gift Ideas from $7.99 Each",
-   "link": "https://hip2save.com/deals/target-beauty-gift-sets/",
-   "source": "Hip2Save",
-   "posted": "2026-11-30T10:25Z",
-   "firstSeen": "2026-11-30T11:40Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/target_a8099b.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "bogo"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Targetのビューティーセットが2点買うと50%オフ | ギフトのアイデアがそれぞれ$7.99から",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "Targetのビューティーセットが2点買うと50%オフ | ギフトのアイデアがそれぞれ$7.99から",
     "when": "",
     "cond": ""
    },
@@ -52122,853 +52286,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "1699b01ec9dc",
-   "title": "LEGO Sets for just $15 at Walmart (Reg. $30)!",
-   "link": "https://moneysavingmom.com/lego-sets-half-off-at-walmart/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T13:15Z",
-   "firstSeen": "2026-11-24T00:55Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2019/11/lego-friends-panda-sanctuary.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": 15.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Walmart",
-    "item": "",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "d3ef00ee3de1",
-   "title": "50% off LEGO Star War Sets: Attack of the Clones Jango Fett’s Starship just $35, plus more!",
-   "link": "https://moneysavingmom.com/lego-black-friday-deals-at-walmart/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T13:04Z",
-   "firstSeen": "2026-11-24T00:55Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/11/LEGO-Star-Wars-Jango-Fett-Helmet.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Walmart",
-    "item": "",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "c70f097e2ef2",
-   "title": "Rubbermaid EasyStore Containers, 26 Piece Set only $8, plus more!",
-   "link": "https://moneysavingmom.com/rubbermaid-takealongs-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T12:48Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/03/Rubbermaid-EasyStore-Containers-630x707.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ラバーメイドのEasyStoreコンテナ、26個セットがわずか8ドル、その他多数！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ラバーメイドのEasyStoreコンテナ、26個セットがわずか8ドル、その他多数！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "dc7c79b9ccac",
-   "title": "*HOT* Beats Studio Pro Wireless Headphones only $99 shipped (Reg. $300)!",
-   "link": "https://moneysavingmom.com/beats-studio-pro-wireless-headphones-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T12:47Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/08/Beats-Studio-Pro.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 67,
-   "price": 99.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "*大人気* Beats Studio Proワイヤレスヘッドホンが送料込みでわずか$99（通常価格$300）！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "*大人気* Beats Studio Proワイヤレスヘッドホンが送料込みでわずか$99（通常価格$300）！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "1d51931fbe09",
-   "title": "Beautiful by Drew Barrymore Slow Cooker 2-Pack only $15!",
-   "link": "https://moneysavingmom.com/slow-cooker-two-pack-set-by-drew-barrymore-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T12:46Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/11/Beautiful-slow-cookeres-630x351.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ドリュー・バリモアのBeautifulスロークッカー2個セットがたったの$15！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ドリュー・バリモアのBeautifulスロークッカー2個セットがたったの$15！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "fa0d25adcb93",
-   "title": "*HOT* Apple AirPods 4 Wireless Earbuds just $89 shipped, plus more!",
-   "link": "https://moneysavingmom.com/apple-airpods-four-wireless-earbuds-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T12:42Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/10/Apple-AirPods-4-Wireless-Earbuds-with-Noise-Cancellation.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "*大人気* Apple AirPods 4ワイヤレスイヤホンが送料込みでわずか89ドル、その他多数！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "*大人気* Apple AirPods 4ワイヤレスイヤホンが送料込みでわずか89ドル、その他多数！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "7f48065e33ff",
-   "title": "Astercook 6-Piece Kitchen Knife Set w/ Block Only $12.xx on Amazon (Reg $30)",
-   "link": "https://thefreebieguy.com/astercook-6-pieces-kitchen-knife-set/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-23T12:40Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Astercook-6-Piece-Kitchen-Knife-Set-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 60,
-   "price": 12.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Astercook キッチンナイフ6本セット（ナイフブロック付き）がAmazonでたったの$12.xx（通常価格$30）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Astercook キッチンナイフ6本セット（ナイフブロック付き）がAmazonでたったの$12.xx（通常価格$30）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "de8f5a43efdc",
-   "title": "12 Days of Socks Sets Just $10 on Walmart.com (Reg. $25)",
-   "link": "https://hip2save.com/deals/walmart-12-days-of-socks-sets/",
-   "source": "Hip2Save",
-   "posted": "2026-11-23T12:39Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/12-days-of-socks-the-Grinch.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 60,
-   "price": 10.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Walmart.comで12日間限定のソックスセットがわずか$10（通常価格$25）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "Walmart.comで12日間限定のソックスセットがわずか$10（通常価格$25）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "a9eb245cb7db",
-   "title": "Target LEGO Deals: LEGO Disney Frozen Olaf and Bruni’s Picnic Fun just $23.99, plus more!",
-   "link": "https://moneysavingmom.com/target-lego-deals-black-friday-sale/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T12:29Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/10/Screenshot-2026-11-23-at-7.19.09-AM-630x634.jpg",
-   "hot": false,
-   "stores": [
-    "Target",
-    "Amazon"
-   ],
-   "cats": [
-    "home",
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ターゲットのLEGOセール：LEGOディズニーのアナと雪の女王「オラフとブルニのピクニック」がわずか23.99ドル、その他も！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target・Amazon",
-    "item": "ターゲットのLEGOセール：LEGOディズニーのアナと雪の女王「オラフとブルニのピクニック」がわずか23.99ドル、その他も！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "70102ba519ab",
-   "title": "NULAS 21 Piece Pots and Pans Set Only $46.xx on Walmart (Reg $70)",
-   "link": "https://thefreebieguy.com/nulas-21-piece-pots-and-pans-set/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-23T12:27Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/NULAS-21-Piece-Pots-and-Pans-Set-840x630.png",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 34,
-   "price": 46.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "NULAS 21点セットの鍋とフライパンが、ウォルマートでたったの$46.xx（通常価格$70）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "NULAS 21点セットの鍋とフライパンが、ウォルマートでたったの$46.xx（通常価格$70）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "2df2eb7f190a",
-   "title": "Walmart onn TV Black Friday Deals | Prices from $89.99 Shipped",
-   "link": "https://hip2save.com/deals/onn-tv/",
-   "source": "Hip2Save",
-   "posted": "2026-11-23T12:24Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/onn-2.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "ja": "onn製テレビ $89.99〜",
-   "jaVia": "gemini",
-   "sum": {
-    "store": "Walmart",
-    "item": "onn製テレビ $89.99〜",
-    "when": "",
-    "cond": "",
-    "what": "格安テレビ",
-    "where": "Walmart"
-   },
-   "date": null
-  },
-  {
-   "id": "3dced92098dc",
-   "title": "Simzlife Countertop Ice Maker only $49.99 shipped!",
-   "link": "https://moneysavingmom.com/simzlife-countertop-ice-maker-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T12:06Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/07/Simzlife-Countertop-Ice-Maker-26-Lbs-630x604.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Simzlifeの卓上製氷機が送料込みでわずか49.99ドル！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "Simzlifeの卓上製氷機が送料込みでわずか49.99ドル！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "64a09d3ec628",
-   "title": "Walmart TV Deals: onn 43″ Smart Television only $89 shipped!",
-   "link": "https://moneysavingmom.com/walmart-tv-deals-onn-smart-television-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T12:04Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/Screenshot-2026-11-23-at-7.02.14-AM-630x404.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ウォルマートのテレビセール：onn 43インチスマートテレビが送料込みでわずか89ドル！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ウォルマートのテレビセール：onn 43インチスマートテレビが送料込みでわずか89ドル！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "7dcf0d520d55",
-   "title": "Renpho Eye Massager Only $47.xx On Amazon – Over 8K Bought Last Month!",
-   "link": "https://thefreebieguy.com/renpho-eye-massager/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-23T11:57Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/08/Renpho-Eye-Massager-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "RenphoアイマッサージャーがAmazonでたったの$47.xx – 先月8,000個以上が購入されました！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "RenphoアイマッサージャーがAmazonでたったの$47.xx – 先月8,000個以上が購入されました！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "2bc771d16251",
-   "title": "Thyme & Table Utensils Set ONLY $8.40 on Walmart.com",
-   "link": "https://hip2save.com/deals/thyme-and-table-utensils-set/",
-   "source": "Hip2Save",
-   "posted": "2026-11-23T11:49Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/Thyme-Table-Utensils-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Thyme & Table調理器具セットがWalmart.comでたったの$8.40",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "Thyme & Table調理器具セットがWalmart.comでたったの$8.40",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "ab377ae12be9",
-   "title": "iHome 20L Towel Warmer Bucket only $30!",
-   "link": "https://moneysavingmom.com/ihome-20l-towel-warmer-bucket-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T11:47Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/iHome-20L-Towel-Warmer-Bucket--630x797.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "iHome 20Lタオルウォーマーバケットがたったの$30！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "iHome 20Lタオルウォーマーバケットがたったの$30！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "b7307f8d99c0",
-   "title": "Restocked! Beautiful 2-Pack 2qt Slow Cooker Just $15 at Walmart (Reg. $40)",
-   "link": "https://thefreebieguy.com/beautiful-slow-cooker/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-23T11:36Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/beautiful-slow-cooker-2-pack-840x630.png",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 62,
-   "price": 15.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "再入荷！美しい2クォートのスロークッカー2個セットがウォルマートでわずか15ドル（通常価格40ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "再入荷！美しい2クォートのスロークッカー2個セットがウォルマートでわずか15ドル（通常価格40ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "8a8c0a139024",
-   "title": "Joyspun Women’s Velour Sleep Pants just $7, plus more!",
-   "link": "https://moneysavingmom.com/womens-joyspun-at-walmart-deals/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T11:30Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/10/Pajama-Pants-630x850.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Joyspunレディースベロアパジャマパンツがわずか$7、その他多数！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "Joyspunレディースベロアパジャマパンツがわずか$7、その他多数！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "9f19918ef742",
-   "title": "Hobby Lobby Black Friday Sale | Up to 75% Off Decor & Crafts",
-   "link": "https://hip2save.com/deals/hobby-lobby-black-friday/",
-   "source": "Hip2Save",
-   "posted": "2026-11-23T11:28Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/hobby-lobby-fall-decor.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Hobby Lobby"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 75,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "ja": "雑貨等 最大75%OFF",
-   "jaVia": "gemini",
-   "sum": {
-    "store": "Hobby Lobby",
-    "item": "雑貨等 最大75%OFF",
-    "when": "",
-    "cond": "",
-    "what": "最大75%引",
-    "where": "Hobby Lobby"
-   },
-   "date": null
-  },
-  {
-   "id": "b7aea507c08e",
-   "title": "Blackstone 28″ Outdoor Griddle with Hard Cover only $150 shipped, plus more!",
-   "link": "https://moneysavingmom.com/blackstone-original-4-burner-36-outdoor-griddle-with-hard-cover-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T11:23Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2024/11/Blackstone-Original-2-Burner-28_-Propane-Omnivore-Griddle-with-Hard-Cover.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ブラックストーン28インチ屋外用グリドル（ハードカバー付き）が送料込みでわずか150ドル、その他多数！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ブラックストーン28インチ屋外用グリドル（ハードカバー付き）が送料込みでわずか150ドル、その他多数！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "7f6f8f96bd2f",
-   "title": "*HOT* ULTA Sweet & Shimmer Minis only $1.80!",
-   "link": "https://moneysavingmom.com/ulta-stocking-stuffers-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-11-23T11:12Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/10/Screenshot-2025-10-28-at-4.59.25 PM-630x817.jpg",
-   "hot": false,
-   "stores": [
-    "Ulta"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "*大人気* ULTAのSweet & Shimmerミニサイズがたったの$1.80！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Ulta",
-    "item": "*大人気* ULTAのSweet & Shimmerミニサイズがたったの$1.80！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "e6a64ce004de",
-   "title": "Tractor Supply Black Friday Sale LIVE | Save on Carhartt, Grills & More",
-   "link": "https://hip2save.com/deals/tractor-supply-black-friday/",
-   "source": "Hip2Save",
-   "posted": "2026-11-23T10:52Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/Tractor-Supply-Black-Friday-Ad.jpg?resize=306,182",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Carharttやグリル等割引",
-   "jaVia": "gemini",
-   "sum": {
-    "store": "Tractor Supply",
-    "item": "Carharttやグリル等割引",
-    "when": "",
-    "cond": "",
-    "what": "BFセール",
-    "where": "Tractor Supply"
-   },
-   "date": null
-  },
-  {
-   "id": "159f2655f68d",
-   "title": "Apple 2026 MacBook Air M5 13 Inch Laptop Only $989.xx Shipped (Reg. $1299)",
-   "link": "https://thefreebieguy.com/apple-macbook-air/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-23T10:40Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/Apple-2026-MacBook-Air-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 24,
-   "price": 989.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Amazon",
-    "item": "",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "70af98615754",
-   "title": "Rubbermaid 26-Piece Container Set Just $8 on Walmart.com",
-   "link": "https://hip2save.com/deals/walmart-rubbermaid-set/",
-   "source": "Hip2Save",
-   "posted": "2026-11-23T10:00Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2024/07/Rubbermaid-Easy-Find-Lids-26-Piece-Set-630-2.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Walmart",
-    "item": "",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "34ca88df5182",
-   "title": "Beautiful by Drew Slow Cooker 2-Pack Just $15 on Walmart.com",
-   "link": "https://hip2save.com/deals/beautiful-by-drew-barrymore-slow-cookers/",
-   "source": "Hip2Save",
-   "posted": "2026-11-23T09:40Z",
-   "firstSeen": "2026-11-23T12:51Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Beautiful-by-Drew-Barrymore-2-Quart-Slow-Cooker-2-Pack-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Walmart",
-    "item": "",
-    "when": "",
-    "cond": ""
-   },
-   "date": null,
-   "dup": "1d51931fbe09"
   },
   {
    "id": "ca2e1e616bf3",
