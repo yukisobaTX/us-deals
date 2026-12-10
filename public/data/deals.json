@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-10T03:09Z",
- "count": 1452,
+ "updated": "2026-12-10T11:36Z",
+ "count": 1447,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 47
+   "added": 5
   },
   "h2s-free": {
    "read": 100,
-   "added": 8
+   "added": 13
   },
   "doc": {
    "read": 15,
-   "added": 3
+   "added": 0
   },
   "ffp": {
-   "read": 20,
-   "added": 10
+   "read": 0,
+   "added": 0
   },
   "msm": {
    "read": 75,
-   "added": 28
+   "added": 3
   },
   "tfg": {
    "read": 40,
-   "added": 23
+   "added": 1
   },
   "mws": {
    "read": 20,
@@ -32,11 +32,11 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 1
+   "added": 0
   },
   "cstx": {
    "read": 5,
-   "added": 0
+   "added": 1
   },
   "bcslib": {
    "read": 0,
@@ -55,15 +55,225 @@
    "added": 0
   },
   "ja": {
-   "gemini": 15,
-   "geminiEvent": 0,
-   "mymemory": 25,
-   "geminiToday": 8,
-   "model": "gemini-flash-latest"
+   "gemini": 11,
+   "geminiEvent": 2,
+   "mymemory": 0,
+   "geminiToday": 2,
+   "model": "gemini-flash-latest",
+   "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
- "errors": [],
+ "errors": [
+  "Fast Food Post: https://www.fastfoodpost.com/feed/: HTTP Error 403: Forbidden"
+ ],
  "items": [
+  {
+   "id": "3788ad089850",
+   "title": "The Cheesecake Factory: Free $15 Gift Card with $50 Gift Card Purchase!",
+   "link": "https://moneysavingmom.com/the-cheesecake-factory-two-free-cheesecake-slices-with-25-gift-card-purchase-today-only/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-10T11:09Z",
+   "firstSeen": "2026-12-10T11:36Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2018/12/giftcard_red_velvet.jpg",
+   "hot": true,
+   "stores": [
+    "レストラン全般"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free",
+    "gc"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "gift": {
+    "grocery": false
+   },
+   "sum": {
+    "store": "The Cheesecake Factory",
+    "item": "$15ギフトカード",
+    "cond": "$50ギフトカード購入",
+    "what": "無料$15カード",
+    "where": "Cheesecake Factory"
+   },
+   "ja": "$15ギフトカード",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
+   "id": "cff51ed705a1",
+   "title": "Wooden 13-Piece Christmas Nativity Scene Set only $7.99!",
+   "link": "https://moneysavingmom.com/wooden-13-piece-christmas-nativity-scene-set-deal/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-10T11:04Z",
+   "firstSeen": "2026-12-10T11:36Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/Wooden-Christmas-Nativity-Scene-Set-630x604.jpg",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "d8db9b49256c",
+   "title": "15 Gifts for Tween Girls They’ll Actually Want (Starting at Just $5.50!)",
+   "link": "https://hip2save.com/deals/tween-girl-gifts/",
+   "source": "Hip2Save",
+   "posted": "2026-12-10T04:20Z",
+   "firstSeen": "2026-12-10T11:36Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/05/Embroidery-custom-pencil-case.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Walmart",
+    "Target",
+    "Kohl's",
+    "Amazon"
+   ],
+   "cats": [
+    "grocery",
+    "home",
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Walmart・Target",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "d315e1a0ff86",
+   "title": "Amazon Pizza Sauce Just 88¢ Shipped",
+   "link": "https://hip2save.com/deals/amazon-pizza-sauce/",
+   "source": "Hip2Save",
+   "posted": "2026-12-10T04:10Z",
+   "firstSeen": "2026-12-10T11:36Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/amazon-saver-pizza-sauce.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "fc027b6543bd",
+   "title": "Amazon Onion Soup & Dip Seasoning Mix Just 53¢ Shipped",
+   "link": "https://hip2save.com/deals/amazon-onion-soup-and-dip-seasoning-mix/",
+   "source": "Hip2Save",
+   "posted": "2026-12-10T03:50Z",
+   "firstSeen": "2026-12-10T11:36Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Amazon-onion-soup-mix.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "8538c0567362",
+   "title": "Apple Barrel Paint Just 58¢ Shipped on Amazon – Lots of Colors for Craft Projects",
+   "link": "https://hip2save.com/deals/apple-barrel-acrylic-paint/",
+   "source": "Hip2Save",
+   "posted": "2026-12-10T03:30Z",
+   "firstSeen": "2026-12-10T11:36Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2021/06/Apple-Barrel-Paints-1-e1623011839852.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "43bbc94b0896",
    "title": "VIZIO 50-inch Smart TV Just $187 Shipped on Walmart.com (Reg. $298)!",
@@ -202,8 +412,8 @@
    },
    "ja": "美容ギフトセット",
    "jaVia": "gemini",
-   "dup": "e160600e4519",
-   "date": null
+   "date": null,
+   "dup": "e160600e4519"
   },
   {
    "id": "6fc45998ef1d",
@@ -684,8 +894,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "66c1b1ebc076",
-   "date": null
+   "date": null,
+   "dup": "66c1b1ebc076"
   },
   {
    "id": "cde4ac78b6be",
@@ -1025,8 +1235,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "bac358ce8d51",
-   "date": null
+   "date": null,
+   "dup": "bac358ce8d51"
   },
   {
    "id": "9a5c3e486446",
@@ -1090,8 +1300,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "ce2f4e3d5b60",
-   "date": null
+   "date": null,
+   "dup": "ce2f4e3d5b60"
   },
   {
    "id": "3c366e20f9f3",
@@ -1187,8 +1397,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "c34b1ac1856f",
-   "date": null
+   "date": null,
+   "dup": "c34b1ac1856f"
   },
   {
    "id": "6c950bf618dd",
@@ -1518,6 +1728,38 @@
    "date": null
   },
   {
+   "id": "cf430334260f",
+   "title": "Grab These Best-Selling Walmart Fashion Faves While Your Size Is Still in Stock!",
+   "link": "https://hip2save.com/deals/walmart-fashion-faves/",
+   "source": "Hip2Save",
+   "posted": "2026-12-09T18:25Z",
+   "firstSeen": "2026-12-10T11:36Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/scenario-high-rise-flare-jeans.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Walmart",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "4ae0b08e9544",
    "title": "Electric Toothbrush w/ 4 Brush Heads Only $6.99 Shipped for Amazon Prime Members (Stocking Stuffer!)",
    "link": "https://hip2save.com/deals/amazon-coslus-electric-toothbrush/",
@@ -1580,38 +1822,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "3651a8980319",
-   "title": "10 Random Things We Bought on Amazon Today (Liz’s Lights Stole the Show!)",
-   "link": "https://hip2save.com/product-reviews/best-things-to-buy-on-amazon/",
-   "source": "Hip2Save",
-   "posted": "2026-12-09T18:08Z",
-   "firstSeen": "2026-12-10T03:09Z",
-   "expires": "2026-12-09",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Govee-outdoor-permanant-lights.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Amazon",
-    "item": "",
-    "when": "12/9(水)まで",
-    "cond": ""
-   },
-   "date": "2026-12-09"
   },
   {
    "id": "7ca2ffcbd2db",
@@ -1771,39 +1981,40 @@
     "when": "",
     "cond": ""
    },
-   "dup": "9d2230edd8e5",
-   "date": null
+   "date": null,
+   "dup": "9d2230edd8e5"
   },
   {
-   "id": "3c7135b05e75",
-   "title": "HOT! Up to 70% Off Pura Vida + BOGO Free Ornaments – Today Only!",
-   "link": "https://hip2save.com/deals/pura-vida-bracelets/",
-   "source": "Hip2Save",
-   "posted": "2026-12-09T17:30Z",
-   "firstSeen": "2026-12-10T03:09Z",
-   "expires": "2026-12-09",
-   "thumb": "https://hip2save.com/wp-content/uploads/2022/12/pura-vida-bracelets-1.jpg?resize=306,182",
+   "id": "cd485ec6691c",
+   "title": "Taco Bell Deals | The Butter Chicken Chalupa & Quesadilla Drop on 12/10!",
+   "link": "https://thefreebieguy.com/taco-bell-deals-coupons/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-09T17:40Z",
+   "firstSeen": "2026-12-10T11:36Z",
+   "expires": "2026-12-10",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Taco-Bell-Butter-Chicken-Chalupa-and-Quesadilla-thefreebieguy-840x630.png",
    "hot": true,
-   "stores": [],
+   "stores": [
+    "Taco Bell"
+   ],
    "cats": [
-    "other"
+    "food"
    ],
    "types": [
-    "free",
-    "bogo"
+    "free"
    ],
-   "pct": 70,
+   "pct": null,
    "price": null,
    "event": null,
    "eventNews": false,
    "freebie": null,
    "sum": {
-    "store": "",
+    "store": "Taco Bell",
     "item": "",
-    "when": "12/9(水)まで",
+    "when": "12/10(木)まで",
     "cond": ""
    },
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   },
   {
    "id": "c34b8b0f4aff",
@@ -1838,8 +2049,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "c98a56693e04",
-   "date": null
+   "date": null,
+   "dup": "c98a56693e04"
   },
   {
    "id": "af2e13d105b1",
@@ -1967,8 +2178,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "f74228067050",
-   "date": null
+   "date": null,
+   "dup": "f74228067050"
   },
   {
    "id": "6c7542101b90",
@@ -2225,39 +2436,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "0984acc09d8d",
-   "title": "Pioneer 50″ Class LED HD Smart Roku TV only $159.99 shipped {TODAY ONLY!}",
-   "link": "https://moneysavingmom.com/pioneer-class-led-4k-uhd-smart-roku-tv-deal-2/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-09T16:18Z",
-   "firstSeen": "2026-12-10T03:09Z",
-   "expires": "2026-12-09",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/10/Screenshot-2026-12-09-at-10.12.27-AM.png",
-   "hot": false,
-   "stores": [
-    "Best Buy"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Best Buy",
-    "item": "",
-    "when": "12/9(水)まで",
-    "cond": ""
-   },
-   "dup": "da5072d822d9",
-   "date": "2026-12-09"
   },
   {
    "id": "cd2535514086",
@@ -2518,8 +2696,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "7ce48c5ab576",
-   "date": null
+   "date": null,
+   "dup": "7ce48c5ab576"
   },
   {
    "id": "06cf67d7d937",
@@ -2615,8 +2793,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "8c41fb177148",
-   "date": null
+   "date": null,
+   "dup": "8c41fb177148"
   },
   {
    "id": "e5d71b3ff8d5",
@@ -2715,38 +2893,6 @@
    "date": null
   },
   {
-   "id": "badbe9016541",
-   "title": "Walmart Drawing Today, December 9th at 5PM EST — NeeDoh Toys, and Pokemon Card Games!",
-   "link": "https://thefreebieguy.com/walmart-drawing/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-09T15:07Z",
-   "firstSeen": "2026-12-10T03:09Z",
-   "expires": "2026-12-09",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/pokemon-needoh-walmart-840x630.png",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Walmart",
-    "item": "",
-    "when": "12/9(水)まで 5PM",
-    "cond": ""
-   },
-   "date": "2026-12-09"
-  },
-  {
    "id": "d7dfd10037a9",
    "title": "As Fairy Women’s Full Coverage Seamless Wireless Bra Only $9.xx on Amazon (Reg $27)",
    "link": "https://thefreebieguy.com/as-fairy-womens-full-coverage-seamless-wireless-bra/",
@@ -2808,8 +2954,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "58340130a2ba",
-   "date": null
+   "date": null,
+   "dup": "58340130a2ba"
   },
   {
    "id": "646d5b47930b",
@@ -2847,38 +2993,6 @@
    "ja": "4ヶ月間月額99¢＋$20ボーナス",
    "jaVia": "gemini",
    "date": null
-  },
-  {
-   "id": "95df5b1005dd",
-   "title": "Sonic Deals, Coupons & Promo Codes | $0.99 Corn Dogs today!",
-   "link": "https://moneysavingmom.com/sonic-promo-codes-deals-specials/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-09T14:44Z",
-   "firstSeen": "2026-12-10T03:09Z",
-   "expires": "2026-12-09",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/10/Screenshot-2025-10-31-at-6.54.04 AM-630x844.jpg",
-   "hot": false,
-   "stores": [
-    "Sonic"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Sonic",
-    "item": "",
-    "when": "12/9(水)まで",
-    "cond": "コード入力"
-   },
-   "date": "2026-12-09"
   },
   {
    "id": "772d5525a3a7",
@@ -3070,8 +3184,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "4a6f32265b6c",
-   "date": null
+   "date": null,
+   "dup": "4a6f32265b6c"
   },
   {
    "id": "d8677622d6fe",
@@ -3138,38 +3252,6 @@
    "date": null
   },
   {
-   "id": "f85750c180fe",
-   "title": "7Brew Coffee: Get 4 Medium Drinks for $17 Today!",
-   "link": "https://moneysavingmom.com/7-brew-drink-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-09T13:04Z",
-   "firstSeen": "2026-12-10T03:09Z",
-   "expires": "2026-12-09",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/10/Screenshot-2025-10-27-at-12.54.37 PM-630x842.jpg",
-   "hot": false,
-   "stores": [
-    "7 Brew"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "7 Brew",
-    "item": "",
-    "when": "12/9(水)まで",
-    "cond": ""
-   },
-   "date": "2026-12-09"
-  },
-  {
    "id": "07cd80d6d4a0",
    "title": "Walgreens: Buy 1, Get 2 Free Acrylic Photo Blocks + Free In-Store Pickup!",
    "link": "https://moneysavingmom.com/walgreens-acrylic-photo-blocks-deal/",
@@ -3199,8 +3281,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "68a1b8e18af3",
-   "date": null
+   "date": null,
+   "dup": "68a1b8e18af3"
   },
   {
    "id": "8d121f03f84d",
@@ -3232,8 +3314,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "34d9f1a1e5b4",
-   "date": null
+   "date": null,
+   "dup": "34d9f1a1e5b4"
   },
   {
    "id": "d674896cff6d",
@@ -6214,6 +6296,46 @@
    }
   },
   {
+   "id": "235aff1e595e",
+   "title": "Making spirits bright: Recapping the dazzling 2026 College Station Christmas Parade",
+   "link": "https://blog.cstx.gov/2026/12/08/making-spirits-bright-recapping-the-dazzling-2026-college-station-christmas-parade/",
+   "source": "カレッジステーション市",
+   "posted": "2026-12-08T16:49Z",
+   "firstSeen": "2026-12-10T11:36Z",
+   "expires": null,
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "freebie": null,
+   "sum": {
+    "store": "College Station",
+    "item": "カレッジステーションのクリスマスパレード報告",
+    "when": "12/5(土)",
+    "cond": "家族向け",
+    "what": "Xmasパレード",
+    "where": "カレッジステーション"
+   },
+   "ja": "カレッジステーションのクリスマスパレード報告",
+   "jaVia": "gemini-ev",
+   "date": "2026-12-05"
+  },
+  {
    "id": "e9cfbe12964c",
    "title": "Manuka Honey Shampoo & Conditioner Set $17 Shipped on Amazon (Reduces Frizz And Breakage)",
    "link": "https://hip2save.com/deals/luseta-manuka-honey-shampoo-and-conditioner/",
@@ -7643,45 +7765,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "3be218a4236f",
-   "title": "Brazos County TSMC Town Hall 12/07/2026: The Highlights",
-   "link": "https://wtaw.com/brazos-county-tsmc-town-hall-12-07-2026-the-highlights/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-08T08:09Z",
-   "firstSeen": "2026-12-10T03:09Z",
-   "expires": null,
-   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/08020624/TSMC-Town-Hall_-The-Highlights-300x169.png",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "localDate": "2026-12-07",
-   "freebie": null,
-   "ja": "ブラゾス郡TSMCタウンホール 2026年12月7日：ハイライト",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "ブラゾス郡TSMCタウンホール 2026年12月7日：ハイライト",
-    "when": "12/7(月)",
-    "cond": ""
-   },
-   "date": "2026-12-07"
   },
   {
    "id": "5d5fcc41628a",
@@ -12182,8 +12265,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "d86f1af68339"
+   "date": null
   },
   {
    "id": "8f0ececf4cdf",
@@ -12768,7 +12850,7 @@
     "when": "",
     "cond": ""
    },
-   "dup": "141e01a09c62"
+   "dup": "399beed71c2d"
   },
   {
    "id": "d61246bce393",
@@ -15220,48 +15302,6 @@
    "dup": "020a720689e8"
   },
   {
-   "id": "e0b8426aa3f2",
-   "title": "ELF at The Queen Theatre",
-   "link": "https://www.destinationbryan.com/events/elf-at-the-queen-theatre/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-04T23:32Z",
-   "firstSeen": "2026-12-04T23:32Z",
-   "expires": "2026-12-09",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-09",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Arts & Culture"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "The Queen Theatre",
-    "item": "クリスマス映画「エルフ」の上映",
-    "when": "12/9(水)",
-    "cond": "家族向け",
-    "what": "映画「エルフ」",
-    "where": "The Queen Thea…"
-   },
-   "ja": "クリスマス映画「エルフ」の上映",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-09",
-   "freebie": null
-  },
-  {
    "id": "94415824c1e9",
    "title": "Singing & Slinging with Santa: Dinner and a Show",
    "link": "https://www.destinationbryan.com/events/singing-slinging-with-santa-dinner-and-a-show/",
@@ -16728,8 +16768,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "71dcdee422cf"
+   "date": null
   },
   {
    "id": "f19b267c45a0",
@@ -18424,6 +18463,44 @@
    }
   },
   {
+   "id": "0ec713869573",
+   "title": "National Cookie Day Is December 4th | How to get All the Sweetest Freebies & Deals",
+   "link": "https://hip2save.com/deals/national-cookie-day/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-04T13:57Z",
+   "firstSeen": "2026-12-10T11:36Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Crumbl-Value-Menu-2.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "レストラン全般"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": "2026-12-04",
+    "roundup": true
+   },
+   "sum": {
+    "item": "無料クッキーとお得情報",
+    "when": "12/4(金)",
+    "what": "無料クッキー",
+    "where": "参加各店舗"
+   },
+   "ja": "無料クッキーとお得情報",
+   "jaVia": "gemini",
+   "date": "2026-12-04"
+  },
+  {
    "id": "e2a4b57cc7b4",
    "title": "IZZE 24-Count Variety Pack Only $11 Shipped on Amazon (Regularly $22)",
    "link": "https://hip2save.com/deals/izze/",
@@ -18846,6 +18923,42 @@
    "ja": "Nativeのハイドレートセットが無料(送料$5.95)",
    "jaVia": "claude",
    "date": null
+  },
+  {
+   "id": "b89ac5e0437c",
+   "title": "FREE LEGO Snowman Ornament Event at JCPenney on December 12th",
+   "link": "https://hip2save.com/deals/free-jcpenney-kids-zone-event/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-04T12:30Z",
+   "firstSeen": "2026-12-10T11:36Z",
+   "expires": "2026-12-12",
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/LEGO-Snowman-Ornaments-Holiday-Craft.png?resize=306,182",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": "2026-12-12"
+   },
+   "sum": {
+    "store": "JCPenney",
+    "item": "レゴ雪だるまオーナメント",
+    "when": "12/12(土)",
+    "what": "無料レゴ",
+    "where": "JCPenney"
+   },
+   "ja": "レゴ雪だるまオーナメント",
+   "jaVia": "gemini",
+   "date": "2026-12-12"
   },
   {
    "id": "e66dc6013496",
@@ -20285,7 +20398,7 @@
     "cond": ""
    },
    "date": null,
-   "dup": "126bc5d9d701"
+   "dup": "766107533b8f"
   },
   {
    "id": "8522c22529aa",
@@ -20567,40 +20680,6 @@
     "cond": ""
    },
    "dup": "74d15e94130d"
-  },
-  {
-   "id": "36cd5ccdef85",
-   "title": "Domino’s Deals | 50% Off Pizzas through December 9th!",
-   "link": "https://thefreebieguy.com/dominos-coupons-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-03T18:35Z",
-   "firstSeen": "2026-12-03T21:51Z",
-   "expires": "2026-12-09",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Dominos-Pizzas-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Domino's"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-09",
-   "ja": "ドミノ・ピザのお得情報 | 12月9日までピザが50%オフ！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Domino's",
-    "item": "ドミノ・ピザのお得情報 | 12月9日までピザが50%オフ！",
-    "when": "12/9(水)まで",
-    "cond": ""
-   }
   },
   {
    "id": "db4188cd283c",
@@ -22142,8 +22221,7 @@
    },
    "ja": "ルドルフドーナツ無料",
    "jaVia": "gemini",
-   "date": null,
-   "dup": "833e40c5f186"
+   "date": null
   },
   {
    "id": "3f8924674aac",
@@ -24285,7 +24363,7 @@
    "ja": "「チャーリー・ブラウンのクリスマス」無料視聴",
    "jaVia": "gemini",
    "date": "2026-12-12",
-   "dup": "0fad049a8b62"
+   "dup": "3423e5d3d120"
   },
   {
    "id": "66a2e6e473c7",
@@ -24702,8 +24780,7 @@
    },
    "ja": "配達員へ$5チップ",
    "jaVia": "gemini",
-   "date": null,
-   "dup": "c690b00c94a1"
+   "date": null
   },
   {
    "id": "f7f23c2d795d",
@@ -24877,7 +24954,7 @@
    "ja": "配達員へ$5.00チップ",
    "jaVia": "gemini",
    "date": null,
-   "dup": "c690b00c94a1"
+   "dup": "33fdd60d0049"
   },
   {
    "id": "f998c9f522f4",
@@ -27181,8 +27258,7 @@
     "item": "Muk-Luksのレディースビーニー＋手袋2組が、ウォルマートでたったの$7！",
     "when": "",
     "cond": ""
-   },
-   "dup": "a400c7bef00a"
+   }
   },
   {
    "id": "615cc9903408",
@@ -30610,8 +30686,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "a84e2dd2c8c2"
+   "date": null
   },
   {
    "id": "54897223e636",
@@ -31168,7 +31243,8 @@
     "when": "",
     "cond": ""
    },
-   "date": null
+   "date": null,
+   "dup": "91fad1f0db46"
   },
   {
    "id": "4afcf3dfb475",
@@ -31201,38 +31277,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "0ca904ab0a0c",
-   "title": "Moe’s Southwest Grill Deals | $6 Burritos & Bowls on 12/9!",
-   "link": "https://thefreebieguy.com/moes-southwest-grill-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-11-30T18:45Z",
-   "firstSeen": "2026-12-01T02:13Z",
-   "expires": "2026-12-09",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/Moes-Southwest-Grill-Six-Dollar-Burritos-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Moe's"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Moe's",
-    "item": "",
-    "when": "12/9(水)まで",
-    "cond": ""
-   },
-   "date": "2026-12-09"
   },
   {
    "id": "c190614d8fc5",
@@ -33940,8 +33984,7 @@
     "item": "WANSVIEWスマートバードフィーダー（カメラ付き）がAmazonでわずか$29.xx（通常価格$60）",
     "when": "",
     "cond": ""
-   },
-   "dup": "461c5fe4b98e"
+   }
   },
   {
    "id": "799f891519ad",
@@ -35613,7 +35656,8 @@
    },
    "ja": "最大60%オフ+追加20%オフ",
    "jaVia": "gemini",
-   "date": null
+   "date": null,
+   "dup": "ab94d09fb01b"
   },
   {
    "id": "8e135655ceca",
@@ -37074,7 +37118,8 @@
    },
    "ja": "コスメ40%オフ($5〜)",
    "jaVia": "gemini",
-   "date": null
+   "date": null,
+   "dup": "ab94d09fb01b"
   },
   {
    "id": "a1a7799e1710",
@@ -37210,7 +37255,8 @@
    },
    "ja": "ファッション商品最大95%オフ",
    "jaVia": "gemini",
-   "date": null
+   "date": null,
+   "dup": "ab94d09fb01b"
   },
   {
    "id": "460fc41964cd",
@@ -37900,8 +37946,7 @@
    },
    "ja": "UGGやトリーバーチ等最大75%オフ",
    "jaVia": "gemini",
-   "date": null,
-   "dup": "3c612b647848"
+   "date": null
   },
   {
    "id": "399beed71c2d",
@@ -38104,8 +38149,7 @@
     "item": "キャンベルの濃縮マッシュルームクリームスープが送料込みでわずか0.47ドル！",
     "when": "",
     "cond": ""
-   },
-   "dup": "a84e2dd2c8c2"
+   }
   },
   {
    "id": "8e1470f308e0",
@@ -39127,7 +39171,8 @@
    },
    "ja": "乗用玩具各種が$29.88から",
    "jaVia": "gemini",
-   "date": null
+   "date": null,
+   "dup": "ab94d09fb01b"
   },
   {
    "id": "db0d6abffb17",
@@ -42736,7 +42781,8 @@
    },
    "ja": "衣類が$3.81〜",
    "jaVia": "gemini",
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "dup": "ab94d09fb01b"
   },
   {
    "id": "40b2d0073878",
@@ -43967,7 +44013,8 @@
     "what": "UGGセール",
     "where": "UGG"
    },
-   "date": "2026-11-26"
+   "date": "2026-11-26",
+   "dup": "ab94d09fb01b"
   },
   {
    "id": "6436eff46035",
@@ -44303,7 +44350,8 @@
    },
    "ja": "全品最大80%オフ",
    "jaVia": "gemini",
-   "date": null
+   "date": null,
+   "dup": "ab94d09fb01b"
   },
   {
    "id": "c69a490465bf",
@@ -47356,8 +47404,7 @@
     "item": "*大人気* Crock-Pot 7クォート クック＆キャリー スロークッカーが送料込みでわずか$35.99（通常価格$100）、その他にも！",
     "when": "",
     "cond": ""
-   },
-   "dup": "145f301abf55"
+   }
   },
   {
    "id": "b5dc2d3c3a5c",
@@ -47734,7 +47781,8 @@
    },
    "ja": "バッグが50%オフ($27.50〜)",
    "jaVia": "gemini",
-   "date": null
+   "date": null,
+   "dup": "ab94d09fb01b"
   },
   {
    "id": "dbcae8eae635",
@@ -48313,8 +48361,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "126bc5d9d701"
+   "date": null
   },
   {
    "id": "d681166cb634",
@@ -49068,8 +49115,7 @@
     "what": "最大40%オフ",
     "where": "Goodr"
    },
-   "date": "2026-11-25",
-   "dup": "3c612b647848"
+   "date": "2026-11-25"
   },
   {
    "id": "6d6106be6ef3",
@@ -49302,210 +49348,6 @@
     "where": "Ace Hardware"
    },
    "date": "2026-11-25"
-  },
-  {
-   "id": "92d6e6a15c9a",
-   "title": "Meta Quest VR Headset Just $297.49 at Target + $50 Gift Card (Best Deal!)",
-   "link": "https://hip2save.com/deals/meta-quest/",
-   "source": "Hip2Save",
-   "posted": "2026-11-25T11:36Z",
-   "firstSeen": "2026-11-25T15:38Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/Meta-Quest-VR-Headset.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "gc"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Target",
-    "item": "",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "761a3af01f43",
-   "title": "The BEST Christmas Toys for Ages 3–10 (Almost All Under $50!)",
-   "link": "https://hip2save.com/deals/toys-for-kids/",
-   "source": "Hip2Save",
-   "posted": "2026-11-25T10:44Z",
-   "firstSeen": "2026-11-25T15:38Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2023/10/magna-tiles.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart",
-    "Michaels",
-    "Amazon"
-   ],
-   "cats": [
-    "grocery",
-    "home",
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Walmart・Michaels",
-    "item": "",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "8bae4fe40ac8",
-   "title": "Wayfair Black Friday Sale is on Now: Save up to 80% + Free Shipping",
-   "link": "https://momswhosave.com/wayfair/",
-   "source": "Moms Who Save",
-   "posted": "2026-11-25T05:00Z",
-   "firstSeen": "2026-12-03T18:14Z",
-   "expires": null,
-   "thumb": "https://momswhosave.com/wp-content/uploads/2022/07/modern-living-room-unsplash-c.jpg",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Wayfair",
-    "item": "最大80%OFF＆送料無料",
-    "when": "",
-    "cond": "セール開催中",
-    "what": "BF大セール",
-    "where": "Wayfair"
-   },
-   "date": null,
-   "ja": "最大80%OFF＆送料無料",
-   "jaVia": "gemini"
-  },
-  {
-   "id": "d7f68a5cc020",
-   "title": "medicube Hyaluronic Moisturizing Cream Only $12 Shipped on Amazon (Reg. $22)",
-   "link": "https://hip2save.com/deals/medicube-hyaluronic-moisturizing-cream/",
-   "source": "Hip2Save",
-   "posted": "2026-11-25T04:15Z",
-   "firstSeen": "2026-11-25T04:18Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/medicube-Salmon-DNA-PDRN-Pink-Hyaluronic-Moisturizing-Cream.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 45,
-   "price": 12.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "medicubeヒアルロン保湿クリームがAmazonで送料込み12ドル（通常価格22ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "medicubeヒアルロン保湿クリームがAmazonで送料込み12ドル（通常価格22ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "b4f42370fd2c",
-   "title": "Save BIG on Samsung TVs at Walmart (Selling Out Fast!)",
-   "link": "https://hip2save.com/deals/samsung-tvs/",
-   "source": "Hip2Save",
-   "posted": "2026-11-25T03:45Z",
-   "firstSeen": "2026-11-25T04:18Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Samsung-TVs-Walmart.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ウォルマートでサムスン製テレビを大幅割引（売り切れ間近！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ウォルマートでサムスン製テレビを大幅割引（売り切れ間近！）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "d31b1e3f747c",
-   "title": "Cordless Leaf Blower Set w/ 2 Batteries Just $35.99 Shipped on Amazon (Reg. $60)",
-   "link": "https://hip2save.com/deals/amazon-cordless-leaf-blower/",
-   "source": "Hip2Save",
-   "posted": "2026-11-25T03:40Z",
-   "firstSeen": "2026-11-25T04:18Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/plymax-leaf-blower-in-orange.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": 35.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "コードレス落ち葉吹き飛ばし機セット（バッテリー2個付き）がAmazonで送料込みわずか$35.99（通常価格$60）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "コードレス落ち葉吹き飛ばし機セット（バッテリー2個付き）がAmazonで送料込みわずか$35.99（通常価格$60）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
   },
   {
    "id": "0fe1c5803764",
