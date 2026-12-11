@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:49Z",
+ "updated": "2026-12-11T12:21Z",
  "count": 1429,
  "stats": {
   "h2s": {
@@ -8,11 +8,11 @@
   },
   "h2s-free": {
    "read": 100,
-   "added": 12
+   "added": 13
   },
   "doc": {
    "read": 15,
-   "added": 1
+   "added": 0
   },
   "ffp": {
    "read": 20,
@@ -24,7 +24,7 @@
   },
   "tfg": {
    "read": 40,
-   "added": 0
+   "added": 3
   },
   "mws": {
    "read": 20,
@@ -55,15 +55,126 @@
    "added": 0
   },
   "ja": {
-   "gemini": 12,
-   "geminiEvent": 1,
+   "gemini": 14,
+   "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 4,
+   "geminiToday": 5,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "a3977bcabbc2",
+   "title": "Free $20 Goldbelly Gift Card w/ Verizon Rewards Today!",
+   "link": "https://thefreebieguy.com/possible-freebie-from-verizon/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-11T12:10Z",
+   "firstSeen": "2026-12-11T12:21Z",
+   "expires": "2026-12-11",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Verizon-Store-Front-840x630.png",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free",
+    "gc"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": "2026-12-11"
+   },
+   "sum": {
+    "store": "Verizon",
+    "item": "$20 Goldbellyギフトカード",
+    "when": "12/11",
+    "cond": "Verizonリワード会員",
+    "what": "無料$20ギフト券",
+    "where": "Verizon"
+   },
+   "ja": "$20 Goldbellyギフトカード",
+   "jaVia": "gemini",
+   "dup": "300145d28975",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "1b735b191030",
+   "title": "Dunkin’ Deals & Freebies | Free Donut Today Only + Free Totes on 12/18",
+   "link": "https://thefreebieguy.com/best-dunkin-deals-freebies/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-11T11:59Z",
+   "firstSeen": "2026-12-11T12:21Z",
+   "expires": "2026-12-11",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Dunkin-Totes-840x630.png",
+   "hot": true,
+   "stores": [
+    "Dunkin'"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": "2026-12-11"
+   },
+   "sum": {
+    "store": "Dunkin'",
+    "item": "ドーナツ、トートバッグ",
+    "when": "12/11、12/18",
+    "what": "無料ドーナツ等",
+    "where": "Dunkin'"
+   },
+   "ja": "ドーナツ、トートバッグ",
+   "jaVia": "gemini",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "7e45bcc0a4fc",
+   "title": "Panera Bread Deals | 12 Days of App Deals",
+   "link": "https://thefreebieguy.com/panera-bread-deal-freebies/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-11T11:50Z",
+   "firstSeen": "2026-12-11T12:21Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/Panera-Bread-Store-Front-840x630.png",
+   "hot": true,
+   "stores": [
+    "Panera"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Panera Bread の特典 | アプリの 12 日間の特典",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Panera",
+    "item": "Panera Bread の特典 | アプリの 12 日間の特典",
+    "when": "",
+    "cond": "アプリ"
+   },
+   "date": null
+  },
   {
    "id": "5f8ddf0dd86c",
    "title": "Burger King: 100,000 Free Snoopy Beanies [Live 12/14 3PM ET]",
@@ -101,8 +212,8 @@
    },
    "ja": "スヌーピーのビーニー帽無料",
    "jaVia": "gemini",
-   "dup": "65117ceae880",
-   "date": "2026-12-14"
+   "date": "2026-12-14",
+   "dup": "65117ceae880"
   },
   {
    "id": "b763770d6734",
@@ -2287,13 +2398,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ゴールドボンド カシミアクリーム ボディローションが、ウォルマートキャッシュ適用後わずか$4.97！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ゴールドボンド カシミアクリーム ボディローションが、ウォルマートキャッシュ適用後わずか$4.97！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "63d7bbe82fb7",
@@ -2355,13 +2468,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマートキャッシュ適用後、Old Spiceギフトセットがわずか$9に！{クリスマスプレゼントのアイデア}",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマートキャッシュ適用後、Old Spiceギフトセットがわずか$9に！{クリスマスプレゼントのアイデア}",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6b700baaee0f",
@@ -2387,13 +2502,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "AmEx特典：スターバックスのeギフトカード25ドルが5ドル割引",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Starbucks",
-    "item": "",
+    "item": "AmEx特典：スターバックスのeギフトカード25ドルが5ドル割引",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c77d4e592cfe",
@@ -2419,13 +2536,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "テトリス：ボードゲームが送料込みでわずか10.49ドル（通常価格21ドル！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "テトリス：ボードゲームが送料込みでわずか10.49ドル（通常価格21ドル！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b022a31da48a",
@@ -2451,13 +2570,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ポケモンイラストを狙おう！応募して今後のドロップを購入するチャンスを手に入れよう",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ポケモンイラストを狙おう！応募して今後のドロップを購入するチャンスを手に入れよう",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "8c1584244d27",
@@ -2483,13 +2604,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ターゲットでメンズデニムが30%オフ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ターゲットでメンズデニムが30%オフ！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5f9652aca614",
@@ -2515,13 +2638,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazon Grocery 32オンススープが送料込みでたったの1ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazon Grocery 32オンススープが送料込みでたったの1ドル",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "ab52777666d1"
   },
   {
@@ -2548,13 +2673,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "プライム会員なら、ソーラー式屋外防犯カメラ2台セットが送料込みでわずか59.99ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "プライム会員なら、ソーラー式屋外防犯カメラ2台セットが送料込みでわずか59.99ドル",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "3fd114e8e9d6",
@@ -2616,13 +2743,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Cra-Z-Slimyシュガーポップ・ダンプリングスライムがターゲットでたったの$7.99",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "Cra-Z-Slimyシュガーポップ・ダンプリングスライムがターゲットでたったの$7.99",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "823fe2deddce",
@@ -2648,13 +2777,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースクルーネックセーターがわずか8ドル、その他多数！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "レディースクルーネックセーターがわずか8ドル、その他多数！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "39142030c902",
@@ -2680,13 +2811,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースパジャマセット2着組が送料込みでわずか$18.99（通常価格$44！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "レディースパジャマセット2着組が送料込みでわずか$18.99（通常価格$44！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b0a6bcb0a8b1",
@@ -2712,13 +2845,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマートでマットレスの大特価セール | キングサイズマットレスがたったの$159（通常価格$318）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマートでマットレスの大特価セール | キングサイズマットレスがたったの$159（通常価格$318）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4d29cd53004a",
@@ -2744,13 +2879,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "リーバイスのジーンズがWalmart.comでたったの$15（通常価格$30）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "リーバイスのジーンズがWalmart.comでたったの$15（通常価格$30）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "199ed7032471",
@@ -2776,13 +2913,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "EOSホリデーリップバームスティック4本セットがAmazonでたったの$7（通常価格$12）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "EOSホリデーリップバームスティック4本セットがAmazonでたったの$7（通常価格$12）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "fc67c4d38b11",
@@ -2840,13 +2979,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースのホリデーパジャマセットがたったの$7！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "レディースのホリデーパジャマセットがたったの$7！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2114819e54f9",
@@ -2872,13 +3013,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "SKINNYPOP エルフ メープルシロップ風味のクリスマスポップコーンがAmazonでたったの$2.xx",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "SKINNYPOP エルフ メープルシロップ風味のクリスマスポップコーンがAmazonでたったの$2.xx",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "80e0de6b3202"
   },
   {
@@ -2905,13 +3048,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "スポーツファン向けグッズがさらにお得に＋プライム会員は送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "スポーツファン向けグッズがさらにお得に＋プライム会員は送料無料",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "8f802ab92fb8",
@@ -2937,13 +3082,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonの「定期お得便」のお気に入り商品が、ホリデーシーズン限定でさらにお得に！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonの「定期お得便」のお気に入り商品が、ホリデーシーズン限定でさらにお得に！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2ff8e9f0470d",
@@ -3004,13 +3151,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "なんと！Kohls.comでSephoraのビューティーギフトセットが最大50%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "なんと！Kohls.comでSephoraのビューティーギフトセットが最大50%オフ",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "e160600e4519"
   },
   {
@@ -3073,13 +3222,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "medicubeレチナルブースターセラムがAmazonで送料込み12.64ドルのみ＋その他",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "medicubeレチナルブースターセラムがAmazonで送料込み12.64ドルのみ＋その他",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4c381ee56120",
@@ -3105,13 +3256,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "アディダス レディース クッション入り3ストライプソックス3足セットがAmazonでわずか$7.xx（通常価格$15）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "アディダス レディース クッション入り3ストライプソックス3足セットがAmazonでわずか$7.xx（通常価格$15）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b48b9ff77b2e",
@@ -3137,13 +3290,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Dr Teal'sのギフトセットがなんと3ドルから！{クリスマスソックスに入れるプレゼントのアイデア}",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Dr Teal'sのギフトセットがなんと3ドルから！{クリスマスソックスに入れるプレゼントのアイデア}",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e8d8fed6a016",
@@ -10297,46 +10452,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "235aff1e595e",
-   "title": "Making spirits bright: Recapping the dazzling 2026 College Station Christmas Parade",
-   "link": "https://blog.cstx.gov/2026/12/08/making-spirits-bright-recapping-the-dazzling-2026-college-station-christmas-parade/",
-   "source": "カレッジステーション市",
-   "posted": "2026-12-08T16:49Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "freebie": null,
-   "ja": "CSクリスマスパレード開催レポート",
-   "jaVia": "gemini-ev",
-   "sum": {
-    "store": "College Station",
-    "item": "CSクリスマスパレード開催レポート",
-    "when": "12/5(土)",
-    "cond": "家族向け",
-    "what": "パレードレポ",
-    "where": "College Station"
-   },
-   "date": "2026-12-05"
   },
   {
    "id": "e9cfbe12964c",
@@ -22499,6 +22614,44 @@
    }
   },
   {
+   "id": "0ec713869573",
+   "title": "National Cookie Day Is December 4th | How to get All the Sweetest Freebies & Deals",
+   "link": "https://hip2save.com/deals/national-cookie-day/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-04T13:57Z",
+   "firstSeen": "2026-12-11T12:21Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Crumbl-Value-Menu-2.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "レストラン全般"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": "2026-12-04",
+    "roundup": true
+   },
+   "sum": {
+    "item": "クッキー各種割引・無料特典",
+    "when": "12/4",
+    "what": "クッキーお得情報",
+    "where": "各店舗"
+   },
+   "ja": "クッキー各種割引・無料特典",
+   "jaVia": "gemini",
+   "date": "2026-12-04"
+  },
+  {
    "id": "e2a4b57cc7b4",
    "title": "IZZE 24-Count Variety Pack Only $11 Shipped on Amazon (Regularly $22)",
    "link": "https://hip2save.com/deals/izze/",
@@ -26745,41 +26898,6 @@
    }
   },
   {
-   "id": "1485c41becb2",
-   "title": "Cheap Food Deals for Thursday – Panera, Cinnabon, & More!",
-   "link": "https://thefreebieguy.com/cheap-thursday-food-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-03T12:16Z",
-   "firstSeen": "2026-12-03T18:14Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Thursday-Food-Deals-840x630.png",
-   "hot": true,
-   "stores": [
-    "Panera",
-    "Cinnabon"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "木曜日の格安フードのお得情報 – パネラ、シナボンなど！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Panera・Cinnabon",
-    "item": "木曜日の格安フードのお得情報 – パネラ、シナボンなど！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
    "id": "b64a5f5b3fb3",
    "title": "Giant Tic Tac Box w/ 60 Mini Boxes Only $22.99 Shipped on Amazon (Just 38¢ Per Pack!)",
    "link": "https://hip2save.com/deals/giant-tic-tac-box/",
@@ -26881,38 +26999,6 @@
     "cond": ""
    },
    "dup": "f04d81d04eaf"
-  },
-  {
-   "id": "bd82d22aa483",
-   "title": "Hire a Registered Dietitian for Zero Out of Pocket + My Honest Review of Nourish",
-   "link": "https://moneysavingmom.com/nourish-hire-a-registered-dietician-at-zero-cost/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-03T11:57Z",
-   "firstSeen": "2026-12-03T18:14Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/08/Nourish-header-630x791.jpg",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "登録栄養士を自己負担ゼロで雇う＋Nourishに関する私の正直なレビュー",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "登録栄養士を自己負担ゼロで雇う＋Nourishに関する私の正直なレビュー",
-    "when": "",
-    "cond": "要登録"
-   }
   },
   {
    "id": "d385e57c4514",
@@ -48616,40 +48702,6 @@
     "item": "コールズのキッズ用枕バディ＆ブランケットセットがわずか$11.99（通常価格$35）",
     "when": "",
     "cond": "子ども向け"
-   }
-  },
-  {
-   "id": "f886ee4f7e37",
-   "title": "These $14 Walgreens Yard Signs Make the BEST Custom Wall Art!",
-   "link": "https://hip2save.com/deals/walgreens-yard-signs/",
-   "source": "Hip2Save",
-   "posted": "2026-11-26T12:10Z",
-   "firstSeen": "2026-11-26T19:38Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/Walgreens-Yard-Sign-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walgreens"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "14ドルのWalgreensの庭用サインが、最高のカスタムウォールアートになります！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walgreens",
-    "item": "14ドルのWalgreensの庭用サインが、最高のカスタムウォールアートになります！",
-    "when": "",
-    "cond": ""
    }
   },
   {
