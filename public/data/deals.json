@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-11T09:45Z",
- "count": 1433,
+ "updated": "2026-12-11T11:49Z",
+ "count": 1429,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 20
+   "added": 2
   },
   "h2s-free": {
    "read": 100,
-   "added": 16
+   "added": 12
   },
   "doc": {
    "read": 15,
-   "added": 2
+   "added": 1
   },
   "ffp": {
    "read": 20,
@@ -20,11 +20,11 @@
   },
   "msm": {
    "read": 75,
-   "added": 6
+   "added": 0
   },
   "tfg": {
    "read": 40,
-   "added": 17
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -36,7 +36,7 @@
   },
   "cstx": {
    "read": 5,
-   "added": 1
+   "added": 0
   },
   "bcslib": {
    "read": 0,
@@ -55,15 +55,55 @@
    "added": 0
   },
   "ja": {
-   "gemini": 25,
-   "geminiEvent": 0,
+   "gemini": 12,
+   "geminiEvent": 1,
    "mymemory": 25,
-   "geminiToday": 2,
+   "geminiToday": 4,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "5f8ddf0dd86c",
+   "title": "Burger King: 100,000 Free Snoopy Beanies [Live 12/14 3PM ET]",
+   "link": "https://www.doctorofcredit.com/burger-king-100000-free-snoopy-beanies-live-12-14-3pm-et/",
+   "source": "Doctor of Credit",
+   "posted": "2026-12-11T11:00Z",
+   "firstSeen": "2026-12-11T11:49Z",
+   "expires": "2026-12-14",
+   "thumb": "https://www.doctorofcredit.com/wp-content/uploads/2026/12/snoopy-beanie.png",
+   "hot": true,
+   "stores": [
+    "Burger King"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": "2026-12-14"
+   },
+   "sum": {
+    "store": "Burger King",
+    "item": "スヌーピーのビーニー帽無料",
+    "when": "12/14 15:00 ET",
+    "cond": "先着10万名",
+    "what": "無料ビーニー",
+    "where": "Burger King"
+   },
+   "ja": "スヌーピーのビーニー帽無料",
+   "jaVia": "gemini",
+   "dup": "65117ceae880",
+   "date": "2026-12-14"
+  },
   {
    "id": "b763770d6734",
    "title": "This Viral Dumpster Fire Pencil Holder Makes a Great Stocking Stuffer",
@@ -266,8 +306,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "0848de9a5315",
-   "date": null
+   "date": null,
+   "dup": "0848de9a5315"
   },
   {
    "id": "ba5a70b67e6a",
@@ -766,8 +806,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "0cdbe42ffdc7",
-   "date": null
+   "date": null,
+   "dup": "0cdbe42ffdc7"
   },
   {
    "id": "8a94d850080d",
@@ -940,8 +980,8 @@
    },
    "ja": "プロテインバー4個パック",
    "jaVia": "gemini",
-   "dup": "2ff8e9f0470d",
-   "date": null
+   "date": null,
+   "dup": "2ff8e9f0470d"
   },
   {
    "id": "738e6088257f",
@@ -1173,13 +1213,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Ocean Spray Craisins 50% Less Sugar Dried Cranberries Chatterbuyへの応募",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "Ocean Spray Craisins 50% Less Sugar Dried Cranberries Chatterbuyへの応募",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9371939b6542",
@@ -1205,13 +1247,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ギラデリ・チョコレートのギフトタワー2つが、Amazonで送料込みわずか$37.78（通常価格$80）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ギラデリ・チョコレートのギフトタワー2つが、Amazonで送料込みわずか$37.78（通常価格$80）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "7dbe75dddf0c",
@@ -1237,13 +1281,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Ulta Beautyセール！最大50%オフ＋さらに10ドルまたは20ドルオフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Ulta",
-    "item": "",
+    "item": "Ulta Beautyセール！最大50%オフ＋さらに10ドルまたは20ドルオフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ca52a57ffa21",
@@ -1269,13 +1315,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "CVSリワード適用後、サリーハンセンのネイルトリートメント2点わずか3.38ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "CVSリワード適用後、サリーハンセンのネイルトリートメント2点わずか3.38ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4c24b6c7f0e4",
@@ -1301,13 +1349,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ビルケンシュトック風スエードクロッグがAmazonで16ドルから送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ビルケンシュトック風スエードクロッグがAmazonで16ドルから送料無料",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5b2cdd1b3cc7",
@@ -1333,13 +1383,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "マース バラエティパック フルサイズキャンディバー、18個入りが送料込みでわずか$18！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "マース バラエティパック フルサイズキャンディバー、18個入りが送料込みでわずか$18！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c69fb8332242",
@@ -1378,8 +1430,8 @@
    },
    "ja": "$15ボーナスカード",
    "jaVia": "gemini",
-   "dup": "3788ad089850",
-   "date": null
+   "date": null,
+   "dup": "3788ad089850"
   },
   {
    "id": "d2df97a4cd6d",
@@ -1445,13 +1497,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ポケット付きレディーススモックノースリーブジャンプスーツがAmazonでたったの$12.99",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ポケット付きレディーススモックノースリーブジャンプスーツがAmazonでたったの$12.99",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "dc777fe51001",
@@ -1513,13 +1567,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ブルーイのクルーズ船プレイセットがAmazonでたったの$24.99（通常価格$65）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ブルーイのクルーズ船プレイセットがAmazonでたったの$24.99（通常価格$65）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3231b6df12a2",
@@ -1545,13 +1601,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "JeefuカラオケマシンがAmazonでたったの$8.xx（通常価格$20）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "JeefuカラオケマシンがAmazonでたったの$8.xx（通常価格$20）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6729e1daeca7",
@@ -1577,13 +1635,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*大人気* Lenny & Larry’s The Complete Cookie、タンパク質16g、（12個入り）送料込みでわずか$8.59！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "*大人気* Lenny & Larry’s The Complete Cookie、タンパク質16g、（12個入り）送料込みでわずか$8.59！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b9c0a9cef5e9",
@@ -1609,13 +1669,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Doveのホリデーギフトセットで手軽なギフトストックを作りましょう（最大$3のウォルマートキャッシュも獲得！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Doveのホリデーギフトセットで手軽なギフトストックを作りましょう（最大$3のウォルマートキャッシュも獲得！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "25de2a5b9e96",
@@ -1643,13 +1705,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "すべてを持っている人のための簡単なホリデーギフトのアイデア",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart・Target",
-    "item": "",
+    "item": "すべてを持っている人のための簡単なホリデーギフトのアイデア",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "74653beea986",
@@ -1675,13 +1739,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "GobiDexマグネットブロック Magwonder Cave WorldがAmazonでたったの$11.xx",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "GobiDexマグネットブロック Magwonder Cave WorldがAmazonでたったの$11.xx",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a1dbece300b8",
@@ -1707,13 +1773,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kobaltマグネット式ツールホルダーマットがLowes.comで送料込みわずか19.98ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Kobaltマグネット式ツールホルダーマットがLowes.comで送料込みわずか19.98ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a9c8a399d32d",
@@ -1739,13 +1807,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "eosホリデーリップバームセットが送料込みでわずか$3.61",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "eosホリデーリップバームセットが送料込みでわずか$3.61",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d504cada5aaa",
@@ -1771,13 +1841,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kraft Easy Mac & Cheeseのお得なセール：電子レンジ対応のディナーパック18個入りが、送料込みでたったの$4.88！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Kraft Easy Mac & Cheeseのお得なセール：電子レンジ対応のディナーパック18個入りが、送料込みでたったの$4.88！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3e7ae035ad4e",
@@ -1836,13 +1908,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Victoria's Secretのパジャマセットが1つ買うと1つ無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "Victoria's Secretのパジャマセットが1つ買うと1つ無料",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "030bdc1f346c",
@@ -1938,13 +2012,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonでeosホリデーリップバームセットが送料込みでわずか7ドル（クリスマスプレゼントに最適！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonでeosホリデーリップバームセットが送料込みでわずか7ドル（クリスマスプレゼントに最適！）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "a9c8a399d32d"
   },
   {
@@ -1971,13 +2047,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "マクドナルドのお得情報 | UNO x アニメのハッピーセットが12月15日に登場！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "McDonald's",
-    "item": "",
+    "item": "マクドナルドのお得情報 | UNO x アニメのハッピーセットが12月15日に登場！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "af9cf8662ce1",
@@ -2003,13 +2081,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "キーチェーン式ポータブル充電器がなんと21.59ドル！{ティーン向けの素晴らしいギフトアイデア}",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "キーチェーン式ポータブル充電器がなんと21.59ドル！{ティーン向けの素晴らしいギフトアイデア}",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e59b0f8b53fd",
@@ -2035,13 +2115,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "テキサス・ロードハウスで早めのディナーを12.99ドルで！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Texas Roadhouse",
-    "item": "",
+    "item": "テキサス・ロードハウスで早めのディナーを12.99ドルで！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3033c33cb20f",
@@ -2103,13 +2185,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-22",
+   "ja": "タコベルのナチョスフライが定番メニューに（12月22日は1ドルでゲット！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Taco Bell",
-    "item": "",
+    "item": "タコベルのナチョスフライが定番メニューに（12月22日は1ドルでゲット！）",
     "when": "12/22(火)まで",
     "cond": ""
-   },
-   "date": "2026-12-22"
+   }
   },
   {
    "id": "39cb6906a06f",
@@ -2135,13 +2219,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreensでキャッシュバック後15.98ドルでオールドスパイスのギフトセット2個（1個あたりわずか7.99ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreensでキャッシュバック後15.98ドルでオールドスパイスのギフトセット2個（1個あたりわずか7.99ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "529fa542ac34",
@@ -2167,13 +2253,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "お手頃価格のウォルマートのジュエリーは、クリスマスプレゼントにぴったり！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "お手頃価格のウォルマートのジュエリーは、クリスマスプレゼントにぴったり！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a9cbf740254a",
@@ -7291,8 +7379,8 @@
    },
    "ja": "8×10写真プリント1枚",
    "jaVia": "gemini",
-   "dup": "d674896cff6d",
-   "date": null
+   "date": null,
+   "dup": "d674896cff6d"
   },
   {
    "id": "349c763f35ae",
@@ -10238,15 +10326,17 @@
    ],
    "family": true,
    "freebie": null,
-   "ja": "心を明るくする：輝かしい2026年カレッジステーションのクリスマスパレードを振り返る",
-   "jaVia": "mymemory",
+   "ja": "CSクリスマスパレード開催レポート",
+   "jaVia": "gemini-ev",
    "sum": {
-    "store": "",
-    "item": "心を明るくする：輝かしい2026年カレッジステーションのクリスマスパレードを振り返る",
-    "when": "",
-    "cond": ""
+    "store": "College Station",
+    "item": "CSクリスマスパレード開催レポート",
+    "when": "12/5(土)",
+    "cond": "家族向け",
+    "what": "パレードレポ",
+    "where": "College Station"
    },
-   "date": null
+   "date": "2026-12-05"
   },
   {
    "id": "e9cfbe12964c",
@@ -22409,45 +22499,6 @@
    }
   },
   {
-   "id": "0ec713869573",
-   "title": "National Cookie Day Is December 4th | How to get All the Sweetest Freebies & Deals",
-   "link": "https://hip2save.com/deals/national-cookie-day/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-04T13:57Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Crumbl-Value-Menu-2.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "レストラン全般"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-04",
-    "roundup": true
-   },
-   "sum": {
-    "item": "無料クッキーやお買い得品",
-    "when": "12/4",
-    "cond": "クッキーの日記念",
-    "what": "無料クッキー等",
-    "where": "各店舗"
-   },
-   "ja": "無料クッキーやお買い得品",
-   "jaVia": "gemini",
-   "date": "2026-12-04"
-  },
-  {
    "id": "e2a4b57cc7b4",
    "title": "IZZE 24-Count Variety Pack Only $11 Shipped on Amazon (Regularly $22)",
    "link": "https://hip2save.com/deals/izze/",
@@ -23690,8 +23741,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "e222df636b35"
+   "date": null
   },
   {
    "id": "04016ceff17b",
@@ -26931,45 +26981,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "66dc65403899",
-   "title": "Walmart Cash Back Deals: FREE Turkey Gravy, $0.37 Tortilla Strips, $0.97 Starry & More!",
-   "link": "https://moneysavingmom.com/walmart-cash-back-deals-current/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-03T11:38Z",
-   "firstSeen": "2026-12-03T18:14Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/Organized-Grocery-Haul-on-Gray-Carpet.jpg",
-   "hot": true,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Walmart",
-    "item": "グレイビー無料などのキャッシュバック特売",
-    "when": "",
-    "cond": "キャッシュバック",
-    "what": "キャッシュバック",
-    "where": "Walmart"
-   },
-   "date": null,
-   "ja": "グレイビー無料などのキャッシュバック特売",
-   "jaVia": "claude"
   },
   {
    "id": "0956b698495b",
@@ -31644,7 +31655,7 @@
     "cond": ""
    },
    "date": null,
-   "dup": "acc90f7ccf33"
+   "dup": "230dcfebd791"
   },
   {
    "id": "cd4fcf4e3449",
@@ -48637,106 +48648,6 @@
    "sum": {
     "store": "Walgreens",
     "item": "14ドルのWalgreensの庭用サインが、最高のカスタムウォールアートになります！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "43b75c4a1585",
-   "title": "Planet Fitness Black Friday Deal: Join for $0 Down + No Commitment!",
-   "link": "https://hip2save.com/deals/planet-fitness-membership/",
-   "source": "Hip2Save",
-   "posted": "2026-11-26T11:32Z",
-   "firstSeen": "2026-11-26T19:38Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/06/womens-working-out-at-planet-fitness.jpg?resize=306,182",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Planet Fitness",
-    "item": "入会金$0（縛りなし）",
-    "what": "入会金$0",
-    "where": "Planet Fitness"
-   },
-   "ja": "入会金$0（縛りなし）",
-   "jaVia": "gemini",
-   "date": null
-  },
-  {
-   "id": "e8c3e41c0ba4",
-   "title": "1500W PTC Ceramic Space Heater Just $39.99 Shipped on Walmart.com",
-   "link": "https://hip2save.com/deals/freshdew-space-heater/",
-   "source": "Hip2Save",
-   "posted": "2026-11-26T11:27Z",
-   "firstSeen": "2026-11-26T19:38Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/freshdew-1500w-ceramic-spaceheater.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "1500W PTCセラミック式暖房機がWalmart.comで送料込みわずか$39.99",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "1500W PTCセラミック式暖房機がWalmart.comで送料込みわずか$39.99",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "c7d0a7b99ea5",
-   "title": "Walgreens Custom Photo Puzzle w/ Keepsake Box Just $12 (Reg. $35) | Fun Gift Idea!",
-   "link": "https://hip2save.com/deals/walgreens-photo-puzzle/",
-   "source": "Hip2Save",
-   "posted": "2026-11-26T11:09Z",
-   "firstSeen": "2026-11-26T19:38Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/01/Walgreens-Photo-Puzzle-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walgreens"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 66,
-   "price": 12.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Walgreens カスタムフォトパズル（記念品ボックス付き）がたったの$12（通常価格 35ドル）| 楽しいギフトのアイデア！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walgreens",
-    "item": "Walgreens カスタムフォトパズル（記念品ボックス付き）がたったの$12（通常価格 35ドル）| 楽しいギフトのアイデア！",
     "when": "",
     "cond": ""
    }
