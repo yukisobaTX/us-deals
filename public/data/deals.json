@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-11T12:21Z",
- "count": 1429,
+ "count": 1433,
  "stats": {
   "h2s": {
    "read": 100,
@@ -450,13 +450,13 @@
    },
    "sum": {
     "store": "Walgreens",
-    "item": "8×10写真プリント1枚",
-    "cond": "コード「8FREE10」入力",
-    "what": "無料写真プリント",
+    "item": "Walgreensで8×10写真プリント1枚無料",
+    "cond": "コード8FREE10",
+    "what": "8×10写真",
     "where": "Walgreens"
    },
-   "ja": "8×10写真プリント1枚",
-   "jaVia": "gemini",
+   "ja": "Walgreensで8×10写真プリント1枚無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -594,13 +594,13 @@
    },
    "sum": {
     "store": "Sam's Club",
-    "item": "ベーカリーのクッキー",
-    "cond": "店内の指定キャラ発見",
-    "what": "無料クッキー",
+    "item": "店内のジンジャーブレッド人形を探すとクッキー無料",
+    "cond": "店内で人形を見つける",
+    "what": "クッキー無料",
     "where": "Sam's Club"
    },
-   "ja": "ベーカリーのクッキー",
-   "jaVia": "gemini",
+   "ja": "店内のジンジャーブレッド人形を探すとクッキー無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -630,13 +630,13 @@
    },
    "sum": {
     "store": "EltaMD",
-    "item": "顔用日焼け止めサンプル",
-    "cond": "対象者限定",
-    "what": "無料サンプル",
+    "item": "EltaMDの顔用日焼け止めサンプル",
+    "cond": "対象者のみ",
+    "what": "日焼け止め試供",
     "where": "オンライン"
    },
-   "ja": "顔用日焼け止めサンプル",
-   "jaVia": "gemini",
+   "ja": "EltaMDの顔用日焼け止めサンプル",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -737,13 +737,13 @@
    },
    "sum": {
     "store": "Epic Games",
-    "item": "PCゲーム",
+    "item": "Epic Gamesストアの無料PCゲーム",
     "when": "〜12/17",
-    "what": "無料PCゲーム",
+    "what": "PCゲーム無料",
     "where": "Epic Games"
    },
-   "ja": "PCゲーム",
-   "jaVia": "gemini",
+   "ja": "Epic Gamesストアの無料PCゲーム",
+   "jaVia": "claude",
    "date": "2026-12-17"
   },
   {
@@ -877,14 +877,14 @@
    },
    "sum": {
     "store": "Burger King",
-    "item": "スヌーピー柄ホリデーニット帽",
-    "when": "12/14",
-    "cond": "先着10万名・購入不要",
-    "what": "無料ニット帽",
+    "item": "BKでスヌーピーのホリデーニット帽を10万個配布",
+    "when": "12/14(月)",
+    "cond": "購入不要・先着10万個",
+    "what": "スヌーピー帽",
     "where": "Burger King"
    },
-   "ja": "スヌーピー柄ホリデーニット帽",
-   "jaVia": "gemini",
+   "ja": "BKでスヌーピーのホリデーニット帽を10万個配布",
+   "jaVia": "claude",
    "date": "2026-12-14"
   },
   {
@@ -1225,13 +1225,13 @@
    },
    "sum": {
     "store": "Burger King",
-    "item": "スヌーピーニット帽",
-    "when": "12/14",
-    "what": "無料ニット帽",
+    "item": "Burger Kingでスヌーピーのニット帽無料",
+    "when": "12/14(月)",
+    "what": "スヌーピー帽",
     "where": "Burger King"
    },
-   "ja": "スヌーピーニット帽",
-   "jaVia": "gemini",
+   "ja": "Burger Kingでスヌーピーのニット帽無料",
+   "jaVia": "claude",
    "date": "2026-12-14"
   },
   {
@@ -1575,13 +1575,13 @@
    },
    "sum": {
     "store": "Arby's",
-    "item": "サンドイッチ1個買うともう1個無料",
+    "item": "Arby'sのサンドイッチ1つ買うと1つ無料",
     "when": "〜12/13",
     "what": "BOGOサンド",
     "where": "Arby's"
    },
-   "ja": "サンドイッチ1個買うともう1個無料",
-   "jaVia": "gemini",
+   "ja": "Arby'sのサンドイッチ1つ買うと1つ無料",
+   "jaVia": "claude",
    "date": "2026-12-13"
   },
   {
@@ -1645,13 +1645,13 @@
    },
    "sum": {
     "store": "Neutrogena",
-    "item": "メイク落としシートのサンプル",
-    "cond": "対象者限定",
-    "what": "無料サンプル",
+    "item": "Neutrogenaメイク落としシートの試供品",
+    "cond": "対象者のみ",
+    "what": "拭き取りサンプル",
     "where": "オンライン"
    },
-   "ja": "メイク落としシートのサンプル",
-   "jaVia": "gemini",
+   "ja": "Neutrogenaメイク落としシートの試供品",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2056,12 +2056,12 @@
    },
    "sum": {
     "store": "Maison Francis Kurkdjian",
-    "item": "香水の無料サンプル",
-    "what": "無料サンプル",
-    "where": "Maison Francis"
+    "item": "Maison Francis Kurkdjianの香水サンプル",
+    "what": "香水サンプル",
+    "where": "オンライン"
    },
-   "ja": "香水の無料サンプル",
-   "jaVia": "gemini",
+   "ja": "Maison Francis Kurkdjianの香水サンプル",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2091,12 +2091,12 @@
    },
    "sum": {
     "store": "Moonpig",
-    "item": "グリーティングカード1枚",
-    "what": "無料カード",
+    "item": "Moonpigのグリーティングカード1枚無料",
+    "what": "カード無料",
     "where": "Moonpig"
    },
-   "ja": "グリーティングカード1枚",
-   "jaVia": "gemini",
+   "ja": "Moonpigのグリーティングカード1枚無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2263,13 +2263,13 @@
    },
    "sum": {
     "store": "Moonpig",
-    "item": "グリーティングカード",
+    "item": "新規登録でMoonpigのカード1枚無料",
     "cond": "新規アカウント",
-    "what": "無料カード",
+    "what": "カード無料",
     "where": "Moonpig"
    },
-   "ja": "グリーティングカード",
-   "jaVia": "gemini",
+   "ja": "新規登録でMoonpigのカード1枚無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2947,12 +2947,12 @@
    "freebie": null,
    "sum": {
     "store": "Sony",
-    "item": "プレミアムヘッドホンがさらに$20安",
-    "what": "ヘッドホン特価",
+    "item": "Sonyの高級ヘッドホンがBF比さらに$20安",
+    "what": "ヘッドホン値下げ",
     "where": "Sony"
    },
-   "ja": "プレミアムヘッドホンがさらに$20安",
-   "jaVia": "gemini",
+   "ja": "Sonyの高級ヘッドホンがBF比さらに$20安",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -3119,12 +3119,12 @@
    },
    "sum": {
     "store": "JiMMYBAR!",
-    "item": "クリアチン＆プロテインバー4パック",
-    "what": "無料バー4個",
+    "item": "クレアチン入りプロテインバー4個無料",
+    "what": "バー4個無料",
     "where": "JiMMYBAR!"
    },
-   "ja": "クリアチン＆プロテインバー4パック",
-   "jaVia": "gemini",
+   "ja": "クレアチン入りプロテインバー4個無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -4115,13 +4115,14 @@
    },
    "sum": {
     "store": "Murphy USA",
-    "item": "ドリンクまたはストリングチーズ",
+    "item": "Murphy USA 30日間の特典で飲み物かチーズ無料",
     "when": "30日間",
-    "what": "無料ドリンク",
-    "where": "Murphy USA"
+    "what": "ドリンク無料",
+    "where": "Murphy USA",
+    "cond": "アプリ"
    },
-   "ja": "ドリンクまたはストリングチーズ",
-   "jaVia": "gemini",
+   "ja": "Murphy USA 30日間の特典で飲み物かチーズ無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -4593,13 +4594,13 @@
    },
    "sum": {
     "store": "Curology",
-    "item": "スキンケアセット＋無料ギフト2点",
-    "cond": "送料無料$14.95",
-    "what": "スキンケアセット",
+    "item": "Curologyスキンケア$14.95＋ギフト2点",
+    "cond": "送料込み",
+    "what": "$14.95セット",
     "where": "Curology"
    },
-   "ja": "スキンケアセット＋無料ギフト2点",
-   "jaVia": "gemini",
+   "ja": "Curologyスキンケア$14.95＋ギフト2点",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -4902,14 +4903,14 @@
    },
    "sum": {
     "store": "Shake Shack",
-    "item": "チキンシャック",
+    "item": "$10以上の注文でChicken Shack無料",
     "when": "〜12/14",
     "cond": "$10以上注文",
-    "what": "無料チキンサンド",
+    "what": "チキンサンド",
     "where": "Shake Shack"
    },
-   "ja": "チキンシャック",
-   "jaVia": "gemini",
+   "ja": "$10以上の注文でChicken Shack無料",
+   "jaVia": "claude",
    "date": "2026-12-14"
   },
   {
@@ -5708,12 +5709,12 @@
    },
    "sum": {
     "store": "Texas Roadhouse",
-    "item": "アペタイザー無料・早割$12.99",
-    "what": "無料前菜",
+    "item": "Texas Roadhouseの早割$12.99と前菜無料",
+    "what": "前菜無料",
     "where": "Texas Roadhouse"
    },
-   "ja": "アペタイザー無料・早割$12.99",
-   "jaVia": "gemini",
+   "ja": "Texas Roadhouseの早割$12.99と前菜無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -5774,12 +5775,12 @@
     "when": null
    },
    "sum": {
-    "item": "パップカップや無料サンプルなど",
-    "what": "無料ペット用品",
-    "where": "各店舗"
+    "item": "パップカップ・サンプルなどペット向け無料まとめ",
+    "what": "ペット無料品",
+    "where": "各店"
    },
-   "ja": "パップカップや無料サンプルなど",
-   "jaVia": "gemini",
+   "ja": "パップカップ・サンプルなどペット向け無料まとめ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -6745,12 +6746,13 @@
    },
    "sum": {
     "store": "Walmart",
-    "item": "Glade 季節の香り製品",
-    "what": "無料Glade製品",
-    "where": "Walmart"
+    "item": "WalmartでGladeの季節の香りが無料〜格安",
+    "what": "Glade芳香剤",
+    "where": "Walmart",
+    "cond": "店頭・オンライン"
    },
-   "ja": "Glade 季節の香り製品",
-   "jaVia": "gemini",
+   "ja": "WalmartでGladeの季節の香りが無料〜格安",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -7105,12 +7107,12 @@
    },
    "sum": {
     "store": "Audible",
-    "item": "4ヶ月間月額99¢＋$20ボーナス",
-    "what": "月額99¢＋特典",
+    "item": "Audible4か月月99¢＋$20ボーナス",
+    "what": "4か月99¢",
     "where": "Audible"
    },
-   "ja": "4ヶ月間月額99¢＋$20ボーナス",
-   "jaVia": "gemini",
+   "ja": "Audible4か月月99¢＋$20ボーナス",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -8432,12 +8434,13 @@
    "eventNews": false,
    "sum": {
     "store": "Midtown Park",
-    "item": "毎週土曜のファーマーズマーケット",
-    "when": "12/12(土)・毎週土曜",
+    "item": "ブラゾス郡のファーマーズマーケット(毎週土曜)",
+    "when": "12/12(土) 毎週土曜",
     "what": "朝市",
-    "where": "Midtown Park"
+    "where": "Midtown Park",
+    "cond": "入場無料"
    },
-   "ja": "毎週土曜のファーマーズマーケット",
+   "ja": "ブラゾス郡のファーマーズマーケット(毎週土曜)",
    "jaVia": "claude-ev",
    "outing": [
     "公園・屋外",
@@ -8516,13 +8519,13 @@
    "eventNews": false,
    "sum": {
     "store": "Wonderful Words Bookshoppe",
-    "item": "ミセス・クロースとサンタへの手紙を書く工作の会",
+    "item": "ミセス・クロースとサンタへの手紙を書く工作会",
     "when": "12/12(土)",
     "cond": "子供向け",
-    "what": "サンタへの手紙",
+    "what": "サンタへ手紙",
     "where": "Wonderful Words"
    },
-   "ja": "ミセス・クロースとサンタへの手紙を書く工作の会",
+   "ja": "ミセス・クロースとサンタへの手紙を書く工作会",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ",
@@ -8559,12 +8562,12 @@
    "eventNews": false,
    "sum": {
     "store": "Midtown Park",
-    "item": "Midtown Parkの日曜マーケット",
+    "item": "ミッドタウン公園の日曜マーケット",
     "when": "12/13(日)",
     "what": "日曜マーケット",
     "where": "Midtown Park"
    },
-   "ja": "Midtown Parkの日曜マーケット",
+   "ja": "ミッドタウン公園の日曜マーケット",
    "jaVia": "claude-ev",
    "outing": [
     "公園・屋外",
@@ -8603,7 +8606,7 @@
     "store": "Casa Monarca",
     "item": "サンタと一緒に夕食を楽しむ会",
     "when": "12/15(火)",
-    "cond": "家族向け",
+    "cond": "子供向け・有料",
     "what": "サンタと夕食",
     "where": "Casa Monarca"
    },
@@ -8643,13 +8646,13 @@
    "eventNews": false,
    "sum": {
     "store": "Wonderful Words Bookshoppe",
-    "item": "「ポーラー・エクスプレス」のパジャマパーティー",
+    "item": "ポーラーエクスプレスのパジャマパーティー",
     "when": "12/15(火)",
     "cond": "子供向け",
     "what": "パジャマ会",
     "where": "Wonderful Words"
    },
-   "ja": "「ポーラー・エクスプレス」のパジャマパーティー",
+   "ja": "ポーラーエクスプレスのパジャマパーティー",
    "jaVia": "claude-ev",
    "outing": [
     "子供向け"
@@ -8686,9 +8689,9 @@
    "sum": {
     "store": "Wonderful Words Bookshoppe",
     "item": "クリスマスの読み聞かせと工作の夜",
-    "when": "12/15(火)",
+    "when": "12/15(火) 夜",
     "cond": "子供向け",
-    "what": "読み聞かせと工作",
+    "what": "読み聞かせ工作",
     "where": "Wonderful Words"
    },
    "ja": "クリスマスの読み聞かせと工作の夜",
@@ -8801,12 +8804,12 @@
    },
    "sum": {
     "store": "Fortnite",
-    "item": "ゲーム内コスメや報酬など",
-    "what": "無料アイテム",
+    "item": "Fortniteの無料コスメ・報酬まとめ",
+    "what": "ゲーム内特典",
     "where": "Fortnite"
    },
-   "ja": "ゲーム内コスメや報酬など",
-   "jaVia": "gemini",
+   "ja": "Fortniteの無料コスメ・報酬まとめ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -9247,14 +9250,14 @@
    },
    "sum": {
     "store": "Hi-Chew",
-    "item": "日替わり無料ギフト",
+    "item": "Hi-Chewの12日間キャンペーンで毎日無料ギフト",
     "when": "〜12/18",
-    "cond": "毎日実施",
-    "what": "無料ギフト",
+    "cond": "毎日新しい景品",
+    "what": "日替わり景品",
     "where": "Hi-Chew"
    },
-   "ja": "日替わり無料ギフト",
-   "jaVia": "gemini",
+   "ja": "Hi-Chewの12日間キャンペーンで毎日無料ギフト",
+   "jaVia": "claude",
    "date": "2026-12-18"
   },
   {
@@ -9691,14 +9694,14 @@
     "when": null
    },
    "sum": {
-    "store": "Nexgard",
-    "item": "犬・猫用KONGおもちゃ",
+    "store": "NexGard",
+    "item": "NexGardのPaw Promise登録でKONG玩具無料",
     "cond": "Paw Promise登録",
-    "what": "無料ペット玩具",
-    "where": "オンライン"
+    "what": "KONG玩具",
+    "where": "NexGard"
    },
-   "ja": "犬・猫用KONGおもちゃ",
-   "jaVia": "gemini",
+   "ja": "NexGardのPaw Promise登録でKONG玩具無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -10343,12 +10346,12 @@
    },
    "sum": {
     "store": "KONG",
-    "item": "犬用・猫用おもちゃ",
-    "what": "無料ペット玩具",
+    "item": "犬・猫用KONGおもちゃが無料",
+    "what": "KONG玩具",
     "where": "オンライン"
    },
-   "ja": "犬用・猫用おもちゃ",
-   "jaVia": "gemini",
+   "ja": "犬・猫用KONGおもちゃが無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -11137,12 +11140,12 @@
    },
    "sum": {
     "store": "Whatnot",
-    "item": "$25分のクレジット",
-    "what": "無料クレジット",
+    "item": "Whatnotで$25分のクレジット無料",
+    "what": "$25クレジット",
     "where": "Whatnot"
    },
-   "ja": "$25分のクレジット",
-   "jaVia": "gemini",
+   "ja": "Whatnotで$25分のクレジット無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -11843,13 +11846,13 @@
    },
    "sum": {
     "store": "Shutterfly",
-    "item": "写真入りカスタムカード10枚",
-    "cond": "送料要負担",
-    "what": "無料カード",
+    "item": "写真入りカード10枚無料(送料のみ)",
+    "cond": "送料は自己負担",
+    "what": "写真カード10枚",
     "where": "Shutterfly"
    },
-   "ja": "写真入りカスタムカード10枚",
-   "jaVia": "gemini",
+   "ja": "写真入りカード10枚無料(送料のみ)",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -17310,13 +17313,13 @@
    },
    "sum": {
     "store": "Kohl's",
-    "item": "最大$100分のKohl's Cash",
+    "item": "クリスマス前の毎週末に最大$100のKohl's Cash",
     "when": "クリスマス前の毎週末",
-    "what": "無料キャッシュ",
+    "what": "最大$100還元",
     "where": "Kohl's"
    },
-   "ja": "最大$100分のKohl's Cash",
-   "jaVia": "gemini",
+   "ja": "クリスマス前の毎週末に最大$100のKohl's Cash",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -18113,13 +18116,13 @@
    },
    "sum": {
     "store": "Starbucks",
-    "item": "$10スターバックスeギフト",
+    "item": "Xfinityリワード会員にスタバ$10eギフト無料",
     "cond": "Xfinityリワード会員",
     "what": "スタバ$10券",
-    "where": "オンライン"
+    "where": "Xfinity"
    },
-   "ja": "$10スターバックスeギフト",
-   "jaVia": "gemini",
+   "ja": "Xfinityリワード会員にスタバ$10eギフト無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -19525,7 +19528,7 @@
     "when": "12/13(日) 16時〜12/17",
     "cond": "家族向け",
     "what": "ホリデー散策",
-    "where": "ブライアン旧市街"
+    "where": "ダウンタウンBryan"
    },
    "ja": "ブライアン旧市街のホリデーストロール(〜12/17)",
    "jaVia": "claude-ev",
@@ -21733,13 +21736,13 @@
    },
    "sum": {
     "store": "JCPenney",
-    "item": "レゴスノーマンオーナメント",
-    "cond": "キッズゾーン",
-    "what": "無料レゴ",
+    "item": "JCPenneyキッズゾーンでレゴの雪だるま飾り作り",
+    "cond": "子供向け・無料",
+    "what": "雪だるま工作",
     "where": "JCPenney"
    },
-   "ja": "レゴスノーマンオーナメント",
-   "jaVia": "gemini",
+   "ja": "JCPenneyキッズゾーンでレゴの雪だるま飾り作り",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -30211,14 +30214,14 @@
    "event": null,
    "eventNews": false,
    "sum": {
-    "store": "Bryan",
-    "item": "ホリデー仕様のマーケット",
-    "when": "12/12(土)・12/13(日) 11時",
-    "cond": "屋外マーケット",
-    "what": "ホリデー市",
-    "where": "Bryan"
+    "store": "Legends Event Center",
+    "item": "ホリデーマーケット(12/12・13の2日間)",
+    "when": "12/12(土) 11時〜",
+    "cond": "家族向け",
+    "what": "冬のマーケット",
+    "where": "Legends Event …"
    },
-   "ja": "ホリデー仕様のマーケット",
+   "ja": "ホリデーマーケット(12/12・13の2日間)",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -30296,13 +30299,13 @@
    "eventNews": false,
    "sum": {
     "store": "Historic Downtown Bryan",
-    "item": "旧市街を電飾の山車が進むクリスマスパレード",
+    "item": "ブライアン旧市街のイルミネーションパレード",
     "when": "12/17(木) 19時",
-    "cond": "家族向け",
+    "cond": "無料・家族向け",
     "what": "光のパレード",
-    "where": "ブライアン旧市街"
+    "where": "ダウンタウンBryan"
    },
-   "ja": "旧市街を電飾の山車が進むクリスマスパレード",
+   "ja": "ブライアン旧市街のイルミネーションパレード",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -36348,13 +36351,15 @@
    "gift": {
     "grocery": false
    },
-   "ja": "CVS：対象のギフトカード（Zillions、Chipotle、DoorDashなど）を75ドル以上ご購入いただくと、15ドルのExtraBucksを差し上げます",
-   "jaVia": "mymemory",
+   "ja": "CVSで対象ギフトカード$75購入で$15 ExtraBucks",
+   "jaVia": "claude",
    "sum": {
-    "store": "CVS・Chipotle",
-    "item": "CVS：対象のギフトカード（Zillions、Chipotle、DoorDashなど）を75ドル以上ご購入いただくと、15ドルのExtraBucksを差し上げます",
+    "store": "CVS",
+    "item": "CVSで対象ギフトカード$75購入で$15 ExtraBucks",
     "when": "",
-    "cond": ""
+    "cond": "対象カードのみ",
+    "what": "$75で$15還元",
+    "where": "CVS"
    },
    "date": null
   },
@@ -43144,13 +43149,15 @@
     "grocery": false
    },
    "date": null,
-   "ja": "DoorDash DashPassメンバー：DoorDashギフトカードが20%オフ",
-   "jaVia": "mymemory",
+   "ja": "DashPass会員はDoorDashギフトカード20%オフ",
+   "jaVia": "claude",
    "sum": {
     "store": "DoorDash",
-    "item": "DoorDash DashPassメンバー：DoorDashギフトカードが20%オフ",
+    "item": "DashPass会員はDoorDashギフトカード20%オフ",
     "when": "",
-    "cond": "会員限定"
+    "cond": "DashPass会員",
+    "what": "2割引",
+    "where": "DoorDash"
    }
   },
   {
@@ -48931,7 +48938,7 @@
    "expires": "2027-05-16",
    "thumb": null,
    "noAlert": true,
-   "localDate": "2026-12-08",
+   "localDate": "2026-12-12",
    "calendar": true,
    "hot": false,
    "stores": [],
@@ -48947,13 +48954,13 @@
    "eventNews": false,
    "sum": {
     "store": "George H.W. Bush Presidential…",
-    "item": "アメリカの歩みをたどる特別展(〜2027/5/16)",
+    "item": "ブッシュ大統領図書館・博物館の米国史特別展",
     "when": "〜2027/5/16",
     "what": "米国史の特別展",
-    "where": "ブッシュ図書館博物館",
-    "cond": "入館料は要確認"
+    "where": "ブッシュ図書館",
+    "cond": "博物館の展示"
    },
-   "ja": "アメリカの歩みをたどる特別展(〜2027/5/16)",
+   "ja": "ブッシュ大統領図書館・博物館の米国史特別展",
    "jaVia": "claude-ev",
    "outing": [
     "エンタメ"
@@ -48962,6 +48969,169 @@
    "freebie": null,
    "region": "College Station",
    "family": true
+  },
+  {
+   "id": "9878f5eb7464",
+   "title": "Rudolph The Red-Nosed Reindeer at The Theatre Company",
+   "link": "https://www.destinationbryan.com/events/rudolph-the-rednosed-reindeer-at-theatre-company-matinee/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-11T23:32Z",
+   "firstSeen": "2026-12-11T23:32Z",
+   "expires": "2026-12-13",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-12",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Arts & Culture"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "The Theatre Company of Bryan/…",
+    "item": "赤鼻のトナカイ・ルドルフの家族向け舞台",
+    "when": "12/12(土)・13(日)",
+    "cond": "有料・家族向け",
+    "what": "ルドルフの劇",
+    "where": "Theatre Company"
+   },
+   "ja": "赤鼻のトナカイ・ルドルフの家族向け舞台",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "b7ce23343b0f",
+   "title": "Holiday Porch Stroll in East-Side Historic District",
+   "link": "https://www.destinationbryan.com/events/the-east-side-historic-district-presents-the-holiday-porch-stroll-2/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-11T23:32Z",
+   "firstSeen": "2026-12-11T23:32Z",
+   "expires": "2026-12-13",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-13",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Holiday Events"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Heritage Park",
+    "item": "歴史地区の家々のホリデー飾りを歩いて見る催し",
+    "when": "12/13(日) 16時",
+    "cond": "家族向け",
+    "what": "飾り付け散策",
+    "where": "Heritage Park"
+   },
+   "ja": "歴史地区の家々のホリデー飾りを歩いて見る催し",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-13"
+  },
+  {
+   "id": "d615131d5357",
+   "title": "Brazos Valley Lyrical Opera's Holiday Performance at St. Andrew's",
+   "link": "https://www.destinationbryan.com/events/brazos-valley-lyrical-opera-christmas-favorites/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-11T23:32Z",
+   "firstSeen": "2026-12-11T23:32Z",
+   "expires": "2026-12-13",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-13",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Live Music"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "St. Andrew's Episcopal Church",
+    "item": "地元オペラ団のクリスマス名曲コンサート",
+    "when": "12/13(日)",
+    "what": "クリスマス歌",
+    "where": "St. Andrew's教会"
+   },
+   "ja": "地元オペラ団のクリスマス名曲コンサート",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-13"
+  },
+  {
+   "id": "80200dab6f9f",
+   "title": "\"The Grinch\" at The Queen Theatre",
+   "link": "https://www.destinationbryan.com/events/the-grinch-at-the-queen-theatre/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-11T23:32Z",
+   "firstSeen": "2026-12-11T23:32Z",
+   "expires": "2026-12-16",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-16",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Arts & Culture"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "The Queen Theatre",
+    "item": "映画「グリンチ」の上映会",
+    "when": "12/16(水)",
+    "cond": "家族向け",
+    "what": "グリンチ上映",
+    "where": "Queen Theatre"
+   },
+   "ja": "映画「グリンチ」の上映会",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-16"
   }
  ]
 }
