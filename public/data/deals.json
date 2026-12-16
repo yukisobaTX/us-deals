@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-16T06:35Z",
- "count": 1271,
+ "updated": "2026-12-16T09:58Z",
+ "count": 1274,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 31
+   "added": 4
   },
   "h2s-free": {
    "read": 100,
-   "added": 22
+   "added": 23
   },
   "doc": {
    "read": 15,
-   "added": 3
+   "added": 1
   },
   "ffp": {
    "read": 20,
-   "added": 3
+   "added": 4
   },
   "msm": {
    "read": 75,
-   "added": 18
+   "added": 4
   },
   "tfg": {
    "read": 40,
-   "added": 17
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -55,11 +55,12 @@
    "added": 0
   },
   "ja": {
-   "gemini": 25,
+   "gemini": 0,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 1,
-   "model": "gemini-flash-latest"
+   "geminiToday": 2,
+   "model": "gemini-flash-latest",
+   "geminiError": "HTTP Error 503: Service Unavailable {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}"
   }
  },
  "errors": [],
@@ -95,6 +96,41 @@
     "item": "ベッドシーツオーガナイザー4枚セットが、Amazonプライム会員なら送料込みでわずか$19.94",
     "when": "",
     "cond": "会員限定"
+   },
+   "date": null
+  },
+  {
+   "id": "2a6ccae593db",
+   "title": "TWO Elizabeth Arden Fragrance Gift Sets Only $79.80 Shipped ($178 Value) + FREE Tote",
+   "link": "https://hip2save.com/deals/elizabeth-arden-fragrance/",
+   "source": "Hip2Save",
+   "posted": "2026-12-16T04:45Z",
+   "firstSeen": "2026-12-16T09:58Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Elizabeth-Arden-gift-set-.png?resize=306,182",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "ja": "エリザベス・アーデン フレグランスギフトセット2点わずか79.80ドル（送料込）（178ドル相当）＋トートバッグ無料",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "エリザベス・アーデン フレグランスギフトセット2点わずか79.80ドル（送料込）（178ドル相当）＋トートバッグ無料",
+    "when": "",
+    "cond": ""
    },
    "date": null
   },
@@ -637,8 +673,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "eace57a91a49",
-   "date": null
+   "date": null,
+   "dup": "eace57a91a49"
   },
   {
    "id": "3e46be019c52",
@@ -774,8 +810,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "7f10f4144491",
-   "date": null
+   "date": null,
+   "dup": "7f10f4144491"
   },
   {
    "id": "13a75ac564c2",
@@ -1192,8 +1228,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "bac358ce8d51",
-   "date": null
+   "date": null,
+   "dup": "bac358ce8d51"
   },
   {
    "id": "c4c1d21a818d",
@@ -2247,6 +2283,38 @@
    "date": null
   },
   {
+   "id": "bb1086febb75",
+   "title": "Christmas Icon Glasses 2-Pack Just $6.88 on Walmart.com (Only $3.44 Each)",
+   "link": "https://hip2save.com/deals/walmart-icon-glasses/",
+   "source": "Hip2Save",
+   "posted": "2026-12-15T18:07Z",
+   "firstSeen": "2026-12-16T09:58Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/christmas-icon-glass.png?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Walmart",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "ea0463040c0b",
    "title": "Chupa Chups Sour Lollipops 25-Count Only $2.48 Shipped on Amazon",
    "link": "https://hip2save.com/deals/chupa-chups-lollipops/",
@@ -3206,6 +3274,38 @@
    },
    "date": null,
    "dup": "d494deb26359"
+  },
+  {
+   "id": "5f62fe0ee45b",
+   "title": "Campbell’s Condensed Cream of Chicken Soup 4-Pack only $2.75 shipped, plus more!",
+   "link": "https://moneysavingmom.com/campbells-condensed-cream-soup-deal/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-15T15:23Z",
+   "firstSeen": "2026-12-16T09:58Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Campbells-Cream-of-Chicken-4-Pack.jpg",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "79987f0282e0",
@@ -13574,8 +13674,7 @@
     "item": "カメラ付きスマートバードフィーダーがAmazonでわずか35.xxドル（通常価格100ドル）",
     "when": "",
     "cond": ""
-   },
-   "dup": "86234925744e"
+   }
   },
   {
    "id": "642e63a33bfb",
@@ -20658,8 +20757,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "7ce48c5ab576"
+   "date": null
   },
   {
    "id": "06cf67d7d937",
@@ -39309,8 +39407,7 @@
     "item": "*大人気* PrettyCareロボット掃除機＆モップコンボが送料込みでわずか$71.99（通常価格$180）！",
     "when": "",
     "cond": ""
-   },
-   "dup": "9be0e204511e"
+   }
   },
   {
    "id": "cb961dae42f5",
@@ -41890,8 +41987,7 @@
     "what": "Skimsセール",
     "where": "Skims"
    },
-   "date": null,
-   "dup": "9ee15e3922a6"
+   "date": null
   },
   {
    "id": "28b4f04a5324",
@@ -42360,8 +42456,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "230dcfebd791"
+   "date": null
   },
   {
    "id": "cd4fcf4e3449",
@@ -42618,8 +42713,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "3bfe14ecb06e"
+   "date": null
   },
   {
    "id": "ac38be4a3b01",
