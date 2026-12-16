@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T09:58Z",
+ "updated": "2026-12-16T10:19Z",
  "count": 1274,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 4
+   "added": 2
   },
   "h2s-free": {
    "read": 100,
@@ -20,7 +20,7 @@
   },
   "msm": {
    "read": 75,
-   "added": 4
+   "added": 3
   },
   "tfg": {
    "read": 40,
@@ -47,7 +47,7 @@
    "added": 0
   },
   "tib": {
-   "read": 25,
+   "read": 0,
    "added": 0
   },
   "mnn": {
@@ -55,15 +55,17 @@
    "added": 0
   },
   "ja": {
-   "gemini": 0,
+   "gemini": 25,
    "geminiEvent": 0,
-   "mymemory": 25,
-   "geminiToday": 2,
+   "mymemory": 0,
+   "geminiToday": 3,
    "model": "gemini-flash-latest",
-   "geminiError": "HTTP Error 503: Service Unavailable {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}"
+   "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
- "errors": [],
+ "errors": [
+  "The Impulsive Buy: https://www.theimpulsivebuy.com/wordpress/feed/: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
   {
    "id": "922b5cbe6cae",
@@ -124,13 +126,15 @@
     "kind": "coupon",
     "when": null
    },
-   "ja": "エリザベス・アーデン フレグランスギフトセット2点わずか79.80ドル（送料込）（178ドル相当）＋トートバッグ無料",
-   "jaVia": "mymemory",
+   "ja": "香水セット2個で$79.80",
+   "jaVia": "gemini",
    "sum": {
-    "store": "",
-    "item": "エリザベス・アーデン フレグランスギフトセット2点わずか79.80ドル（送料込）（178ドル相当）＋トートバッグ無料",
+    "store": "Elizabeth Arden",
+    "item": "香水セット2個で$79.80",
     "when": "",
-    "cond": ""
+    "cond": "送料無料、無料トート付き",
+    "what": "香水セット値引き",
+    "where": "オンライン"
    },
    "date": null
   },
