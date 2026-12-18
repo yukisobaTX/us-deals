@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T02:47Z",
- "count": 1326,
+ "updated": "2026-12-18T09:40Z",
+ "count": 1311,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 0
+   "added": 2
   },
   "h2s-free": {
    "read": 100,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 0
+   "added": 1
   },
   "cstx": {
    "read": 5,
@@ -47,7 +47,7 @@
    "added": 0
   },
   "tib": {
-   "read": 25,
+   "read": 0,
    "added": 0
   },
   "mnn": {
@@ -56,14 +56,117 @@
   },
   "ja": {
    "gemini": 24,
-   "geminiEvent": 0,
-   "mymemory": 25,
-   "geminiToday": 6,
-   "model": "gemini-flash-latest"
+   "geminiEvent": 1,
+   "mymemory": 0,
+   "geminiToday": 2,
+   "model": "gemini-flash-latest",
+   "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
- "errors": [],
+ "errors": [
+  "The Impulsive Buy: https://www.theimpulsivebuy.com/wordpress/feed/: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
+  {
+   "id": "e185b2a35528",
+   "title": "Area Law Enforcement Agencies Offer Tips To Stay Safe This Holiday Season",
+   "link": "https://wtaw.com/area-law-enforcement-agencies-offer-tips-to-stay-safe-this-holiday-season/",
+   "source": "WTAW(カレッジステーション)",
+   "posted": "2026-12-18T05:56Z",
+   "firstSeen": "2026-12-18T09:40Z",
+   "expires": null,
+   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/17235433/LawEnforcementx5-300x169.jpg",
+   "noAlert": true,
+   "region": "College Station",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "freebie": null,
+   "sum": {
+    "item": "ホリデーシーズンの防犯・安全対策アドバイス",
+    "what": "防犯の呼びかけ"
+   },
+   "ja": "ホリデーシーズンの防犯・安全対策アドバイス",
+   "jaVia": "gemini-ev",
+   "date": null
+  },
+  {
+   "id": "acc90f7ccf33",
+   "title": "Neutrogena Makeup Remover Wipes 7-Count Only $1 Shipped on Amazon (Easy Stocking Stuffer!)",
+   "link": "https://hip2save.com/deals/neutrogena-makeup-remover/",
+   "source": "Hip2Save",
+   "posted": "2026-12-18T04:40Z",
+   "firstSeen": "2026-12-18T09:40Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2022/08/neutrogena-make-up-remover-towlettes-1.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "f72fd19a99a6",
+   "title": "Solve Your Next Mystery! Popular Murdle Puzzle Books from $7.72 on Amazon (Reg. $16)",
+   "link": "https://hip2save.com/deals/murdle-book/",
+   "source": "Hip2Save",
+   "posted": "2026-12-18T03:00Z",
+   "firstSeen": "2026-12-18T09:40Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/05/murdle-books-3.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 52,
+   "price": 7.72,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "683d11358680",
    "title": "Scott Toilet Paper 36-Count Triple Rolls Just $11 Shipped on Amazon",
@@ -1164,79 +1267,6 @@
    }
   },
   {
-   "id": "454e7543059b",
-   "title": "Paris Baguette Deals | Free Pastry w/ Beverage Purchase – Today Only!",
-   "link": "https://thefreebieguy.com/paris-baguette-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-17T19:20Z",
-   "firstSeen": "2026-12-17T22:49Z",
-   "expires": "2026-12-17",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Paris-Baguette-840x630.png",
-   "hot": true,
-   "stores": [
-    "Paris Baguette"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-17"
-   },
-   "sum": {
-    "store": "Paris Baguette",
-    "item": "ペストリー",
-    "when": "12/17",
-    "cond": "ドリンク購入",
-    "what": "無料ペストリー",
-    "where": "Paris Baguette"
-   },
-   "ja": "ペストリー",
-   "jaVia": "gemini",
-   "date": "2026-12-17"
-  },
-  {
-   "id": "3651a8980319",
-   "title": "10 Random Things We Bought on Amazon Today (Tons of Last-Minute Gift Ideas!)",
-   "link": "https://hip2save.com/product-reviews/best-things-to-buy-on-amazon/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T19:19Z",
-   "firstSeen": "2026-12-17T22:49Z",
-   "expires": "2026-12-17",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/amazon-boxes.jpeg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-17",
-   "ja": "今日Amazonで購入した10のランダムなアイテム（直前でも間に合うギフトのアイデアがたくさん！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "今日Amazonで購入した10のランダムなアイテム（直前でも間に合うギフトのアイデアがたくさん！）",
-    "when": "12/17(木)まで",
-    "cond": ""
-   }
-  },
-  {
    "id": "4ff4e8caa3c1",
    "title": "5-Foot Giant Elf on the Shelf Dolls Only $74.50 Shipped on Lowes.com (Reg. $149)",
    "link": "https://hip2save.com/deals/life-size-elf-on-the-shelf/",
@@ -2243,40 +2273,6 @@
    "date": null
   },
   {
-   "id": "0615c7c78676",
-   "title": "Casaluna Gift Set Only $15 on Target.com (Reg. $25) – Today Only!",
-   "link": "https://hip2save.com/deals/casaluna-gift-set/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T16:53Z",
-   "firstSeen": "2026-12-17T18:28Z",
-   "expires": "2026-12-17",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/casaluna-giftset.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": 15.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "CasalunaギフトセットがTarget.comでたったの$15（通常価格 25ドル）– 今日限り！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "CasalunaギフトセットがTarget.comでたったの$15（通常価格 25ドル）– 今日限り！",
-    "when": "12/17(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-17"
-  },
-  {
    "id": "36afbb8c3afc",
    "title": "Did You Score This $10 Off $20 Amazon Grocery Offer?",
    "link": "https://hip2save.com/deals/amazon-grocery-promo/",
@@ -2863,43 +2859,6 @@
    }
   },
   {
-   "id": "e84a5e0269b5",
-   "title": "Macy’s Beauty Sale = THREE Free Gifts w/ Coach Fragrance Purchase (Today Only!)",
-   "link": "https://hip2save.com/deals/macys-beauty-sale/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T15:06Z",
-   "firstSeen": "2026-12-17T18:28Z",
-   "expires": "2026-12-17",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/coach.jpg?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-17"
-   },
-   "sum": {
-    "store": "Macy's",
-    "item": "無料ギフト3点",
-    "when": "12/17",
-    "cond": "Coach香水購入",
-    "what": "無料ギフト3点",
-    "where": "Macy's"
-   },
-   "ja": "無料ギフト3点",
-   "jaVia": "gemini",
-   "date": "2026-12-17"
-  },
-  {
    "id": "0b8e771215e2",
    "title": "Starbucks Merry Berry Frappuccino Available Now (Includes Mini Red Bow Cookie!)",
    "link": "https://hip2save.com/deals/starbucks-frappuccino/",
@@ -3346,40 +3305,6 @@
    }
   },
   {
-   "id": "3154b2d59409",
-   "title": "Today Only: Custom 8×10 Photo Book Just $8 at CVS w/ Free Same Day Pickup",
-   "link": "https://hip2save.com/deals/cvs-photo-book/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T13:43Z",
-   "firstSeen": "2026-12-17T18:28Z",
-   "expires": "2026-12-17",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Layfalt-book-on-top-of-living-room-table.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "CVS"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-17",
-   "ja": "本日限り：CVSでカスタム8×10フォトブックがわずか8ドル、当日受け取り無料",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "CVS",
-    "item": "本日限り：CVSでカスタム8×10フォトブックがわずか8ドル、当日受け取り無料",
-    "when": "12/17(木)まで",
-    "cond": ""
-   }
-  },
-  {
    "id": "b7f35f7cb4cd",
    "title": "Dollar General: 30% off Roblox Gift Cards on December 19tht!",
    "link": "https://moneysavingmom.com/dollar-general-15-off-gift-cards-today/",
@@ -3696,40 +3621,6 @@
    },
    "date": null,
    "dup": "b0d344e67707"
-  },
-  {
-   "id": "dced58a35947",
-   "title": "*HOT* 40% off Casaluna Sheets, Blankets, and Towels! {Today only}",
-   "link": "https://moneysavingmom.com/hot-40-off-casaluna-sheets-blankets-and-towels-today-only/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-17T12:53Z",
-   "firstSeen": "2026-12-17T13:11Z",
-   "expires": "2026-12-17",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Bedding-630x623.jpg",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "*お得情報* Casalunaのシーツ、ブランケット、タオルが40%オフ！{本日限り}",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "*お得情報* Casalunaのシーツ、ブランケット、タオルが40%オフ！{本日限り}",
-    "when": "12/17(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-17"
   },
   {
    "id": "a3ee24f21c94",
@@ -4279,47 +4170,6 @@
    },
    "date": null,
    "dup": "34d9f1a1e5b4"
-  },
-  {
-   "id": "1a2978a5897f",
-   "title": "What To Know Before Thursday’s Lighted Christmas Parade in Downtown Bryan",
-   "link": "https://wtaw.com/what-to-know-before-thursdays-lighted-christmas-parade-in-downtown-bryan/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-16T22:13Z",
-   "firstSeen": "2026-12-17T00:08Z",
-   "expires": "2026-12-17",
-   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/16160145/Lighted-Parade-Route-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "localDate": "2026-12-17",
-   "freebie": null,
-   "ja": "Bryan中心街の光のクリスマスパレード",
-   "jaVia": "gemini-ev",
-   "sum": {
-    "store": "Historic Downtown Bryan",
-    "item": "Bryan中心街の光のクリスマスパレード",
-    "when": "12/17(木) 夜",
-    "cond": "家族向け",
-    "what": "光のパレード",
-    "where": "Downtown Bryan"
-   },
-   "date": "2026-12-17"
   },
   {
    "id": "0540f4e9bec0",
@@ -8397,48 +8247,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "736024b3611a",
-   "title": "Downtown Bryan Holiday Stroll",
-   "link": "https://events.bryantx.gov/default/Detail/2026-12-16-0800-Downtown-Bryan-Holiday-Stroll",
-   "source": "City of Bryan",
-   "posted": "2026-12-15T23:32Z",
-   "firstSeen": "2026-12-15T23:32Z",
-   "expires": "2026-12-17",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-16",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Historic Downtown Bryan",
-    "item": "中心街のホリデー散策(店舗の催し・飾り付け)",
-    "when": "12/16(水)〜12/17(木)",
-    "cond": "家族向け",
-    "what": "ホリデー散策",
-    "where": "ブライアン中心街"
-   },
-   "ja": "中心街のホリデー散策(店舗の催し・飾り付け)",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-16",
-   "freebie": null
   },
   {
    "id": "7a7b70b1cb48",
@@ -23046,42 +22854,6 @@
    "date": null
   },
   {
-   "id": "d27b573a3935",
-   "title": "Free PC Game on the Epic Game Store through 12/17!",
-   "link": "https://thefreebieguy.com/free-pc-game-on-epic-games/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T21:25Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": "2026-12-17",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Epic-Games--840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-17"
-   },
-   "sum": {
-    "store": "Epic Games",
-    "item": "Epic Gamesストアの無料PCゲーム",
-    "when": "〜12/17",
-    "what": "PCゲーム無料",
-    "where": "Epic Games"
-   },
-   "ja": "Epic Gamesストアの無料PCゲーム",
-   "jaVia": "claude",
-   "date": "2026-12-17"
-  },
-  {
    "id": "297157c74c3e",
    "title": "Mini Magnetic Tiles 60-Count Only $10.xx on Amazon (Reg. $30)",
    "link": "https://thefreebieguy.com/soyee-magnetic-tiles/",
@@ -31402,44 +31174,6 @@
    }
   },
   {
-   "id": "8e71fe4f3a93",
-   "title": "Get FREE Nintendo Switch Games Every Day (thru December 17th!)",
-   "link": "https://moneysavingmom.com/get-free-nintendo-switch-games-every-day-thru-december-17th/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-08T16:35Z",
-   "firstSeen": "2026-12-09T00:10Z",
-   "expires": "2026-12-17",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-10.28.46-AM.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-17"
-   },
-   "sum": {
-    "store": "Nintendo Switch",
-    "item": "Switch用ゲームソフト",
-    "when": "〜12/17",
-    "cond": "日替わり",
-    "what": "無料ゲーム",
-    "where": "Nintendo"
-   },
-   "ja": "Switch用ゲームソフト",
-   "jaVia": "gemini",
-   "date": "2026-12-17",
-   "dup": "bf1666253897"
-  },
-  {
    "id": "8fb59f6d775d",
    "title": "Wonder Nation Toddler 4-Piece Pajama Sets only $8 at Walmart, plus more!",
    "link": "https://moneysavingmom.com/toddler-pajamas-walmart-deals/",
@@ -35284,43 +35018,6 @@
    "date": null
   },
   {
-   "id": "bf1666253897",
-   "title": "Nintendo Switch Owners! Score 11 FREE Games Now Through December 17th",
-   "link": "https://hip2save.com/deals/free-nintendo-switch-games/",
-   "source": "Hip2Save",
-   "posted": "2026-12-07T13:04Z",
-   "firstSeen": "2026-12-08T02:05Z",
-   "expires": "2026-12-17",
-   "thumb": "https://hip2save.com/wp-content/uploads/2020/06/Nintendo-Switch.jpg?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-17"
-   },
-   "sum": {
-    "store": "Nintendo eShop",
-    "item": "Switch向け無料ゲーム11本",
-    "when": "〜12/17",
-    "cond": "Switch所有者",
-    "what": "ゲーム11本無料",
-    "where": "Nintendo"
-   },
-   "ja": "Switch向け無料ゲーム11本",
-   "jaVia": "claude",
-   "date": "2026-12-17"
-  },
-  {
    "id": "1979d82a7db2",
    "title": "Capital One Offers: Dunkin/Wendy’s/Burger King, Spend $5 & Get $5 Back",
    "link": "https://www.doctorofcredit.com/capital-one-offers-dunkin-wendys-burger-king-spend-5-get-5-back/",
@@ -38558,48 +38255,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "54e5fd23a232",
-   "title": "Downtown Bryan Holiday Stroll",
-   "link": "https://events.bryantx.gov/default/Detail/2026-12-13-1600-Downtown-Bryan-Holiday-Stroll",
-   "source": "City of Bryan",
-   "posted": "2026-12-04T23:32Z",
-   "firstSeen": "2026-12-04T23:32Z",
-   "expires": "2026-12-17",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-13",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Holiday Events"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Historic Downtown Bryan",
-    "item": "ブライアン旧市街のホリデーストロール(〜12/17)",
-    "when": "12/13(日) 16時〜12/17",
-    "cond": "家族向け",
-    "what": "ホリデー散策",
-    "where": "ダウンタウンBryan"
-   },
-   "ja": "ブライアン旧市街のホリデーストロール(〜12/17)",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-13",
-   "freebie": null
   },
   {
    "id": "f773dcafadb4",
@@ -45091,226 +44746,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "0956b698495b",
-   "title": "How The Grinch Stole Christmas Hardcover Book Only $7.99 on Amazon (Reg. $20)",
-   "link": "https://hip2save.com/deals/how-the-grinch-stole-christmas/",
-   "source": "Hip2Save",
-   "posted": "2026-12-03T04:10Z",
-   "firstSeen": "2026-12-03T21:51Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/grinch-stole-christmas-book.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 60,
-   "price": 7.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "『グリンチ』ハードカバー本がAmazonでたったの$7.99（通常価格$20）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "『グリンチ』ハードカバー本がAmazonでたったの$7.99（通常価格$20）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "84843412611e",
-   "title": "WOW! Walmart’s Ralph Lauren-Inspired Crewneck Sweaters Just $10",
-   "link": "https://hip2save.com/deals/no-boundaries-sweater/",
-   "source": "Hip2Save",
-   "posted": "2026-12-03T03:30Z",
-   "firstSeen": "2026-12-03T21:51Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/No-Boundaries-Crewneck-Icon-Sweater.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "すごい！ウォルマートのラルフローレン風クルーネックセーターがたったの10ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "すごい！ウォルマートのラルフローレン風クルーネックセーターがたったの10ドル",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "27c4882b1c32",
-   "title": "Puffs Plus Lotion 8-Pack Only $9.58 Shipped on Amazon (Reg. $18)",
-   "link": "https://hip2save.com/deals/amazon-puffs-plus-lotion/",
-   "source": "Hip2Save",
-   "posted": "2026-12-03T03:20Z",
-   "firstSeen": "2026-12-03T21:51Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/puffs-plus-lotion-rectngle-8-pack.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 47,
-   "price": 9.58,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Puffs Plus Lotion 8パックがAmazonで送料込みわずか$9.58（通常価格$18）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Puffs Plus Lotion 8パックがAmazonで送料込みわずか$9.58（通常価格$18）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "a7f178f29de4",
-   "title": "RARE Price Drop on Our Team’s Favorite Kodak Camera (Awesome Teen Gift!)",
-   "link": "https://hip2save.com/deals/kodak-pixpro-camera/",
-   "source": "Hip2Save",
-   "posted": "2026-12-03T02:50Z",
-   "firstSeen": "2026-12-03T18:14Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Kodak-PixPro-Compact-Digital-Camera.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "当チームのお気に入りKodakカメラがまれに見る値下げ（ティーンへの最高のギフト！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "当チームのお気に入りKodakカメラがまれに見る値下げ（ティーンへの最高のギフト！）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "82cd2cef9816",
-   "title": "Downtown Bryan Holiday Stroll",
-   "link": "https://www.destinationbryan.com/events/annual/holiday-stroll-in-historic-downtown-bryan/",
-   "source": "City of Bryan",
-   "posted": "2026-12-01T23:33Z",
-   "firstSeen": "2026-12-01T23:33Z",
-   "expires": "2026-12-17",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-13",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Holiday Events"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Historic Downtown Bryan",
-    "item": "ダウンタウンのホリデー散策(〜12/17)",
-    "when": "12/13(日)〜12/17(木)",
-    "cond": "無料",
-    "what": "ホリデーストロール",
-    "where": "ダウンタウン"
-   },
-   "ja": "ダウンタウンのホリデー散策(〜12/17)",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-13",
-   "freebie": null
-  },
-  {
-   "id": "cb5b14c36b00",
-   "title": "Downtown Bryan Lighted Parade",
-   "link": "https://events.bryantx.gov/default/Detail/2026-12-17-1900-Downtown-Bryan-Lighted-Parade-Presented-by-Xfinity",
-   "source": "City of Bryan",
-   "posted": "2026-12-01T23:33Z",
-   "firstSeen": "2026-12-01T23:33Z",
-   "expires": "2026-12-17",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-17",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Holiday Events"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Historic Downtown Bryan",
-    "item": "ダウンタウン・ブライアンのクリスマス光のパレード",
-    "when": "12/17(木) 19時",
-    "cond": "家族向け",
-    "what": "光のパレード",
-    "where": "ブライアン中心街"
-   },
-   "ja": "ダウンタウン・ブライアンのクリスマス光のパレード",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-17",
-   "freebie": null
   },
   {
    "id": "abb71a95c9f1",
