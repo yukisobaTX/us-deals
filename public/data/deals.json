@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T01:44Z",
- "count": 1292,
+ "updated": "2026-12-19T02:44Z",
+ "count": 1291,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 0
+   "added": 1
   },
   "h2s-free": {
    "read": 100,
@@ -15,8 +15,8 @@
    "added": 0
   },
   "ffp": {
-   "read": 20,
-   "added": 4
+   "read": 0,
+   "added": 0
   },
   "msm": {
    "read": 75,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 0
+   "added": 1
   },
   "cstx": {
    "read": 5,
@@ -47,7 +47,7 @@
    "added": 0
   },
   "tib": {
-   "read": 25,
+   "read": 0,
    "added": 0
   },
   "mnn": {
@@ -55,15 +55,52 @@
    "added": 0
   },
   "ja": {
-   "gemini": 24,
-   "geminiEvent": 2,
-   "mymemory": 25,
-   "geminiToday": 9,
-   "model": "gemini-flash-latest"
+   "gemini": 22,
+   "geminiEvent": 1,
+   "mymemory": 0,
+   "geminiToday": 11,
+   "model": "gemini-flash-latest",
+   "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
- "errors": [],
+ "errors": [
+  "Fast Food Post: https://www.fastfoodpost.com/feed/: HTTP Error 403: Forbidden",
+  "The Impulsive Buy: https://www.theimpulsivebuy.com/wordpress/feed/: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
+  {
+   "id": "798c6b5dd4be",
+   "title": "Long Ice Scraper w/ Snow Brush Only $4.99 on Amazon (Reg. $14)",
+   "link": "https://hip2save.com/deals/snow-brush/",
+   "source": "Hip2Save",
+   "posted": "2026-12-19T02:30Z",
+   "firstSeen": "2026-12-19T02:44Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/NZCHFYRE-Snow-Brush-w_-Ice-Scraper-1.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 64,
+   "price": 4.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "dup": "c00aaae7ed92",
+   "date": null
+  },
   {
    "id": "b16486263143",
    "title": "Stacking Discounts on Carolina Herrera + Free 7-Piece Gift",
@@ -7061,8 +7098,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "b0d344e67707"
+   "date": null
   },
   {
    "id": "a3ee24f21c94",
@@ -7612,6 +7648,47 @@
    },
    "date": null,
    "dup": "34d9f1a1e5b4"
+  },
+  {
+   "id": "1a2978a5897f",
+   "title": "What To Know Before Thursday’s Lighted Christmas Parade in Downtown Bryan",
+   "link": "https://wtaw.com/what-to-know-before-thursdays-lighted-christmas-parade-in-downtown-bryan/",
+   "source": "WTAW(カレッジステーション)",
+   "posted": "2026-12-16T22:13Z",
+   "firstSeen": "2026-12-19T02:44Z",
+   "expires": null,
+   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/16160145/Lighted-Parade-Route-300x169.jpg",
+   "noAlert": true,
+   "region": "College Station",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "localDate": "2026-12-17",
+   "freebie": null,
+   "sum": {
+    "store": "Historic Downtown Bryan",
+    "item": "Bryanのクリスマス電飾パレード案内",
+    "when": "12/17(木)夜",
+    "cond": "家族向け",
+    "what": "電飾パレード",
+    "where": "Downtown Bryan"
+   },
+   "ja": "Bryanのクリスマス電飾パレード案内",
+   "jaVia": "gemini-ev",
+   "date": "2026-12-17"
   },
   {
    "id": "0540f4e9bec0",
@@ -43483,8 +43560,7 @@
     "item": "お子様用ミニカラオケマシンがたったの$9.99！",
     "when": "",
     "cond": "子ども向け"
-   },
-   "dup": "b0d344e67707"
+   }
   },
   {
    "id": "932c3948b47c",
@@ -43897,108 +43973,6 @@
    "sum": {
     "store": "Amazon",
     "item": "Brawnyペーパータオル ダブルロール6個入りがAmazonで送料込みでわずか10ドル",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "5ceab356467c",
-   "title": "wet n wild Multi-Stick Only $1.84 Shipped on Amazon (Teen Stocking Stuffer!)",
-   "link": "https://hip2save.com/deals/wet-n-wild-cosmetics/",
-   "source": "Hip2Save",
-   "posted": "2026-12-04T02:30Z",
-   "firstSeen": "2026-12-04T09:43Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/03/wet-n-wild-Color-Icon-Multi-Stick.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "wet n wildマルチスティックがAmazonで送料込みわずか1.84ドル（ティーンのクリスマスプレゼントに！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "wet n wildマルチスティックがAmazonで送料込みわずか1.84ドル（ティーンのクリスマスプレゼントに！）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "687ae6e931a5",
-   "title": "Mini Nilla Wafers 10-Pack Just $3.63 Shipped on Amazon",
-   "link": "https://hip2save.com/deals/nilla-wafers/",
-   "source": "Hip2Save",
-   "posted": "2026-12-04T02:10Z",
-   "firstSeen": "2026-12-04T09:43Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/04/mini-nilla-wafers-box.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ミニニラウエハース10パックがAmazonで送料込みわずか$3.63",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ミニニラウエハース10パックがAmazonで送料込みわずか$3.63",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "d44376144027",
-   "title": "Initial Hanging Toiletry Bag Sets Just $12.99 on Amazon (Reg. $26)",
-   "link": "https://hip2save.com/deals/amazon-toiletry-bag/",
-   "source": "Hip2Save",
-   "posted": "2026-12-04T01:50Z",
-   "firstSeen": "2026-12-04T09:43Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/hanging-travel-toiletry-makeup-bag-sets-pink.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": 12.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "イニシャル入り吊り下げ式コスメポーチセットがAmazonでわずか$12.99（通常価格$26）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "イニシャル入り吊り下げ式コスメポーチセットがAmazonでわずか$12.99（通常価格$26）",
     "when": "",
     "cond": ""
    },
