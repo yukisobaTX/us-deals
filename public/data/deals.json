@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-19T06:15Z",
- "count": 1268,
+ "updated": "2026-12-19T12:30Z",
+ "count": 1270,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 2
+   "added": 3
   },
   "h2s-free": {
    "read": 100,
-   "added": 24
+   "added": 22
   },
   "doc": {
    "read": 15,
@@ -20,11 +20,11 @@
   },
   "msm": {
    "read": 75,
-   "added": 1
+   "added": 4
   },
   "tfg": {
    "read": 40,
-   "added": 0
+   "added": 4
   },
   "mws": {
    "read": 20,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 0
+   "added": 1
   },
   "cstx": {
    "read": 5,
@@ -55,15 +55,188 @@
    "added": 0
   },
   "ja": {
-   "gemini": 24,
+   "gemini": 25,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 1,
+   "geminiToday": 3,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "bc9d627571cc",
+   "title": "Free Events at GameStop! Magic Meetup Commander Event on December 19 at 6 PM",
+   "link": "https://thefreebieguy.com/gamestop-event/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-19T12:20Z",
+   "firstSeen": "2026-12-19T12:30Z",
+   "expires": "2026-12-19",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/GameStop-Events-840x630.png",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": "2026-12-19"
+   },
+   "sum": {
+    "store": "GameStop",
+    "item": "Magic交流会参加",
+    "when": "12/19 18時",
+    "what": "無料イベント",
+    "where": "GameStop"
+   },
+   "ja": "Magic交流会参加",
+   "jaVia": "gemini",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "0ff8f5abcf74",
+   "title": "Kobalt Steel Tool Chests from $159 Shipped at Lowes (Reg $249)",
+   "link": "https://thefreebieguy.com/kobalt-steel-tool-chest/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-19T12:01Z",
+   "firstSeen": "2026-12-19T12:30Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/Kobalt-Steel-Tool-Chests-840x630.png",
+   "hot": false,
+   "stores": [
+    "Lowe's"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 36,
+   "price": 159.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Kobaltスチール製ツールチェストがLowesで159ドルから（通常価格249ドル）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Lowe's",
+    "item": "Kobaltスチール製ツールチェストがLowesで159ドルから（通常価格249ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "3651a8980319",
+   "title": "10 Random Gifts We Bought on Amazon Today (Teen, Men, & Kids Ideas!)",
+   "link": "https://hip2save.com/product-reviews/best-things-to-buy-on-amazon/",
+   "source": "Hip2Save",
+   "posted": "2026-12-19T12:00Z",
+   "firstSeen": "2026-12-19T12:30Z",
+   "expires": "2026-12-19",
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/amazon-boxes.jpeg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "今日Amazonで購入した10個のランダムなギフト（ティーン、男性、子ども向けアイデア！）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "今日Amazonで購入した10個のランダムなギフト（ティーン、男性、子ども向けアイデア！）",
+    "when": "12/19(土)まで",
+    "cond": "子ども向け"
+   },
+   "date": "2026-12-19"
+  },
+  {
+   "id": "479de77cb76b",
+   "title": "Murphy USA 30 Days of Deals | Free Proper Wild",
+   "link": "https://thefreebieguy.com/murphy-usa-days-of-deals/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-19T12:00Z",
+   "firstSeen": "2026-12-19T12:30Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Murphy-USA-30-Days-of-Deals-thefreebieguy-840x630.png",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Murphy USA",
+    "item": "Proper Wild",
+    "what": "無料エナジー",
+    "where": "Murphy USA"
+   },
+   "ja": "Proper Wild",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
+   "id": "b51c17749f44",
+   "title": "Burger King 7 days of Deals | 12-Piece Chicken Fries Only $3 for Day 2",
+   "link": "https://thefreebieguy.com/burger-king-deals-coupons/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-19T11:54Z",
+   "firstSeen": "2026-12-19T12:30Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Burger-King-BOGO-Whopper-Jr-thefreebieguy-840x630.png",
+   "hot": true,
+   "stores": [
+    "Burger King"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "バーガーキング 7 日間のお得情報 | 2 日目はチキンフライ 12 ピースがたったの 3 ドル",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Burger King",
+    "item": "バーガーキング 7 日間のお得情報 | 2 日目はチキンフライ 12 ピースがたったの 3 ドル",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "a7f178f29de4",
    "title": "RARE Price Drop on Our Team’s Favorite Kodak Camera (Awesome Teen Gift!)",
@@ -3413,13 +3586,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "次の謎を解き明かしましょう！人気のMurdleパズルブックがAmazonで7.72ドルから（通常価格16ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "次の謎を解き明かしましょう！人気のMurdleパズルブックがAmazonで7.72ドルから（通常価格16ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "683d11358680",
@@ -6514,8 +6689,7 @@
     "item": "Dollar General：12月19日にRobloxギフトカードが30%オフ！",
     "when": "",
     "cond": ""
-   },
-   "dup": "453a79410976"
+   }
   },
   {
    "id": "fdf9b6cad1a1",
@@ -7344,6 +7518,45 @@
    },
    "date": null,
    "dup": "34d9f1a1e5b4"
+  },
+  {
+   "id": "1a2978a5897f",
+   "title": "What To Know Before Thursday’s Lighted Christmas Parade in Downtown Bryan",
+   "link": "https://wtaw.com/what-to-know-before-thursdays-lighted-christmas-parade-in-downtown-bryan/",
+   "source": "WTAW(カレッジステーション)",
+   "posted": "2026-12-16T22:13Z",
+   "firstSeen": "2026-12-19T12:30Z",
+   "expires": null,
+   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/16160145/Lighted-Parade-Route-300x169.jpg",
+   "noAlert": true,
+   "region": "College Station",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "localDate": "2026-12-17",
+   "freebie": null,
+   "ja": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
+    "when": "12/17(木)",
+    "cond": ""
+   },
+   "date": "2026-12-17"
   },
   {
    "id": "0540f4e9bec0",
@@ -9586,8 +9799,7 @@
     "item": "Jimmy John's：サンドイッチとラップを 1 つ購入すると、もう 1 つが 50% オフ！",
     "when": "",
     "cond": ""
-   },
-   "dup": "18e98c852a35"
+   }
   },
   {
    "id": "b811dd362640",
@@ -12901,13 +13113,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "お気に入りのLumineux歯のホワイトニング製品が、めったにないお得な価格で！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "お気に入りのLumineux歯のホワイトニング製品が、めったにないお得な価格で！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e38ea9c5fc8d",
@@ -12933,13 +13147,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ゴールドフィッシュクラッカー6.6オンス入り袋が送料込みでわずか$1.58、その他にも！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ゴールドフィッシュクラッカー6.6オンス入り袋が送料込みでわずか$1.58、その他にも！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "fb48df95ceaf",
@@ -12965,13 +13181,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "フレーバー付きリップバーム8本セットがたったの$5！{クリスマスプレゼントのアイデア}",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "フレーバー付きリップバーム8本セットがたったの$5！{クリスマスプレゼントのアイデア}",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "8d85cfabcb9c",
@@ -13034,13 +13252,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ブリジットさんのCVSでの買い物（リワード適用後5.09ドルのお得）とWalgreensでの買い物（Walgreens Cash適用後4.58ドルのお得）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS・Walgreens",
-    "item": "",
+    "item": "ブリジットさんのCVSでの買い物（リワード適用後5.09ドルのお得）とWalgreensでの買い物（Walgreens Cash適用後4.58ドルのお得）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "518a6706469f",
@@ -13066,13 +13286,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Melissa & Dougのタッチ＆フィールパズルがAmazonでたったの$5.99（通常価格$16）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Melissa & Dougのタッチ＆フィールパズルがAmazonでたったの$5.99（通常価格$16）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "aa8cf4bda604",
@@ -13134,13 +13356,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "メリッサ＆ダグのキリスト降誕セットがTarget.comでたったの$20（通常価格 34ドル）| クリスマス前に手に入れよう",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "メリッサ＆ダグのキリスト降誕セットがTarget.comでたったの$20（通常価格 34ドル）| クリスマス前に手に入れよう",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4f47ef257ef1",
@@ -13167,13 +13391,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Sam's Club Plusの会員は、Walmart+のメンバーシップが無料で利用できるようになりました{アカウントを連携して返金を受けましょう！}",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart・Sam's Club",
-    "item": "",
+    "item": "Sam's Club Plusの会員は、Walmart+のメンバーシップが無料で利用できるようになりました{アカウントを連携して返金を受けましょう！}",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "bb136bd08756",
@@ -13197,13 +13423,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Disney+のサブスクリプション会員様限定のオファー＋無料特典＋懸賞！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "Disney+のサブスクリプション会員様限定のオファー＋無料特典＋懸賞！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "accadd111705",
@@ -13235,13 +13463,15 @@
    "gift": {
     "grocery": false
    },
+   "date": null,
+   "ja": "Amazonでギフトカードが割引価格に（Red Robin、Crumblなど！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Crumbl・Red Robin",
-    "item": "",
+    "item": "Amazonでギフトカードが割引価格に（Red Robin、Crumblなど！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "81cf4ced15ee",
@@ -13267,13 +13497,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Insignia 50インチ4KスマートFire TVがBestBuy.comで送料込みわずか149.99ドル（通常価格300ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Best Buy",
-    "item": "",
+    "item": "Insignia 50インチ4KスマートFire TVがBestBuy.comで送料込みわずか149.99ドル（通常価格300ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6efbcf4ddff7",
@@ -13336,13 +13568,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ハリー・ポッターのギフト（日記、ゲーム、靴下など）が大幅セール中！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ハリー・ポッターのギフト（日記、ゲーム、靴下など）が大幅セール中！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c829d3adce89",
@@ -13368,13 +13602,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "BYOMAギフトセットがわずか$7.50（通常価格$15！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Ulta",
-    "item": "",
+    "item": "BYOMAギフトセットがわずか$7.50（通常価格$15！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "bb1086febb75",
@@ -13400,13 +13636,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "クリスマスアイコンのグラス2個セットがWalmart.comでわずか$6.88（1個あたりわずか$3.44）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "クリスマスアイコンのグラス2個セットがWalmart.comでわずか$6.88（1個あたりわずか$3.44）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ea0463040c0b",
@@ -13432,13 +13670,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "チュッパチャプス サワーロリポップ 25個入りがアマゾンで送料込みわずか$2.48",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "チュッパチャプス サワーロリポップ 25個入りがアマゾンで送料込みわずか$2.48",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "cd485ec6691c",
@@ -24191,8 +24431,7 @@
     "item": "Viva Signature Clothペーパータオル、ダブルロール3個が送料込みでわずか$5.09！",
     "when": "",
     "cond": ""
-   },
-   "dup": "b406734ead27"
+   }
   },
   {
    "id": "0390e4a9d1db",
@@ -24916,7 +25155,8 @@
     "item": "Viva Signature Clothペーパータオル – Amazonで2パック（ダブルロール6個入り）をわずか$10.xxでご購入ください（通常価格は1パック$8）",
     "when": "",
     "cond": ""
-   }
+   },
+   "dup": "1621059b1831"
   },
   {
    "id": "39fa13eab345",
@@ -25226,40 +25466,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "7e45bcc0a4fc",
-   "title": "Panera Bread Deals | 12 Days of App Deals",
-   "link": "https://thefreebieguy.com/panera-bread-deal-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-11T11:50Z",
-   "firstSeen": "2026-12-11T12:21Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/Panera-Bread-Store-Front-840x630.png",
-   "hot": true,
-   "stores": [
-    "Panera"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Panera Bread の特典 | アプリの 12 日間の特典",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Panera",
-    "item": "Panera Bread の特典 | アプリの 12 日間の特典",
-    "when": "",
-    "cond": "アプリ"
-   },
-   "date": null
   },
   {
    "id": "b763770d6734",
@@ -43048,111 +43254,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "9c44d8dbf4e8",
-   "title": "Glitter Sitting Axolotl Squishy (Slow Rising) only $5.99!",
-   "link": "https://moneysavingmom.com/glitter-sitting-axolotl-squishy-slow-rising-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-04T12:17Z",
-   "firstSeen": "2026-12-04T19:07Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Glitter-Sitting-Axolotl-Squishy-Slow-Rising-630x649.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "グリッター シッティング アキョロトル スクイシー（スローライジング）がたったの$5.99！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "グリッター シッティング アキョロトル スクイシー（スローライジング）がたったの$5.99！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "347026f5b38a",
-   "title": "HURRY! Up to 45% Off Popular LEGO Sets on Amazon",
-   "link": "https://hip2save.com/deals/amazon-lego/",
-   "source": "Hip2Save",
-   "posted": "2026-12-04T12:11Z",
-   "firstSeen": "2026-12-04T19:07Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/LEGO-Sets-Amazon-5.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 45,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "急いで！Amazonで人気のLEGOセットが最大45%オフ",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "急いで！Amazonで人気のLEGOセットが最大45%オフ",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "b06f0bb9f72d",
-   "title": "Score 30% off Our Generation Dolls and Accessories at Target!",
-   "link": "https://moneysavingmom.com/our-generation-dolls-target-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-04T11:52Z",
-   "firstSeen": "2026-12-04T19:07Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/10/Dolls-630x318.jpg",
-   "hot": false,
-   "stores": [
-    "Target",
-    "Amazon"
-   ],
-   "cats": [
-    "home",
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 30,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ターゲットでOur Generationのドールとアクセサリーが30%オフ！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target・Amazon",
-    "item": "ターゲットでOur Generationのドールとアクセサリーが30%オフ！",
-    "when": "",
-    "cond": ""
-   },
-   "dup": "f962530fc32a"
   },
   {
    "id": "875dfa12570b",
