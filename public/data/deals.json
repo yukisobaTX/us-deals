@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T00:32Z",
- "count": 1296,
+ "updated": "2026-12-19T01:44Z",
+ "count": 1292,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 4
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
@@ -12,7 +12,7 @@
   },
   "doc": {
    "read": 15,
-   "added": 1
+   "added": 0
   },
   "ffp": {
    "read": 20,
@@ -20,11 +20,11 @@
   },
   "msm": {
    "read": 75,
-   "added": 2
+   "added": 0
   },
   "tfg": {
    "read": 40,
-   "added": 5
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 2
+   "added": 0
   },
   "cstx": {
    "read": 5,
@@ -55,10 +55,10 @@
    "added": 0
   },
   "ja": {
-   "gemini": 25,
-   "geminiEvent": 0,
+   "gemini": 24,
+   "geminiEvent": 2,
    "mymemory": 25,
-   "geminiToday": 7,
+   "geminiToday": 9,
    "model": "gemini-flash-latest"
   }
  },
@@ -293,8 +293,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "d5f33e7946d7",
-   "date": null
+   "date": null,
+   "dup": "d5f33e7946d7"
   },
   {
    "id": "d27b573a3935",
@@ -399,8 +399,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "840a4ad83f1b",
-   "date": null
+   "date": null,
+   "dup": "840a4ad83f1b"
   },
   {
    "id": "7f60adeef6e9",
@@ -498,15 +498,17 @@
    ],
    "family": true,
    "freebie": null,
-   "ja": "DPSが休暇中の交通取締りを強化",
-   "jaVia": "mymemory",
+   "ja": "年末年始のDPS交通取締り強化の注意喚起",
+   "jaVia": "gemini-ev",
    "sum": {
-    "store": "",
-    "item": "DPSが休暇中の交通取締りを強化",
-    "when": "",
-    "cond": ""
+    "store": "テキサス州各地",
+    "item": "年末年始のDPS交通取締り強化の注意喚起",
+    "when": "12/18(金)〜新年",
+    "cond": "ドライバー対象",
+    "what": "交通取締り強化",
+    "where": "テキサス州内道路"
    },
-   "date": null
+   "date": "2026-12-18"
   },
   {
    "id": "fdd7b45d2115",
@@ -549,7 +551,7 @@
    "source": "Hip2Save",
    "posted": "2026-12-18T20:55Z",
    "firstSeen": "2026-12-19T00:32Z",
-   "expires": null,
+   "expires": "2026-12-19",
    "thumb": "https://hip2save.com/wp-content/uploads/2026/12/loreal-bag-target-event.jpg?resize=306,182",
    "hot": true,
    "stores": [
@@ -1647,13 +1649,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Brooks Glycerinシューズが109ドルから＋エクスプレス配送無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "Brooks Glycerinシューズが109ドルから＋エクスプレス配送無料",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "36e280f50d8f",
@@ -1679,13 +1683,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*人気商品* Lysol洗濯用除菌液、90オンスが送料込みでたったの$8.43！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "*人気商品* Lysol洗濯用除菌液、90オンスが送料込みでたったの$8.43！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c67a3ba281c2",
@@ -1711,13 +1717,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "イヴ・サンローラン ブラックオピウム＋7点セットのギフトがULTAでたったの$68（通常価格$167）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Ulta",
-    "item": "",
+    "item": "イヴ・サンローラン ブラックオピウム＋7点セットのギフトがULTAでたったの$68（通常価格$167）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4dd12556a764",
@@ -1743,13 +1751,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-18",
+   "ja": "Nothing Bundt Cakes：本日限り、35ドル以上のご注文が5ドルオフ（事前注文にも適用されます！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Nothing Bundt Cakes",
-    "item": "",
+    "item": "Nothing Bundt Cakes：本日限り、35ドル以上のご注文が5ドルオフ（事前注文にも適用されます！）",
     "when": "12/18(金)まで",
     "cond": ""
    },
-   "date": "2026-12-18",
    "dup": "b787179633bc"
   },
   {
@@ -1776,13 +1786,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "トロピカーナ・オレンジジュース24本パックがAmazonで送料込みわずか$14（1本あたり58セント）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "トロピカーナ・オレンジジュース24本パックがAmazonで送料込みわずか$14（1本あたり58セント）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "5c9fd252ac40"
   },
   {
@@ -1809,13 +1821,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "さあ！AmazonでLEGOセットが最大50%オフ | ディズニー、ボタニカル、スター・ウォーズなどを購入！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "さあ！AmazonでLEGOセットが最大50%オフ | ディズニー、ボタニカル、スター・ウォーズなどを購入！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "dced924eedcf",
@@ -1841,13 +1855,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "キャンベルの濃縮マッシュルームクリームスープが送料込みでわずか0.60ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "キャンベルの濃縮マッシュルームクリームスープが送料込みでわずか0.60ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f62754e789e7",
@@ -1873,13 +1889,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*お得* ヌテラ ヘーゼルナッツスプレッド 2.2ポンド入り瓶2個が送料込みでたったの$11.36！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "*お得* ヌテラ ヘーゼルナッツスプレッド 2.2ポンド入り瓶2個が送料込みでたったの$11.36！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3dced92098dc",
@@ -1905,13 +1923,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Simzlifeの卓上製氷機が送料込みでわずか$49.99！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Simzlifeの卓上製氷機が送料込みでわずか$49.99！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e1ee3adaf66a",
@@ -1937,13 +1957,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマートのクリスマスアイテムが最大75%オフ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマートのクリスマスアイテムが最大75%オフ！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9d71aa2421e4",
@@ -2045,13 +2067,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-26",
+   "ja": "CVS週間広告プレビュー（2026年12月20日～2026年12月26日）| お気に入りに印をつけました！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "CVS週間広告プレビュー（2026年12月20日～2026年12月26日）| お気に入りに印をつけました！",
     "when": "12/26(土)まで",
     "cond": ""
-   },
-   "date": "2026-12-26"
+   }
   },
   {
    "id": "ad7370459039",
@@ -2077,13 +2101,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Ninja FrostVault 45qtクーラーがAmazonでわずか$249.xx（通常価格$300）。クリスマス前に到着します！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Ninja FrostVault 45qtクーラーがAmazonでわずか$249.xx（通常価格$300）。クリスマス前に到着します！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "212b9a666ab2",
@@ -2147,13 +2173,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "再入荷！Lowe'sのジャンボ餃子が送料込みでわずか12.98ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "再入荷！Lowe'sのジャンボ餃子が送料込みでわずか12.98ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d2d35741f341",
@@ -2179,13 +2207,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ニュートロジーナ リキッド ジェントル フォーム フェイスウォッシュがAmazonでたったの$3.xx（通常価格$13）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ニュートロジーナ リキッド ジェントル フォーム フェイスウォッシュがAmazonでたったの$3.xx（通常価格$13）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f82a57bb6f57",
@@ -2211,13 +2241,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "LISEN 5000mAhワイヤレスQi2 15W超薄型MagSafeモバイルバッテリーがAmazonでわずか$15.xx（通常価格$27）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "LISEN 5000mAhワイヤレスQi2 15W超薄型MagSafeモバイルバッテリーがAmazonでわずか$15.xx（通常価格$27）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f5e2864ee600",
@@ -2243,13 +2275,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "TargetのJoyLabウェアコレクションが20ドルから | 新しい冬のスタイル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "TargetのJoyLabウェアコレクションが20ドルから | 新しい冬のスタイル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c19572b621ff",
@@ -2275,13 +2309,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Mondo Llamaのクリスマスアート＆クラフトキットが、Targetで1個あたりわずか$3.50！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "Mondo Llamaのクリスマスアート＆クラフトキットが、Targetで1個あたりわずか$3.50！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "47a39ff61a95",
@@ -2307,13 +2343,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Jet-PuffedバニラマシュマロビットがAmazonでたったの$1.xx！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Jet-PuffedバニラマシュマロビットがAmazonでたったの$1.xx！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "a3b046311cb5"
   },
   {
@@ -2340,13 +2378,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Targetで一部のOwalaウォーターボトルが20%オフ – 価格はわずか$15.xxから！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "Targetで一部のOwalaウォーターボトルが20%オフ – 価格はわずか$15.xxから！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5c9fd252ac40",
@@ -2372,13 +2412,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "トロピカーナ・オレンジジュースブレンド24パックがAmazonでたったの$14.xx（通常価格$25）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "トロピカーナ・オレンジジュースブレンド24パックがAmazonでたったの$14.xx（通常価格$25）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e0705a8a1051",
@@ -2404,13 +2446,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ニュートロジーナ ハイドロブースト ボディジェルクリームがAmazonでたったの$5.xx（通常価格$16）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ニュートロジーナ ハイドロブースト ボディジェルクリームがAmazonでたったの$5.xx（通常価格$16）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "93a1813cbbba",
@@ -2436,13 +2480,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ニュートロジーナ トリプルエイジ リペア ナイト フェイス モイスチャライザーがAmazonでわずか$9.xx（通常価格$31）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ニュートロジーナ トリプルエイジ リペア ナイト フェイス モイスチャライザーがAmazonでわずか$9.xx（通常価格$31）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "270f18e4b629",
@@ -2468,13 +2514,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kohl's Cashの究極のプレゼントが12月19日～20日に登場します！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Kohl's Cashの究極のプレゼントが12月19日～20日に登場します！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "029fbe76d14a",
@@ -2500,13 +2548,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreensカスタムフォトギフトタグ（10枚入り）がたったの1ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreensカスタムフォトギフトタグ（10枚入り）がたったの1ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "71746ec06105",
@@ -2532,13 +2582,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ワイヤレス・ジェリーブラがAmazonでわずか$9.xx（通常価格$23）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ワイヤレス・ジェリーブラがAmazonでわずか$9.xx（通常価格$23）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "61f19fb41a0f",
@@ -7560,45 +7612,6 @@
    },
    "date": null,
    "dup": "34d9f1a1e5b4"
-  },
-  {
-   "id": "1a2978a5897f",
-   "title": "What To Know Before Thursday’s Lighted Christmas Parade in Downtown Bryan",
-   "link": "https://wtaw.com/what-to-know-before-thursdays-lighted-christmas-parade-in-downtown-bryan/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-16T22:13Z",
-   "firstSeen": "2026-12-19T00:32Z",
-   "expires": null,
-   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/16160145/Lighted-Parade-Route-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "localDate": "2026-12-17",
-   "freebie": null,
-   "ja": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
-    "when": "12/17(木)",
-    "cond": ""
-   },
-   "date": "2026-12-17"
   },
   {
    "id": "0540f4e9bec0",
@@ -43988,108 +44001,6 @@
     "item": "イニシャル入り吊り下げ式コスメポーチセットがAmazonでわずか$12.99（通常価格$26）",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "3410d1455a08",
-   "title": "Duncan Hines Dolly Parton Cake Mix Only $1.67 Shipped on Amazon",
-   "link": "https://hip2save.com/deals/duncan-hines-dolly-parton/",
-   "source": "Hip2Save",
-   "posted": "2026-12-04T01:30Z",
-   "firstSeen": "2026-12-04T09:43Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/07/Duncan-Hines-Dolly-Parton-Yellow-Cake-Mix.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ダンカン・ハインズのドリー・パートン・ケーキミックスがAmazonで送料込み1.67ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ダンカン・ハインズのドリー・パートン・ケーキミックスがAmazonで送料込み1.67ドル",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "6b8a1b0320e1",
-   "title": "Amazon Grocery Chewy Granola Bars 6-Count Just $1.49 Shipped",
-   "link": "https://hip2save.com/deals/amazon-grocery-granola-bars/",
-   "source": "Hip2Save",
-   "posted": "2026-12-04T01:10Z",
-   "firstSeen": "2026-12-04T09:43Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/04/amazon-chewy-granola.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Amazon食品・生鮮食品 Chewyグラノーラバー6本入りが送料込みでわずか$1.49",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazon食品・生鮮食品 Chewyグラノーラバー6本入りが送料込みでわずか$1.49",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "b0d344e67707",
-   "title": "Kids Karaoke Machine w/ 2 Microphones Only $9.99 on Amazon",
-   "link": "https://hip2save.com/deals/kids-karaoke-machine/",
-   "source": "Hip2Save",
-   "posted": "2026-12-04T00:50Z",
-   "firstSeen": "2026-12-04T09:43Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Portable-Karaoke-Machine.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "キッズカラオケマシン（マイク2本付き）がAmazonでたったの$9.99",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "キッズカラオケマシン（マイク2本付き）がAmazonでたったの$9.99",
-    "when": "",
-    "cond": "子ども向け"
    },
    "date": null
   },
