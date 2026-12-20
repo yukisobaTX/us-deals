@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T01:00Z",
- "count": 1236,
+ "updated": "2026-12-20T01:29Z",
+ "count": 1241,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 2
+   "added": 1
   },
   "h2s-free": {
    "read": 100,
@@ -20,7 +20,7 @@
   },
   "msm": {
    "read": 75,
-   "added": 4
+   "added": 5
   },
   "tfg": {
    "read": 40,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 0
+   "added": 1
   },
   "cstx": {
    "read": 5,
@@ -47,7 +47,7 @@
    "added": 0
   },
   "tib": {
-   "read": 25,
+   "read": 0,
    "added": 0
   },
   "mnn": {
@@ -56,16 +56,118 @@
   },
   "ja": {
    "gemini": 25,
-   "geminiEvent": 1,
+   "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 9,
+   "geminiToday": 11,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [
-  "Bryan+College Station 図書館: https://www.bcslibrary.org/feed/: <urlopen error timed out>"
+  "The Impulsive Buy: https://www.theimpulsivebuy.com/wordpress/feed/: HTTP Error 429: Too Many Requests"
  ],
  "items": [
+  {
+   "id": "5f77a3660f5f",
+   "title": "Lowe’s Holiday Porch Set Only $49.50 (Reg. $100) | Includes TWO Trees, Wreath & Garland",
+   "link": "https://thefreebieguy.com/lowes-holiday-porch-set/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-20T01:19Z",
+   "firstSeen": "2026-12-20T01:29Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Lowes-Holiday-Porch-Set-840x630.jpg",
+   "hot": false,
+   "stores": [
+    "Lowe's"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 50,
+   "price": 49.5,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Lowe'sのホリデーポーチセットがたったの$49.50（通常価格 100ドル）| ツリー2本、リース、ガーランドを含む",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Lowe's",
+    "item": "Lowe'sのホリデーポーチセットがたったの$49.50（通常価格 100ドル）| ツリー2本、リース、ガーランドを含む",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "4fb208d8b821",
+   "title": "50% off Holiday Decor at Lowe’s + New Price Drops on Inflatables!",
+   "link": "https://thefreebieguy.com/lowes-holiday-decor/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-20T01:12Z",
+   "firstSeen": "2026-12-20T01:29Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Lowes-Holiday-Decor-2-840x630.png",
+   "hot": false,
+   "stores": [
+    "Lowe's"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 50,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Lowe'sのホリデーデコレーションが50%オフ＋エアブロー式デコレーションが値下げ！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Lowe's",
+    "item": "Lowe'sのホリデーデコレーションが50%オフ＋エアブロー式デコレーションが値下げ！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "da580f8e6aff",
+   "title": "Neutrogena Facial Cleansing Bar Just $1 Shipped on Amazon",
+   "link": "https://hip2save.com/deals/neutrogena-facial-bar/",
+   "source": "Hip2Save",
+   "posted": "2026-12-20T01:00Z",
+   "firstSeen": "2026-12-20T01:29Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/02/Neutrogena-bar.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ニュートロジーナの洗顔石けんがAmazonで送料込みでわずか1ドル",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "ニュートロジーナの洗顔石けんがAmazonで送料込みでわずか1ドル",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "107fd3214cc5",
    "title": "GO! Up to 81% Off National Tree Company on Amazon | Christmas Trees, Outdoor Decor, Garlands & More",
@@ -2691,6 +2793,40 @@
    },
    "date": null,
    "dup": "d5f33e7946d7"
+  },
+  {
+   "id": "71cbbea38bbf",
+   "title": "Top Grocery and Household Deals This Week: Toilet Paper, Snacks, Dishwasher Detergent, plus more!",
+   "link": "https://moneysavingmom.com/hot-deals-on-snacks-and-grocery-items/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-18T22:01Z",
+   "firstSeen": "2026-12-20T01:29Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Grocery-Deals-December-18.jpg",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "今週のおすすめ食品・生鮮食品・家庭用品のお買い得情報：トイレットペーパー、スナック、食器用洗剤など！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "今週のおすすめ食品・生鮮食品・家庭用品のお買い得情報：トイレットペーパー、スナック、食器用洗剤など！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "d27b573a3935",
@@ -9674,6 +9810,45 @@
    "dup": "34d9f1a1e5b4"
   },
   {
+   "id": "1a2978a5897f",
+   "title": "What To Know Before Thursday’s Lighted Christmas Parade in Downtown Bryan",
+   "link": "https://wtaw.com/what-to-know-before-thursdays-lighted-christmas-parade-in-downtown-bryan/",
+   "source": "WTAW(カレッジステーション)",
+   "posted": "2026-12-16T22:13Z",
+   "firstSeen": "2026-12-20T01:29Z",
+   "expires": null,
+   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/16160145/Lighted-Parade-Route-300x169.jpg",
+   "noAlert": true,
+   "region": "College Station",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "localDate": "2026-12-17",
+   "freebie": null,
+   "ja": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
+    "when": "12/17(木)",
+    "cond": ""
+   },
+   "date": "2026-12-17"
+  },
+  {
    "id": "0540f4e9bec0",
    "title": "Highly Rated Kids Metal Detector Set Only $18.89 on Amazon (Reg. $30)",
    "link": "https://hip2save.com/deals/metal-detector/",
@@ -16160,13 +16335,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Dr. Teal's スノーナイト エプソムソルト 3ポンド入り袋がAmazonで送料込み4ドルのみ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Dr. Teal's スノーナイト エプソムソルト 3ポンド入り袋がAmazonで送料込み4ドルのみ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "123707b7d7f1",
@@ -16192,13 +16369,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースボヘミアンフリルトップが送料込みでわずか$12.49（通常価格$25）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "レディースボヘミアンフリルトップが送料込みでわずか$12.49（通常価格$25）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "8cebf8836663",
@@ -16724,13 +16903,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "キャンベルのCondensed Cream of Chicken Soup 4パックが送料込みでわずか$2.75、その他にも！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "キャンベルのCondensed Cream of Chicken Soup 4パックが送料込みでわずか$2.75、その他にも！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "79987f0282e0",
@@ -17440,13 +17621,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Crumbl Cookiesの12日間特典 | ルーレットを回して無料のクッキー、割引などを獲得",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Crumbl",
-    "item": "",
+    "item": "Crumbl Cookiesの12日間特典 | ルーレットを回して無料のクッキー、割引などを獲得",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "df74652cf603",
@@ -17472,13 +17655,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Ekouaerのレディース用ボートネックベルスリーブサーマルトップがAmazonでたったの$5.xx（通常価格$30）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Ekouaerのレディース用ボートネックベルスリーブサーマルトップがAmazonでたったの$5.xx（通常価格$30）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4b11a7efecda",
@@ -17504,13 +17689,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kohl'sのSephoraフレグランスが特別価格に | Sol de Janeiroギフトセットがわずか$16",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Kohl'sのSephoraフレグランスが特別価格に | Sol de Janeiroギフトセットがわずか$16",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "fe449c353f5a",
@@ -17536,13 +17723,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreensフォトブックがわずか$4.99 + 店舗での受け取りが無料（クリスマスプレゼントに最適！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreensフォトブックがわずか$4.99 + 店舗での受け取りが無料（クリスマスプレゼントに最適！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2bd3ba5c6f3a",
@@ -17568,13 +17757,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "メイクブラシ＆ブレンディングスポンジ12点セットがAmazonでたったの$5.39",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "メイクブラシ＆ブレンディングスポンジ12点セットがAmazonでたったの$5.39",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "db33fb76b5c7",
@@ -17600,13 +17791,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "話題の冷蔵庫用消臭剤がAmazonでたったの$13.49（通常価格$27）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "話題の冷蔵庫用消臭剤がAmazonでたったの$13.49（通常価格$27）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e8da8df1fe19",
@@ -17632,13 +17825,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "メンズRFIDブロックレザーウォレットがAmazonでたったの$4.99（通常価格$15）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "メンズRFIDブロックレザーウォレットがAmazonでたったの$4.99（通常価格$15）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e9e49d56b41c",
@@ -17664,13 +17859,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "イニシャル入りトートバッグ3点セットがAmazonでわずか$12.99（通常価格$36）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "イニシャル入りトートバッグ3点セットがAmazonでわずか$12.99（通常価格$36）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "baf04dd88162",
@@ -17735,13 +17932,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "フラットヘアクリップ10個セットがAmazonでたったの$5.99",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "フラットヘアクリップ10個セットがAmazonでたったの$5.99",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "525be43ffb26",
@@ -17767,13 +17966,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazon：厳選ベビー用品のトリプルスタックセール（15ドル＋20ドル＋40%）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazon：厳選ベビー用品のトリプルスタックセール（15ドル＋20ドル＋40%）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "194dc532c844",
@@ -17799,13 +18000,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "MAREEの自己発熱アイマスク16枚入りがAmazonで送料込みわずか6ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "MAREEの自己発熱アイマスク16枚入りがAmazonで送料込みわずか6ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4397fa96b9eb",
@@ -17831,13 +18034,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディーススリッパブーツがAmazonでわずか$10.99（通常価格$32）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "レディーススリッパブーツがAmazonでわずか$10.99（通常価格$32）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "858eb1d8a89b",
@@ -17863,13 +18068,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*大人気* ネスプレッソ オリジナル バラエティパック エスプレッソポッド 50個入りが送料込みでわずか$27！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "*大人気* ネスプレッソ オリジナル バラエティパック エスプレッソポッド 50個入りが送料込みでわずか$27！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d649517d583a",
@@ -17895,13 +18102,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ホリデーリップケアギフトセットが、ターゲットで1個あたりわずか$3.75！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ホリデーリップケアギフトセットが、ターゲットで1個あたりわずか$3.75！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "457e265c9c02",
@@ -17927,13 +18136,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ふわふわのバスタブ用枕がAmazonでわずか$16.74（通常価格$28）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ふわふわのバスタブ用枕がAmazonでわずか$16.74（通常価格$28）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b4df3b349f71",
@@ -22775,7 +22986,7 @@
     "when": "",
     "cond": ""
    },
-   "dup": "ae91f457d3ac"
+   "dup": "c62d49299bef"
   },
   {
    "id": "2309a2f2caa1",
@@ -35627,8 +35838,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "4326213c35f3"
+   "date": null
   },
   {
    "id": "0c45b44f7dff",
