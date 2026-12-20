@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-20T06:24Z",
- "count": 1212,
+ "updated": "2026-12-20T13:23Z",
+ "count": 1216,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 1
+   "added": 11
   },
   "h2s-free": {
    "read": 100,
-   "added": 22
+   "added": 23
   },
   "doc": {
    "read": 15,
    "added": 0
   },
   "ffp": {
-   "read": 0,
-   "added": 0
+   "read": 20,
+   "added": 4
   },
   "msm": {
    "read": 75,
-   "added": 4
+   "added": 5
   },
   "tfg": {
    "read": 40,
-   "added": 1
+   "added": 9
   },
   "mws": {
    "read": 20,
-   "added": 3
+   "added": 4
   },
   "wtaw": {
    "read": 20,
-   "added": 1
+   "added": 0
   },
   "cstx": {
    "read": 5,
@@ -55,17 +55,471 @@
    "added": 0
   },
   "ja": {
-   "gemini": 23,
-   "geminiEvent": 0,
+   "gemini": 25,
+   "geminiEvent": 1,
    "mymemory": 25,
-   "geminiToday": 2,
+   "geminiToday": 4,
    "model": "gemini-flash-latest"
   }
  },
- "errors": [
-  "Fast Food Post: https://www.fastfoodpost.com/feed/: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "items": [
+  {
+   "id": "1638250caa68",
+   "title": "Fluffy Queen Comforter Set Just $19.xx Shipped on Amazon (Reg. $40)",
+   "link": "https://thefreebieguy.com/bedelite-fluffy-queen-comforter-set-on-amazon/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-20T13:20Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Bedelite-Fluffy-Comforter-set-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 52,
+   "price": 19.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ふわふわのクイーンサイズ掛け布団セットがAmazonで送料込みわずか$19.xx（通常価格$40）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "ふわふわのクイーンサイズ掛け布団セットがAmazonで送料込みわずか$19.xx（通常価格$40）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "53105def781a",
+   "title": "Free Kinder Chocolate Bar After Walmart Cash | Great Stocking Stuffer!",
+   "link": "https://thefreebieguy.com/kinder-chocolate-bar/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-20T13:08Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/Kinder-Chocolate-840x630.png",
+   "hot": true,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ウォルマートキャッシュ利用後、キンダーチョコレートバーが無料に！クリスマスプレゼントに最適！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walmart",
+    "item": "ウォルマートキャッシュ利用後、キンダーチョコレートバーが無料に！クリスマスプレゼントに最適！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "a7f8702fdebc",
+   "title": "30% Off Pillowfort Weighted Plush at Target (Today Only) | Prices from $10!",
+   "link": "https://thefreebieguy.com/pillowfort-weighted-plush-pillows/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-20T13:05Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": "2026-12-20",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/Pillowfort-Weighted-Plush-840x630.png",
+   "hot": false,
+   "stores": [
+    "Target"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 30,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "TargetでPillowfortの重みのあるぬいぐるみ30%オフ（本日限り）| 価格は$10から！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Target",
+    "item": "TargetでPillowfortの重みのあるぬいぐるみ30%オフ（本日限り）| 価格は$10から！",
+    "when": "12/20(日)まで",
+    "cond": ""
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "id": "781c27cc8835",
+   "title": "Kids’ Weighted Plush Animals only $17.50 at Target Today! (Our Team Is Obsessed!)",
+   "link": "https://moneysavingmom.com/kids-weighted-plush-animals-at-target/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-20T13:00Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": "2026-12-20",
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/11/Weighted-Plush.jpg",
+   "hot": false,
+   "stores": [
+    "Target"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "キッズ用重みのあるぬいぐるみ動物が、本日ターゲットでたったの$17.50！（私たちのチームは夢中です！）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Target",
+    "item": "キッズ用重みのあるぬいぐるみ動物が、本日ターゲットでたったの$17.50！（私たちのチームは夢中です！）",
+    "when": "12/20(日)まで",
+    "cond": "子ども向け"
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "id": "f962530fc32a",
+   "title": "Pillowfort Weighted Plushies from $10.50 on Target.com – Today ONLY",
+   "link": "https://hip2save.com/deals/target-daily-deals/",
+   "source": "Hip2Save",
+   "posted": "2026-12-20T12:57Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": "2026-12-20",
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/04/Pillowfort-Weighted-Dragon-Plush.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Target"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Pillowfortの重みのあるぬいぐるみがTarget.comで10.50ドルから – 今日限り",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Target",
+    "item": "Pillowfortの重みのあるぬいぐるみがTarget.comで10.50ドルから – 今日限り",
+    "when": "12/20(日)まで",
+    "cond": ""
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "id": "45a16ee7e05c",
+   "title": "Lowest Price! Brondell 3-Speed HEPA Air Purifier Just $99.99 Shipped (Reg $180)",
+   "link": "https://thefreebieguy.com/brondell-air-purifier/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-20T12:57Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/Brondell-Air-Purifier-840x630.png",
+   "hot": false,
+   "stores": [
+    "Lowe's"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 44,
+   "price": 99.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "最安値！Brondell 3段階HEPA空気清浄機が送料込みでわずか99.99ドル（通常価格180ドル）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Lowe's",
+    "item": "最安値！Brondell 3段階HEPA空気清浄機が送料込みでわずか99.99ドル（通常価格180ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "4bbdcb7549a0",
+   "title": "Score FREE Kohl’s Cash Today ONLY (Win Up to $100 w/ No Purchase!)",
+   "link": "https://hip2save.com/news/kohls-giveaway/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-20T12:45Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": "2026-12-20",
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Kohls-Cash-Giveaway.jpeg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Kohl's"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "本日限定でKohl's Cashを無料でゲット（購入なしで最大100ドルを獲得！）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Kohl's",
+    "item": "本日限定でKohl's Cashを無料でゲット（購入なしで最大100ドルを獲得！）",
+    "when": "12/20(日)まで",
+    "cond": ""
+   },
+   "date": "2026-12-20"
+  },
+  {
+   "id": "416ffa643455",
+   "title": "Scooter’s Coffee Deals | Free Air Freshener w/ Any Purchase on 12/21!",
+   "link": "https://thefreebieguy.com/scooters-coffee-deals/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-20T12:30Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": "2026-12-21",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Scooters-Coffee-Free-Tropical-Air-Freshener-thefreebieguy-840x630.png",
+   "hot": true,
+   "stores": [
+    "Scooter's Coffee"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": "2026-12-21"
+   },
+   "sum": {
+    "store": "Scooter’s Coffee",
+    "item": "芳香剤",
+    "when": "12/21",
+    "cond": "何か購入",
+    "what": "無料芳香剤",
+    "where": "Scooter's Coffee"
+   },
+   "ja": "芳香剤",
+   "jaVia": "gemini",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "75a01b61a0b6",
+   "title": "Wireless Label Maker Only $7 on Amazon (Lowest Price Ever!)",
+   "link": "https://hip2save.com/deals/niimbot-label-maker/",
+   "source": "Hip2Save",
+   "posted": "2026-12-20T12:20Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/02/NIIMBOT-Wireless-Label-Maker-1.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ワイヤレスラベルメーカーがAmazonでたったの7ドル（史上最安値！）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "ワイヤレスラベルメーカーがAmazonでたったの7ドル（史上最安値！）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "454e7543059b",
+   "title": "Paris Baguette Deals | Free Chocolate Bar OR Bear with $20+ on Sunday, December 20",
+   "link": "https://thefreebieguy.com/paris-baguette-freebies/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-20T12:20Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": "2026-12-20",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Paris-Baguette-840x630.png",
+   "hot": true,
+   "stores": [
+    "Paris Baguette"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": "2026-12-20"
+   },
+   "sum": {
+    "store": "Paris Baguette",
+    "item": "チョコバーまたはクマグッズ",
+    "when": "12/20(日)",
+    "cond": "$20以上購入",
+    "what": "無料チョコ等",
+    "where": "Paris Baguette"
+   },
+   "ja": "チョコバーまたはクマグッズ",
+   "jaVia": "gemini",
+   "date": "2026-12-20"
+  },
+  {
+   "id": "8d20f07494c9",
+   "title": "60% Off Walgreens Wall Decor w/ Free Same-Day Pickup",
+   "link": "https://hip2save.com/deals/walgreens-com-photo/",
+   "source": "Hip2Save",
+   "posted": "2026-12-20T12:15Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2024/11/Walgreens-16x20-Photo-Canvas.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Walgreens"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 60,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Walgreensのウォールデコが60%オフ、当日無料受け取り",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walgreens",
+    "item": "Walgreensのウォールデコが60%オフ、当日無料受け取り",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "87250b402c07",
+   "title": "Target Free Events: Demo Uno Championship Series Game & Hot Wheels Car Wash",
+   "link": "https://thefreebieguy.com/free-target-event/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-20T12:09Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Target-Bullseye-Mascot-840x630.png",
+   "hot": true,
+   "stores": [
+    "Target"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Target",
+    "item": "ウノやミニカーの体験イベント",
+    "cond": "店頭イベント",
+    "what": "無料体験",
+    "where": "Target"
+   },
+   "ja": "ウノやミニカーの体験イベント",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
+   "id": "71f4b3b1560f",
+   "title": "Beekeeper’s Naturals Kids Throat Soothing Lollipops 15-Count Only $6.99 Shipped on Amazon",
+   "link": "https://hip2save.com/deals/beekeepers-naturals-lollipops/",
+   "source": "Hip2Save",
+   "posted": "2026-12-20T12:07Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/07/Beekeepers-Naturals-Kids-Throat-Soothing-Lollipops.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Beekeeper’s Naturals キッズ のどを癒すロリポップキャンディ 15個入りがAmazonで送料込みわずか$6.99",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Beekeeper’s Naturals キッズ のどを癒すロリポップキャンディ 15個入りがAmazonで送料込みわずか$6.99",
+    "when": "",
+    "cond": "子ども向け"
+   },
+   "date": null
+  },
   {
    "id": "e20a6b3bba83",
    "title": "GO! Mystery Squishy Dumpling Just $4.97 on Walmart.com",
@@ -2080,6 +2534,45 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "4d5f66f8fc1e",
+   "title": "Grab a FREE Hanes Laundry Bag at Target’s Next Store Event on December 27th + More",
+   "link": "https://hip2save.com/deals/target-store-event/",
+   "source": "Hip2Save",
+   "posted": "2026-12-19T12:56Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": "2026-12-27",
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/target-Hanes-Event-.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Target"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": "2026-12-27"
+   },
+   "sum": {
+    "store": "Target",
+    "item": "Hanes ランドリーバッグ",
+    "when": "12/27",
+    "cond": "店頭イベント",
+    "what": "無料洗濯袋",
+    "where": "Target"
+   },
+   "ja": "Hanes ランドリーバッグ",
+   "jaVia": "gemini",
+   "date": "2026-12-27"
   },
   {
    "id": "0ff8f5abcf74",
@@ -4885,6 +5378,45 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "13f0f22198f9",
+   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
+   "link": "https://hip2save.com/deals/michaels-kids-classes/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-18T14:20Z",
+   "firstSeen": "2026-12-20T13:23Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Michaels"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": null
+   },
+   "sum": {
+    "store": "Michaels",
+    "item": "クッキーデコレーション体験",
+    "when": "12/19",
+    "cond": "予約不要",
+    "what": "無料体験",
+    "where": "Michaels"
+   },
+   "ja": "クッキーデコレーション体験",
+   "jaVia": "gemini",
+   "date": "2026-12-19"
   },
   {
    "id": "9d171173cbba",
@@ -9291,45 +9823,6 @@
    },
    "date": null,
    "dup": "34d9f1a1e5b4"
-  },
-  {
-   "id": "1a2978a5897f",
-   "title": "What To Know Before Thursday’s Lighted Christmas Parade in Downtown Bryan",
-   "link": "https://wtaw.com/what-to-know-before-thursdays-lighted-christmas-parade-in-downtown-bryan/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-16T22:13Z",
-   "firstSeen": "2026-12-20T06:24Z",
-   "expires": null,
-   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/16160145/Lighted-Parade-Route-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "localDate": "2026-12-17",
-   "freebie": null,
-   "ja": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
-    "when": "12/17(木)",
-    "cond": ""
-   },
-   "date": "2026-12-17"
   },
   {
    "id": "0540f4e9bec0",
@@ -18930,13 +19423,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Lowe'sリワードメンバーの皆さん！このレアなクーポンをお持ちですか？",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Lowe'sリワードメンバーの皆さん！このレアなクーポンをお持ちですか？",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "654bd5505902",
@@ -24029,77 +24524,6 @@
    }
   },
   {
-   "id": "511aa0086966",
-   "title": "Free Petco Events –  Free Pics with Santa + Free “Cocoa” and More in December!",
-   "link": "https://thefreebieguy.com/free-petco-events/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T13:22Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/PETCO-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Petco",
-    "item": "サンタとの写真撮影やココアなど",
-    "when": "12月中",
-    "cond": "ペット同伴",
-    "what": "無料写真撮影",
-    "where": "Petco"
-   },
-   "ja": "サンタとの写真撮影やココアなど",
-   "jaVia": "gemini",
-   "date": null
-  },
-  {
-   "id": "9eae49877195",
-   "title": "Chicken Salad Chick: Buy One, Get One FREE Quick Chicks!",
-   "link": "https://moneysavingmom.com/chicken-salad-chick-free-cup-of-soup-with-purchase-on-march-16th/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-12T13:21Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/01/Chicken-Salad-630x845.jpg",
-   "hot": true,
-   "stores": [
-    "レストラン全般"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Chicken Salad Chick：クイックチックスを 1 つ買うと、もう 1 つが無料！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "Chicken Salad Chick：クイックチックスを 1 つ買うと、もう 1 つが無料！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
    "id": "c36645fc926b",
    "title": "Joyroom Portable Apple Watch Charger Only $17.xx on Amazon (Reg. $35)",
    "link": "https://thefreebieguy.com/joyroom-portable-charger-amazon/",
@@ -24129,38 +24553,6 @@
    "sum": {
     "store": "Amazon",
     "item": "JoyroomのポータブルApple Watch充電器がAmazonでわずか$17.xx（通常価格$35）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "0b1646b455c5",
-   "title": "Join the Coca‑Cola 2026 Holiday Sweeps & IWG Instant Win Game! (80K+ Prizes!)",
-   "link": "https://moneysavingmom.com/join-the-coca-cola-2026-holiday-sweeps-iwg-instant-win-game-80k-prizes/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-12T13:00Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-1.20.16-PM.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "コカ・コーラ2026年ホリデー懸賞＆IWGインスタントウィンゲームに参加しましょう！（賞品8万点以上！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "コカ・コーラ2026年ホリデー懸賞＆IWGインスタントウィンゲームに参加しましょう！（賞品8万点以上！）",
     "when": "",
     "cond": ""
    }
@@ -24233,46 +24625,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "635e87ff69f9",
-   "title": "Top Weekend Freebies & Deals – Lowe’s Free Kids Workshop, 7 Brew Deals, & More!",
-   "link": "https://thefreebieguy.com/top-weekend-freebies-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T12:43Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2023/08/Top-Weekend-Freebies-Food-Deals-840x630.png",
-   "hot": true,
-   "stores": [
-    "Lowe's",
-    "7 Brew"
-   ],
-   "cats": [
-    "home",
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": null
-   },
-   "sum": {
-    "store": "Lowe's",
-    "item": "キッズ向けワークショップなど",
-    "when": "今週末",
-    "what": "無料工作体験",
-    "where": "Lowe'sなど"
-   },
-   "ja": "キッズ向けワークショップなど",
-   "jaVia": "gemini",
-   "date": null
   },
   {
    "id": "10d1161cbde1",
@@ -41120,210 +41472,6 @@
    "sum": {
     "store": "Target",
     "item": "ターゲットでキャンドルが40%オフ：なんと1.80ドルから！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "6ceb480646a4",
-   "title": "Amazon Grocery Flour 2lb Bag Only 97¢ Shipped",
-   "link": "https://hip2save.com/deals/amazon-flour/",
-   "source": "Hip2Save",
-   "posted": "2026-12-05T13:06Z",
-   "firstSeen": "2026-12-05T19:17Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/amazon-grocery-flour.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Amazon Grocery 小麦粉 2ポンド入り袋が送料込みでわずか97セント",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazon Grocery 小麦粉 2ポンド入り袋が送料込みでわずか97セント",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "a91b77c70bbb",
-   "title": "Step2 My First Christmas Tree only $34.99 at Kohl’s (Reg. $70)!",
-   "link": "https://moneysavingmom.com/step2-my-first-christmas-tree-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-05T13:00Z",
-   "firstSeen": "2026-12-05T19:17Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/09/Step2-My-First-Christmas-Tree-Set.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": 34.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Step2の「マイ・ファースト・クリスマスツリー」がKohl'sでたったの$34.99（通常価格$70）！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "Step2の「マイ・ファースト・クリスマスツリー」がKohl'sでたったの$34.99（通常価格$70）！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "5062b5bdfdcf",
-   "title": "Kohl’s Cash Ultimate Giveaway | You Could Score Up to $100 in Kohl’s Cash 12/5 & 12/6",
-   "link": "https://thefreebieguy.com/kohls-cash-ultimate-giveaway-event-get-free-kohls-coupons/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-05T12:56Z",
-   "firstSeen": "2026-12-05T19:17Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Kohls-Store-Front-840x630.png",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Kohl's Cashの豪華プレゼント | 12月5日と6日にKohl's Cashを最大100ドル獲得するチャンス",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "Kohl's Cashの豪華プレゼント | 12月5日と6日にKohl's Cashを最大100ドル獲得するチャンス",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "66a706e93a73",
-   "title": "Miss Vickie’s Kettle Chips 28-Count Just $9 Shipped on Amazon (Reg. $20)",
-   "link": "https://hip2save.com/deals/miss-vickies-potato-chips/",
-   "source": "Hip2Save",
-   "posted": "2026-12-05T12:45Z",
-   "firstSeen": "2026-12-05T19:17Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/06/Miss-Vickies-Jalapeno-Chips.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 55,
-   "price": 9.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ミス・ヴィッキーのケトルチップス28袋入りがAmazonで送料込みでわずか$9（通常価格$20）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ミス・ヴィッキーのケトルチップス28袋入りがAmazonで送料込みでわずか$9（通常価格$20）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "94866fa15e34",
-   "title": "Metallic Marker 24-Pack w/ Stencils Only $8 Shipped on Amazon (Reg. $14)",
-   "link": "https://hip2save.com/deals/metallic-markers/",
-   "source": "Hip2Save",
-   "posted": "2026-12-05T12:28Z",
-   "firstSeen": "2026-12-05T19:17Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/shuttle-art-metallic-markers.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 43,
-   "price": 8.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "メタリックマーカー24本セット（ステンシル付き）がAmazonで送料込みわずか8ドル（通常価格14ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "メタリックマーカー24本セット（ステンシル付き）がAmazonで送料込みわずか8ドル（通常価格14ドル）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "dd0173294b2e",
-   "title": "Target Weekly Ad Sneak Peek | We’ve Circled Our Faves!",
-   "link": "https://hip2save.com/deals/target-weekly-ad/",
-   "source": "Hip2Save",
-   "posted": "2026-12-05T12:00Z",
-   "firstSeen": "2026-12-05T19:17Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2020/07/Target-carts.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ターゲットの週間広告をチラ見せ | お気に入りを囲みました！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "ターゲットの週間広告をチラ見せ | お気に入りを囲みました！",
     "when": "",
     "cond": ""
    }
