@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T02:25Z",
- "count": 1240,
+ "updated": "2026-12-20T06:24Z",
+ "count": 1212,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 0
+   "added": 1
   },
   "h2s-free": {
    "read": 100,
@@ -15,8 +15,8 @@
    "added": 0
   },
   "ffp": {
-   "read": 20,
-   "added": 4
+   "read": 0,
+   "added": 0
   },
   "msm": {
    "read": 75,
@@ -24,7 +24,7 @@
   },
   "tfg": {
    "read": 40,
-   "added": 0
+   "added": 1
   },
   "mws": {
    "read": 20,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 0
+   "added": 1
   },
   "cstx": {
    "read": 5,
@@ -55,15 +55,85 @@
    "added": 0
   },
   "ja": {
-   "gemini": 25,
+   "gemini": 23,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 12,
+   "geminiToday": 2,
    "model": "gemini-flash-latest"
   }
  },
- "errors": [],
+ "errors": [
+  "Fast Food Post: https://www.fastfoodpost.com/feed/: HTTP Error 403: Forbidden"
+ ],
  "items": [
+  {
+   "id": "e20a6b3bba83",
+   "title": "GO! Mystery Squishy Dumpling Just $4.97 on Walmart.com",
+   "link": "https://hip2save.com/deals/walmart-mystery-squishy-dumpling/",
+   "source": "Hip2Save",
+   "posted": "2026-12-20T04:15Z",
+   "firstSeen": "2026-12-20T06:24Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Walmart-Mystery-Squishy.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "GO！ミステリー・スクイシー・ダンプリングがWalmart.comでたったの$4.97",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walmart",
+    "item": "GO！ミステリー・スクイシー・ダンプリングがWalmart.comでたったの$4.97",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "3ea857da2127",
+   "title": "Up to 60% Off The North Face Bags on Amazon",
+   "link": "https://thefreebieguy.com/the-north-face-backpacks-amazon-deals/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-20T02:28Z",
+   "firstSeen": "2026-12-20T06:24Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/The-North-Face-backpacks-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 60,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Amazonでザ・ノース・フェイスのバッグが最大60%オフ",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Amazonでザ・ノース・フェイスのバッグが最大60%オフ",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "5f77a3660f5f",
    "title": "Lowe’s Holiday Porch Set Only $49.50 (Reg. $100) | Includes TWO Trees, Wreath & Garland",
@@ -299,41 +369,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "f962530fc32a",
-   "title": "Score 40% Off Storage Baskets at Target – Today Only!",
-   "link": "https://hip2save.com/deals/target-daily-deals/",
-   "source": "Hip2Save",
-   "posted": "2026-12-19T21:15Z",
-   "firstSeen": "2026-12-19T21:22Z",
-   "expires": "2026-12-19",
-   "thumb": "https://hip2save.com/wp-content/uploads/2023/08/hand-holding-Brightroom-Y-Weave-Medium-Decorative-Storage-Basket.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ターゲットで収納バスケットが40%オフ – 今日限り！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "ターゲットで収納バスケットが40%オフ – 今日限り！",
-    "when": "12/19(土)まで",
-    "cond": ""
-   },
-   "date": "2026-12-19",
-   "dup": "aec94a2ee039"
   },
   {
    "id": "77f748728753",
@@ -1465,74 +1500,6 @@
    "date": null
   },
   {
-   "id": "4fe1e03c37c6",
-   "title": "Today Only! HUGE 16×20 Peel & Stick Photo Posters Just $5 at CVS + Free Same-Day Pickup",
-   "link": "https://hip2save.com/deals/cvs-photo-coupon/",
-   "source": "Hip2Save",
-   "posted": "2026-12-19T16:07Z",
-   "firstSeen": "2026-12-19T17:39Z",
-   "expires": "2026-12-19",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/cvs-photo-posters-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "CVS"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "本日限り！特大16×20インチの剥がして貼れるフォトポスターがCVSでたったの5ドル＋当日受け取り無料",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "CVS",
-    "item": "本日限り！特大16×20インチの剥がして貼れるフォトポスターがCVSでたったの5ドル＋当日受け取り無料",
-    "when": "12/19(土)まで",
-    "cond": ""
-   },
-   "date": "2026-12-19"
-  },
-  {
-   "id": "5f9e97d6e3da",
-   "title": "TODAY ONLY: 40% Off Target Slippers | Cozy Styles from $6",
-   "link": "https://hip2save.com/deals/target-slippers/",
-   "source": "Hip2Save",
-   "posted": "2026-12-19T15:59Z",
-   "firstSeen": "2026-12-19T17:39Z",
-   "expires": "2026-12-19",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/target-holiday-slippers.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "本日限り：ターゲットのスリッパが40%オフ | 快適なスタイルが6ドルから",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "本日限り：ターゲットのスリッパが40%オフ | 快適なスタイルが6ドルから",
-    "when": "12/19(土)まで",
-    "cond": ""
-   },
-   "date": "2026-12-19"
-  },
-  {
    "id": "68debc3ebd48",
    "title": "Hatchin’ Yoshi from The Super Mario Galaxy Movie is Just $27.99 at Walmart (Reg. $60)",
    "link": "https://thefreebieguy.com/new-hatchin-yoshi-from-the-super-mario-galaxy-movie/",
@@ -1909,74 +1876,6 @@
    "date": null
   },
   {
-   "id": "5bc7b92d82bc",
-   "title": "Wooden Trivet Tree 4-Piece Set Only $9.85 on Amazon (Today Only!)",
-   "link": "https://hip2save.com/deals/trivet-tree/",
-   "source": "Hip2Save",
-   "posted": "2026-12-19T14:53Z",
-   "firstSeen": "2026-12-19T17:39Z",
-   "expires": "2026-12-19",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/saparay-Wooden-Tree-Trivet-4-Piece-Set-w_-Stand.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-19",
-   "ja": "木製トリベットツリー4点セットがAmazonでたったの9.85ドル（本日限り！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "木製トリベットツリー4点セットがAmazonでたったの9.85ドル（本日限り！）",
-    "when": "12/19(土)まで",
-    "cond": ""
-   }
-  },
-  {
-   "id": "769845e182f3",
-   "title": "Save 20% on Owala at Target – TODAY ONLY (+ Check for Extra Savings!)",
-   "link": "https://hip2save.com/deals/target-owala/",
-   "source": "Hip2Save",
-   "posted": "2026-12-19T14:45Z",
-   "firstSeen": "2026-12-19T17:39Z",
-   "expires": "2026-12-19",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Owala-Purple-Bow-Print-Water-Bottle.jpeg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-19",
-   "ja": "TargetでOwalaが20%オフ – 本日限り（さらに追加割引の有無を確認！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "TargetでOwalaが20%オフ – 本日限り（さらに追加割引の有無を確認！）",
-    "when": "12/19(土)まで",
-    "cond": ""
-   }
-  },
-  {
    "id": "ff0bf99429c0",
    "title": "*HOT* Collagen Gummies with Biotin, 60-Count only $17.35 shipped {Gretchen Loves These!}",
    "link": "https://moneysavingmom.com/hot-collagen-gummies-with-biotin-deal/",
@@ -2047,40 +1946,6 @@
    "date": null
   },
   {
-   "id": "0f4cad155a91",
-   "title": "Today Only! Lenovo Chromebook M 15.3″ 2K Laptop Only $169 at Best Buy (Reg $399)",
-   "link": "https://thefreebieguy.com/best-buy-chromebook-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-19T14:00Z",
-   "firstSeen": "2026-12-19T17:39Z",
-   "expires": "2026-12-19",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Lenovo-chromebook--840x630.png",
-   "hot": false,
-   "stores": [
-    "Best Buy"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 58,
-   "price": 169.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-19",
-   "ja": "本日限り！Lenovo Chromebook M 15.3インチ2KノートパソコンがBest Buyでたったの169ドル（通常価格399ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Best Buy",
-    "item": "本日限り！Lenovo Chromebook M 15.3インチ2KノートパソコンがBest Buyでたったの169ドル（通常価格399ドル）",
-    "when": "12/19(土)まで",
-    "cond": ""
-   }
-  },
-  {
    "id": "5b725132e70c",
    "title": "Bella 7-Quart Programmable Slow Cooker w/ Searing Function Only $29.99 (Reg. $70)",
    "link": "https://thefreebieguy.com/bella-slow-cooker/",
@@ -2111,40 +1976,6 @@
     "store": "Best Buy",
     "item": "Bella 7クォート プログラマブルスロークッカー（焼き付け機能付き）がわずか$29.99（通常価格$70）",
     "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "4e3b672dcfa8",
-   "title": "Amazon’s Super Saturday Sale | Big Savings on Last Minute Gifts Today Only",
-   "link": "https://thefreebieguy.com/amazon-super-saturday-sale/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-19T13:38Z",
-   "firstSeen": "2026-12-19T17:39Z",
-   "expires": "2026-12-19",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/kendall-with-amazon-boxes-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-19",
-   "ja": "Amazonのスーパーサタデーセール | 直前ギフトがお得に。本日限り",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonのスーパーサタデーセール | 直前ギフトがお得に。本日限り",
-    "when": "12/19(土)まで",
     "cond": ""
    }
   },
@@ -2251,76 +2082,6 @@
    }
   },
   {
-   "id": "f933c774ae60",
-   "title": "Chicken Salad Chick | BOGO Free Quick Chicks on Saturdays in December!",
-   "link": "https://thefreebieguy.com/chicken-salad-chick-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-19T12:54Z",
-   "firstSeen": "2026-12-19T17:39Z",
-   "expires": "2026-12-19",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/BOGO-Free-Quick-Chicks-at-Chicken-Salad-Chick-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free",
-    "bogo"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-19",
-   "ja": "Chicken Salad Chick | 12月の土曜日はクイックチックスが1つ頼むと1つ無料！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "Chicken Salad Chick | 12月の土曜日はクイックチックスが1つ頼むと1つ無料！",
-    "when": "12/19(土)まで",
-    "cond": ""
-   },
-   "dup": "9eae49877195"
-  },
-  {
-   "id": "bc9d627571cc",
-   "title": "Free Events at GameStop! Magic Meetup Commander Event on December 19 at 6 PM",
-   "link": "https://thefreebieguy.com/gamestop-event/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-19T12:20Z",
-   "firstSeen": "2026-12-19T12:30Z",
-   "expires": "2026-12-19",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/GameStop-Events-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-19"
-   },
-   "sum": {
-    "store": "GameStop",
-    "item": "Magic交流会参加",
-    "when": "12/19 18時",
-    "what": "無料イベント",
-    "where": "GameStop"
-   },
-   "ja": "Magic交流会参加",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
-  },
-  {
    "id": "0ff8f5abcf74",
    "title": "Kobalt Steel Tool Chests from $159 Shipped at Lowes (Reg $249)",
    "link": "https://thefreebieguy.com/kobalt-steel-tool-chest/",
@@ -2353,40 +2114,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "3651a8980319",
-   "title": "10 Random Gifts We Bought on Amazon Today (Teen, Men, & Kids Ideas!)",
-   "link": "https://hip2save.com/product-reviews/best-things-to-buy-on-amazon/",
-   "source": "Hip2Save",
-   "posted": "2026-12-19T12:00Z",
-   "firstSeen": "2026-12-19T12:30Z",
-   "expires": "2026-12-19",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/amazon-boxes.jpeg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "今日Amazonで購入した10個のランダムなギフト（ティーン、男性、子ども向けアイデア！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "今日Amazonで購入した10個のランダムなギフト（ティーン、男性、子ども向けアイデア！）",
-    "when": "12/19(土)まで",
-    "cond": "子ども向け"
-   },
-   "date": "2026-12-19"
   },
   {
    "id": "479de77cb76b",
@@ -2630,132 +2357,6 @@
    "ja": "サンタからの電話や手紙",
    "jaVia": "gemini",
    "date": null
-  },
-  {
-   "id": "32d4aceeb0f9",
-   "title": "Community Yoga at Lake Walk",
-   "link": "https://www.destinationbryan.com/events/yoga-at-lake-walk/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-18T23:32Z",
-   "firstSeen": "2026-12-18T23:32Z",
-   "expires": "2026-12-19",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-19",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Lake Walk",
-    "item": "Lake Walk の湖畔で参加できるコミュニティヨガ",
-    "when": "12/19(土)",
-    "cond": "屋外",
-    "what": "湖畔ヨガ",
-    "where": "Lake Walk"
-   },
-   "ja": "Lake Walk の湖畔で参加できるコミュニティヨガ",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "スポーツ"
-   ],
-   "family": true,
-   "date": "2026-12-19",
-   "freebie": null
-  },
-  {
-   "id": "3b80a40317c7",
-   "title": "Moonlit Bazaar at Rountree Market",
-   "link": "https://www.destinationbryan.com/events/moonlit-bazaar/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-18T23:32Z",
-   "firstSeen": "2026-12-18T23:32Z",
-   "expires": "2026-12-19",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-19",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Rountree Market",
-    "item": "Rountree Market の夜のバザール(屋台・雑貨)",
-    "when": "12/19(土)",
-    "what": "夜のマーケット",
-    "where": "Rountree Market"
-   },
-   "ja": "Rountree Market の夜のバザール(屋台・雑貨)",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-19",
-   "freebie": null
-  },
-  {
-   "id": "a92e2275a818",
-   "title": "Singing and Slinging with Santa — Dinner and a Show",
-   "link": "https://www.destinationbryan.com/events/singing-and-slinging-with-santa-dinner-and-a-show/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-18T23:32Z",
-   "firstSeen": "2026-12-18T23:32Z",
-   "expires": "2026-12-19",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-19",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "110 N Bryan Ave",
-    "item": "サンタが登場する食事付きショー",
-    "when": "12/19(土)",
-    "cond": "食事付き・有料",
-    "what": "サンタのショー",
-    "where": "ダウンタウンBryan"
-   },
-   "ja": "サンタが登場する食事付きショー",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-19",
-   "freebie": null
   },
   {
    "id": "7a6cc6e0e2c0",
@@ -3073,44 +2674,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "4d5f66f8fc1e",
-   "title": "Score a FREE Target Gift Bag (12/19 Only)",
-   "link": "https://hip2save.com/deals/target-store-event/",
-   "source": "Hip2Save",
-   "posted": "2026-12-18T20:55Z",
-   "firstSeen": "2026-12-19T00:32Z",
-   "expires": "2026-12-19",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/loreal-bag-target-event.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-19"
-   },
-   "sum": {
-    "store": "Target",
-    "item": "ギフトバッグ",
-    "when": "12/19",
-    "what": "無料ギフトバッグ",
-    "where": "Target"
-   },
-   "ja": "ギフトバッグ",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
   },
   {
    "id": "006642d30067",
@@ -5290,45 +4853,6 @@
    }
   },
   {
-   "id": "13f0f22198f9",
-   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
-   "link": "https://hip2save.com/deals/michaels-kids-classes/",
-   "source": "Hip2Save",
-   "posted": "2026-12-18T14:20Z",
-   "firstSeen": "2026-12-18T16:16Z",
-   "expires": "2026-12-19",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": null
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "クッキーデコレーション体験",
-    "when": "12/19(土)",
-    "cond": "予約不要",
-    "what": "無料イベント",
-    "where": "Michaels"
-   },
-   "date": "2026-12-19",
-   "ja": "クッキーデコレーション体験",
-   "jaVia": "gemini"
-  },
-  {
    "id": "a1e072e179a6",
    "title": "Electric Heated Throw Blanket Only $29.xx on Amazon (Reg. $50)",
    "link": "https://thefreebieguy.com/hyleory-electric-heated-throw-blanke/",
@@ -5704,45 +5228,6 @@
    },
    "date": null,
    "ja": "今週、Dell Rewardsの500ポイントが無料",
-   "jaVia": "claude"
-  },
-  {
-   "id": "4bbdcb7549a0",
-   "title": "Kohl’s Is Giving Away Up to $100 in FREE Kohl’s Cash This Weekend",
-   "link": "https://hip2save.com/news/kohls-giveaway/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-18T12:35Z",
-   "firstSeen": "2026-12-18T16:16Z",
-   "expires": "2026-12-19",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Kohls-Cash-Giveaway.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-19"
-   },
-   "sum": {
-    "store": "Kohl's",
-    "item": "今週末、Kohl'sで最大$100分のKohl's Cash配布",
-    "when": "12/19(土)〜12/20(日)",
-    "cond": "",
-    "what": "Kohl's Ca…",
-    "where": "Kohl's"
-   },
-   "date": "2026-12-19",
-   "ja": "今週末、Kohl'sで最大$100分のKohl's Cash配布",
    "jaVia": "claude"
   },
   {
@@ -9806,6 +9291,45 @@
    },
    "date": null,
    "dup": "34d9f1a1e5b4"
+  },
+  {
+   "id": "1a2978a5897f",
+   "title": "What To Know Before Thursday’s Lighted Christmas Parade in Downtown Bryan",
+   "link": "https://wtaw.com/what-to-know-before-thursdays-lighted-christmas-parade-in-downtown-bryan/",
+   "source": "WTAW(カレッジステーション)",
+   "posted": "2026-12-16T22:13Z",
+   "firstSeen": "2026-12-20T06:24Z",
+   "expires": null,
+   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/16160145/Lighted-Parade-Route-300x169.jpg",
+   "noAlert": true,
+   "region": "College Station",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "localDate": "2026-12-17",
+   "freebie": null,
+   "ja": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
+    "when": "12/17(木)",
+    "cond": ""
+   },
+   "date": "2026-12-17"
   },
   {
    "id": "0540f4e9bec0",
@@ -14006,49 +13530,6 @@
    "freebie": null
   },
   {
-   "id": "74f8cf90347a",
-   "title": "The Farmers' Market in Brazos County",
-   "link": "https://www.destinationbryan.com/events/the-farmers-market-in-brazos-county/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-15T23:32Z",
-   "firstSeen": "2026-12-15T23:32Z",
-   "expires": "2026-12-19",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-19",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Midtown Park",
-    "item": "毎週土曜のブラゾス郡ファーマーズマーケット",
-    "when": "毎週土曜",
-    "cond": "屋外",
-    "what": "ファーマーズマーケ…",
-    "where": "Midtown Park"
-   },
-   "ja": "毎週土曜のブラゾス郡ファーマーズマーケット",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-19",
-   "freebie": null
-  },
-  {
    "id": "fadc4d000f54",
    "title": "Rountree Market at Midtown Park",
    "link": "https://www.destinationbryan.com/events/sunday-market-at-rountree/",
@@ -14473,46 +13954,6 @@
     "cond": ""
    },
    "dup": "4463fa72b358"
-  },
-  {
-   "id": "6b6ad1459336",
-   "title": "National Ugly Sweater Day 2026 | Get Freebies & Deals at Krispy Kreme, Dunkin’ and More on Dec. 19th!",
-   "link": "https://thefreebieguy.com/national-ugly-sweater-day-freebies-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-15T21:25Z",
-   "firstSeen": "2026-12-16T06:35Z",
-   "expires": "2026-12-19",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/National-Ugly-Sweater-Day-Freebies-and-Deals-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Dunkin'",
-    "Krispy Kreme"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-19",
-    "roundup": true
-   },
-   "sum": {
-    "store": "Krispy Kreme, Dunkin'",
-    "item": "無料特典や割引ディール",
-    "when": "12/19",
-    "what": "無料特典・割引",
-    "where": "Krispy Kreme等"
-   },
-   "ja": "無料特典や割引ディール",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
   },
   {
    "id": "855fca6dba10",
@@ -16339,44 +15780,6 @@
    }
   },
   {
-   "id": "8cebf8836663",
-   "title": "Michaels Has Free Craft Classes | Free Cookie Decorating Event on 12/19!",
-   "link": "https://thefreebieguy.com/michaels-free-craft-classes/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-15T16:57Z",
-   "firstSeen": "2026-12-15T17:04Z",
-   "expires": "2026-12-19",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/Michaels-Store-TFG-840x630.png",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-19"
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "クッキーデコレーション体験",
-    "when": "12/19",
-    "what": "無料クラフト",
-    "where": "Michaels"
-   },
-   "ja": "クッキーデコレーション体験",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
-  },
-  {
    "id": "04872064106e",
    "title": "Grab Rollback Savings on Samsung Galaxy Tabs + Giftable Buds & Watches",
    "link": "https://hip2save.com/deals/savings-walmart-samsung-galaxy-tabs/",
@@ -16479,83 +15882,6 @@
    "date": null
   },
   {
-   "id": "f20f3f43bdc2",
-   "title": "Target: FREE Gigglescape Holiday Store Event on December 19th!",
-   "link": "https://moneysavingmom.com/target-free-store-event/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-15T16:38Z",
-   "firstSeen": "2026-12-15T17:04Z",
-   "expires": "2026-12-19",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-10.34.35-AM.png",
-   "hot": true,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-19"
-   },
-   "sum": {
-    "store": "Target",
-    "item": "Gigglescapeホリデーイベント",
-    "when": "12/19",
-    "what": "無料イベント",
-    "where": "Target"
-   },
-   "ja": "Gigglescapeホリデーイベント",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
-  },
-  {
-   "id": "cb7c188fd75e",
-   "title": "Michaels: FREE Cookie Decorating Kids Event on December 19th!",
-   "link": "https://moneysavingmom.com/michaels-free-events/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-15T16:33Z",
-   "firstSeen": "2026-12-15T17:04Z",
-   "expires": "2026-12-19",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-10.21.15-AM.png",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-19"
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "キッズクッキーデコ体験",
-    "when": "12/19",
-    "cond": "子ども限定",
-    "what": "無料キッズ企画",
-    "where": "Michaels"
-   },
-   "ja": "キッズクッキーデコ体験",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
-  },
-  {
    "id": "7a2db25775c9",
    "title": "U.S. Bank Offer: Walmart.com, Get 5%-10% Cashback (Max $8 Cashback)",
    "link": "https://www.doctorofcredit.com/chase-offers-walmart-com-get-5-cashback-max-7-50/",
@@ -16588,45 +15914,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "7b581f721896",
-   "title": "Lowe’s Freebies & Giveaways 2026: Score a FREE Mini Cooler Mug on December 19!",
-   "link": "https://thefreebieguy.com/lowes-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-15T16:30Z",
-   "firstSeen": "2026-12-15T17:04Z",
-   "expires": "2026-12-19",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/Free-Lowes-Mini-Cooler-Cup-Giveaway-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-19"
-   },
-   "sum": {
-    "store": "Lowe's",
-    "item": "Lowe'sでミニクーラーマグ無料配布",
-    "when": "12/19(土)",
-    "what": "マグ無料",
-    "where": "Lowe's",
-    "cond": "店頭"
-   },
-   "ja": "Lowe'sでミニクーラーマグ無料配布",
-   "jaVia": "claude",
-   "date": "2026-12-19"
   },
   {
    "id": "108fedfd9dcd",
@@ -18963,13 +18250,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ホビー・ロビーのクリスマスデコレーションが60%オフ | オーナメント、手芸品など80セントから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Hobby Lobby",
-    "item": "",
+    "item": "ホビー・ロビーのクリスマスデコレーションが60%オフ | オーナメント、手芸品など80セントから",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "499dc1cac76f",
@@ -18995,13 +18284,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "子供用インスタントプリントデジタルカメラがAmazonで送料込み14.99ドル（通常価格40ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "子供用インスタントプリントデジタルカメラがAmazonで送料込み14.99ドル（通常価格40ドル）",
     "when": "",
     "cond": "子ども向け"
-   },
-   "date": null
+   }
   },
   {
    "id": "db37e9113190",
@@ -19027,13 +18318,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Royal Danskクッキーが送料込みでわずか$3.81！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Royal Danskクッキーが送料込みでわずか$3.81！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "884a70f07194",
@@ -19059,13 +18352,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "24ピースのカトラリーセットがAmazonでたったの$12.98（通常価格$26）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "24ピースのカトラリーセットがAmazonでたったの$12.98（通常価格$26）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "dd9932e2c55b",
@@ -19091,13 +18386,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*新着* Walmart.comでクリスマス向けBrickcraftセットが$4.97から | クリスマスソックスにぴったり",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "*新着* Walmart.comでクリスマス向けBrickcraftセットが$4.97から | クリスマスソックスにぴったり",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "7f96dd4aad5c",
@@ -19123,13 +18420,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ラインストーンのきらめき40,000ピースキットがAmazonでたったの$4.99（楽しいギフトのアイデア！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ラインストーンのきらめき40,000ピースキットがAmazonでたったの$4.99（楽しいギフトのアイデア！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f6a0dc9c85f6",
@@ -19155,13 +18454,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Royal DanskデンマーククッキーがAmazonでたったの$3.xx（通常価格$6）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Royal DanskデンマーククッキーがAmazonでたったの$3.xx（通常価格$6）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f198eaef0785",
@@ -19187,13 +18488,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "31ドル以上の製品がCVSリワード適用後6ドル未満に",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "31ドル以上の製品がCVSリワード適用後6ドル未満に",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "31e0a272a193",
@@ -19219,13 +18522,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-23",
+   "ja": "ピザハットのお得情報 | 12月23日まで12日間のお得情報！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Pizza Hut",
-    "item": "",
+    "item": "ピザハットのお得情報 | 12月23日まで12日間のお得情報！",
     "when": "12/23(水)まで",
     "cond": ""
-   },
-   "date": "2026-12-23"
+   }
   },
   {
    "id": "abb135a4e0d3",
@@ -19251,13 +18556,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Royal Danskバタークッキー缶がAmazonで送料込みわずか$3.81",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Royal Danskバタークッキー缶がAmazonで送料込みわずか$3.81",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "db37e9113190"
   },
   {
@@ -19284,13 +18591,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-23",
+   "ja": "Whataburger のお得情報 | 12 月 23 日までの毎日のお得情報！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Whataburger",
-    "item": "",
+    "item": "Whataburger のお得情報 | 12 月 23 日までの毎日のお得情報！",
     "when": "12/23(水)まで",
     "cond": ""
-   },
-   "date": "2026-12-23"
+   }
   },
   {
    "id": "41fa2b72f0f0",
@@ -19316,13 +18625,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ジョンディアの砂場プレイセットがAmazonで送料込み42.99ドル（通常価格90ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ジョンディアの砂場プレイセットがAmazonで送料込み42.99ドル（通常価格90ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6c5c274155a6",
@@ -19348,13 +18659,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "話題のホームデポのクリスマスバケツが今ならわずか88セント！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Home Depot",
-    "item": "",
+    "item": "話題のホームデポのクリスマスバケツが今ならわずか88セント！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "879a3acfb0c2",
@@ -19380,13 +18693,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "CVSでギフトセットが5.49ドルから！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "CVSでギフトセットが5.49ドルから！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "aeae346b7577",
@@ -19412,13 +18727,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "HempzミニローションホリデーキットがAmazonで送料込みでわずか$13（通常価格$20）＋その他",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "HempzミニローションホリデーキットがAmazonで送料込みでわずか$13（通常価格$20）＋その他",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "1ce63e84a81c",
@@ -19444,13 +18761,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "MAREE温熱アイマスク（16枚入り）が送料込みでわずか$6.39（通常価格$25！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "MAREE温熱アイマスク（16枚入り）が送料込みでわずか$6.39（通常価格$25！）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "194dc532c844"
   },
   {
@@ -19477,13 +18796,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Maree育毛サプリメント、120粒入りが送料込みでわずか$7.19！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Maree育毛サプリメント、120粒入りが送料込みでわずか$7.19！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f68d9902784c",
@@ -19507,13 +18828,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "PetSmartで魚に餌をあげよう＋バースデー・バッシュがやってくる！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "PetSmart",
-    "item": "",
+    "item": "PetSmartで魚に餌をあげよう＋バースデー・バッシュがやってくる！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4af98ec7c101",
@@ -19539,13 +18862,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースカーディガンセーターがAmazonでわずか$12.49（通常価格$40）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "レディースカーディガンセーターがAmazonでわずか$12.49（通常価格$40）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "902be5939ca8",
@@ -19571,13 +18896,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "LEGOミニビルドがたったの$3.99！{クリスマスプレゼントのアイデア！】",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "LEGOミニビルドがたったの$3.99！{クリスマスプレゼントのアイデア！】",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d9b2164e621e",
@@ -20849,44 +20176,6 @@
    "jaVia": "gemini",
    "date": null,
    "dup": "a9eea54cd676"
-  },
-  {
-   "id": "87250b402c07",
-   "title": "Target Free Events: Gigglescape Toy Event + Free Beauty Gift Bag on December 19",
-   "link": "https://thefreebieguy.com/free-target-event/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-14T13:35Z",
-   "firstSeen": "2026-12-14T15:41Z",
-   "expires": "2026-12-19",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Gigglescape-1-840x630.png",
-   "hot": true,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-19"
-   },
-   "sum": {
-    "store": "Target",
-    "item": "トイイベント・ギフトバッグ",
-    "when": "12/19",
-    "what": "無料ギフトバッグ",
-    "where": "Target"
-   },
-   "ja": "トイイベント・ギフトバッグ",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
   },
   {
    "id": "4616d0ea45ed",
@@ -40435,40 +39724,6 @@
    }
   },
   {
-   "id": "8b3a2314193b",
-   "title": "Lowe’s Mini Cooler Cup Giveaway on 12/19 (First 120 ONLY)",
-   "link": "https://hip2save.com/deals/lowes-freebies/",
-   "source": "Hip2Save",
-   "posted": "2026-12-06T13:44Z",
-   "firstSeen": "2026-12-06T19:17Z",
-   "expires": "2026-12-19",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/lowes-mini-cooler.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-19",
-   "ja": "12月19日、Lowe'sのミニクーラーカップをプレゼント（先着120名様のみ）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Lowe's",
-    "item": "12月19日、Lowe'sのミニクーラーカップをプレゼント（先着120名様のみ）",
-    "when": "12/19(土)まで",
-    "cond": "先着120名"
-   }
-  },
-  {
    "id": "9b5cfd0b205d",
    "title": "Up to 80% Off Lowe’s Ceiling Lights | Styles from $29 Shipped!",
    "link": "https://hip2save.com/deals/lowes-lighting-sale/",
@@ -42074,179 +41329,6 @@
    }
   },
   {
-   "id": "9dca10bb21b8",
-   "title": "Sam’s Club Membership Deal: Get $20 in Sam’s Cash (A Surprising Number of People Are Eligible)",
-   "link": "https://momswhosave.com/sams-club-membership-discount-deal-eligible-groups/",
-   "source": "Moms Who Save",
-   "posted": "2026-12-05T05:18Z",
-   "firstSeen": "2026-12-07T01:53Z",
-   "expires": null,
-   "thumb": "https://momswhosave.com/wp-content/uploads/2026/05/sams-club-membership-20-Pinterest-2.jpg",
-   "hot": false,
-   "stores": [
-    "Sam's Club"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "サムズクラブのメンバーシップ特典：サムズキャッシュ20ドルを獲得（驚くほど多くの人が対象となっています）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Sam's Club",
-    "item": "サムズクラブのメンバーシップ特典：サムズキャッシュ20ドルを獲得（驚くほど多くの人が対象となっています）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "3ce626a8459f",
-   "title": "Adjustable Weight Bench Only $43.79 Shipped on Amazon",
-   "link": "https://hip2save.com/deals/adjustable-weight-bench/",
-   "source": "Hip2Save",
-   "posted": "2026-12-05T04:10Z",
-   "firstSeen": "2026-12-05T04:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/04/NicePeople-Adjustable-Weight-Bench.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "調節可能なウエイトベンチがAmazonで送料込み43.79ドルのみ",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "調節可能なウエイトベンチがAmazonで送料込み43.79ドルのみ",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "b08ba7224332",
-   "title": "Active Mold Stain Remover Only $9.98 Shipped on Amazon (Reg. $22)",
-   "link": "https://hip2save.com/deals/active-mold-stain-remover/",
-   "source": "Hip2Save",
-   "posted": "2026-12-05T03:50Z",
-   "firstSeen": "2026-12-05T03:53Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/05/active-mold-stain-remover-gel-.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 55,
-   "price": 9.98,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "アクティブカビ取り剤がAmazonで送料込み9.98ドル（通常価格22ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "アクティブカビ取り剤がAmazonで送料込み9.98ドル（通常価格22ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "efda33b24327",
-   "title": "Metal Kitchen Shears 3-Pack Only $9.99 on Amazon",
-   "link": "https://hip2save.com/deals/metal-kitchen-shears/",
-   "source": "Hip2Save",
-   "posted": "2026-12-05T03:00Z",
-   "firstSeen": "2026-12-05T03:53Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/08/kitchen-shears.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "金属製キッチンはさみ3本セットがAmazonでたったの$9.99",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "金属製キッチンはさみ3本セットがAmazonでたったの$9.99",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "e182ae53f210",
-   "title": "Natural Grocers Holly Deals Event Through Dec. 19! 200 Will Score a Free Gift Bag!",
-   "link": "https://thefreebieguy.com/free-gift-at-natural-grocers/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-04T14:52Z",
-   "firstSeen": "2026-12-04T19:07Z",
-   "expires": "2026-12-19",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Natural-Grocers-Holiday-Gift-Bag-Giveaway-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-19"
-   },
-   "sum": {
-    "store": "Natural Grocers",
-    "item": "ギフトバッグ無料",
-    "when": "〜12/19",
-    "cond": "先着200名",
-    "what": "無料ギフト",
-    "where": "Natural Grocers"
-   },
-   "ja": "ギフトバッグ無料",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
-  },
-  {
    "id": "06cb8e81131d",
    "title": "BIG Pokémon Pikachu Plush Just $25 on Walmart.com",
    "link": "https://hip2save.com/deals/pokemon-plush/",
@@ -42289,43 +41371,6 @@
    "jaVia": "claude"
   },
   {
-   "id": "875dfa12570b",
-   "title": "FREE Holiday Craft Event on December 19th at Pottery Barn Kids!",
-   "link": "https://moneysavingmom.com/free-fathers-day-craft-event-at-pottery-barn/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-03T17:09Z",
-   "firstSeen": "2026-12-03T18:14Z",
-   "expires": "2026-12-19",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/05/Screenshot-2026-12-03-at-10.54.09-AM.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-19"
-   },
-   "sum": {
-    "store": "Pottery Barn Kids",
-    "item": "ホリデークラフトイベント",
-    "when": "12/19",
-    "cond": "子ども向け",
-    "what": "無料工作イベント",
-    "where": "Pottery Barn"
-   },
-   "date": "2026-12-19",
-   "ja": "ホリデークラフトイベント",
-   "jaVia": "gemini"
-  },
-  {
    "id": "f6961db15c19",
    "title": "You’ll Have To Travel For This McDonald’s x Pokémon Collab",
    "link": "https://sporked.com/article/mcdonalds-pokemon-hong-kong/",
@@ -42366,44 +41411,6 @@
     "what": "ポケモン海外版",
     "where": "海外"
    }
-  },
-  {
-   "id": "d7bdfa2b8b93",
-   "title": "Free Pottery Barn Kids Weekly Story Time Every Friday + Holiday Craft Event on 12/19",
-   "link": "https://thefreebieguy.com/pottery-barn-kids-events/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-03T12:44Z",
-   "firstSeen": "2026-12-03T18:14Z",
-   "expires": "2026-12-19",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Pottery-Barn-Summer-Craft-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-19"
-   },
-   "sum": {
-    "store": "Pottery Barn Kids",
-    "item": "毎週金曜の読み聞かせ等",
-    "when": "毎週金曜・12/19",
-    "cond": "子ども向け",
-    "what": "無料イベント",
-    "where": "Pottery Barn"
-   },
-   "date": "2026-12-19",
-   "ja": "毎週金曜の読み聞かせ等",
-   "jaVia": "gemini",
-   "dup": "875dfa12570b"
   },
   {
    "id": "abb71a95c9f1",
