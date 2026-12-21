@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T22:26Z",
+ "updated": "2026-12-21T01:36Z",
  "count": 1223,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 14
+   "added": 3
   },
   "h2s-free": {
    "read": 100,
@@ -20,11 +20,11 @@
   },
   "msm": {
    "read": 75,
-   "added": 6
+   "added": 4
   },
   "tfg": {
    "read": 40,
-   "added": 6
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 0
+   "added": 1
   },
   "cstx": {
    "read": 5,
@@ -56,9 +56,9 @@
   },
   "ja": {
    "gemini": 25,
-   "geminiEvent": 1,
+   "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 8,
+   "geminiToday": 10,
    "model": "gemini-flash-latest"
   }
  },
@@ -547,8 +547,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "fa3c3a51da24",
-   "date": null
+   "date": null,
+   "dup": "fa3c3a51da24"
   },
   {
    "id": "81123f705eed",
@@ -3914,13 +3914,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "コールズのお揃いパジャマパンツがわずか$5.99から、その他多数！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "コールズのお揃いパジャマパンツがわずか$5.99から、その他多数！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "dc3403f535e7",
@@ -5406,13 +5408,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ヌテラミニジャーがたったの1ドル（クリスマスプレゼントのアイデア！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ヌテラミニジャーがたったの1ドル（クリスマスプレゼントのアイデア！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5b2262aa5daa",
@@ -7037,45 +7041,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "13f0f22198f9",
-   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
-   "link": "https://hip2save.com/deals/michaels-kids-classes/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-18T14:20Z",
-   "firstSeen": "2026-12-20T22:26Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": null
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "クッキーデコレーション体験",
-    "when": "12/19",
-    "cond": "予約不要",
-    "what": "無料イベント",
-    "where": "Michaels"
-   },
-   "ja": "クッキーデコレーション体験",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
   },
   {
    "id": "9d171173cbba",
@@ -11482,6 +11447,45 @@
    },
    "date": null,
    "dup": "34d9f1a1e5b4"
+  },
+  {
+   "id": "1a2978a5897f",
+   "title": "What To Know Before Thursday’s Lighted Christmas Parade in Downtown Bryan",
+   "link": "https://wtaw.com/what-to-know-before-thursdays-lighted-christmas-parade-in-downtown-bryan/",
+   "source": "WTAW(カレッジステーション)",
+   "posted": "2026-12-16T22:13Z",
+   "firstSeen": "2026-12-21T01:36Z",
+   "expires": null,
+   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/16160145/Lighted-Parade-Route-300x169.jpg",
+   "noAlert": true,
+   "region": "College Station",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "localDate": "2026-12-17",
+   "freebie": null,
+   "ja": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
+    "when": "12/17(木)",
+    "cond": ""
+   },
+   "date": "2026-12-17"
   },
   {
    "id": "0540f4e9bec0",
@@ -18890,8 +18894,7 @@
     "item": "TRODANCEミニジュエリートラベルケースがAmazonでたったの$3.xx（通常価格$5）",
     "when": "",
     "cond": ""
-   },
-   "dup": "82c2286aba81"
+   }
   },
   {
    "id": "0df2f93bddaa",
@@ -21153,13 +21156,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "サンタからの特別便！無料の北極発送ラベルを印刷しましょう",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "サンタからの特別便！無料の北極発送ラベルを印刷しましょう",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "490a9772a440",
@@ -21185,13 +21190,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "シェルパ裏地のクイーンサイズ掛け布団セットがAmazonでたったの$18.xx（通常価格$60）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "シェルパ裏地のクイーンサイズ掛け布団セットがAmazonでたったの$18.xx（通常価格$60）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "76e19420fe62",
@@ -21217,13 +21224,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*大人気* Gelli Gels Minecraft 3パックがたったの$16.44！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "*大人気* Gelli Gels Minecraft 3パックがたったの$16.44！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "81c8f6094924",
@@ -21249,13 +21258,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "マインクラフトのスライミーグループ・ジェリジェル3個がAmazonでたったの16ドル（通常価格22ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "マインクラフトのスライミーグループ・ジェリジェル3個がAmazonでたったの16ドル（通常価格22ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3f59b11432b9",
@@ -21281,13 +21292,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreensのギフトセットが1つたったの$3.75！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreensのギフトセットが1つたったの$3.75！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "a6354c3e70de"
   },
   {
@@ -21314,13 +21327,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ミニサイズのピンクスタッフトイレクリーナーがあることをご存知でしたか？！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ミニサイズのピンクスタッフトイレクリーナーがあることをご存知でしたか？！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c94a748b7e06",
@@ -21344,13 +21359,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ARM & HAMMERの新しいSerenity Timeバスコレクションのチャターボックスに応募しましょう！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "ARM & HAMMERの新しいSerenity Timeバスコレクションのチャターボックスに応募しましょう！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "965ddd9ba7d1",
@@ -21376,13 +21393,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "変形するフィジェットキューブがAmazonでたったの16ドル | 楽しいクリスマスプレゼント",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "変形するフィジェットキューブがAmazonでたったの16ドル | 楽しいクリスマスプレゼント",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "39901ef15da1",
@@ -21408,13 +21427,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "CVSでクリスマスのキャンディーを1個買うと1個が1ドルに",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "CVSでクリスマスのキャンディーを1個買うと1個が1ドルに",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a003f3814937",
@@ -21440,13 +21461,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "キャンベルのチャンキースープ8パックがAmazonで10.41ドルから（1パックあたりわずか1.30ドル！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "キャンベルのチャンキースープ8パックがAmazonで10.41ドルから（1パックあたりわずか1.30ドル！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "bfc2fd7b98f2",
@@ -21472,13 +21495,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Lowe'sが人気のクリスマス用エアオブジェの価格を値下げ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Lowe'sが人気のクリスマス用エアオブジェの価格を値下げ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "f0dfed92d659",
@@ -21504,13 +21529,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "デュアルチャンネルTENSユニット筋肉刺激装置がたったの$22.06 {5つ星評価8,000件以上}",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "デュアルチャンネルTENSユニット筋肉刺激装置がたったの$22.06 {5つ星評価8,000件以上}",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "7545e5f34835",
@@ -22390,13 +22417,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreensでレトロミニフォトプリント2枚が無料{さらに、店頭受け取りも無料！】",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreensでレトロミニフォトプリント2枚が無料{さらに、店頭受け取りも無料！】",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4d619f35225b",
@@ -22422,13 +22451,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースブーティーがWalmart.comでわずか$7（通常価格$40）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "レディースブーティーがWalmart.comでわずか$7（通常価格$40）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "88833f67baab",
@@ -22454,13 +22485,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Forest Upのオーガニックカシューナッツ（ロースト、海塩味）7オンスがAmazonでたったの$3.xx（通常価格$9）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Forest Upのオーガニックカシューナッツ（ロースト、海塩味）7オンスがAmazonでたったの$3.xx（通常価格$9）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a002c58e5b05",
@@ -22486,13 +22519,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ファミリーサイズのセラミックエアフライヤーがWalmart.comで送料込みわずか$39.97（通常価格$130）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ファミリーサイズのセラミックエアフライヤーがWalmart.comで送料込みわずか$39.97（通常価格$130）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9da05aa804a0",
@@ -22518,13 +22553,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*お得情報* Targetでホットウィールのおもちゃが30%オフ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "*お得情報* Targetでホットウィールのおもちゃが30%オフ！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3b3eac3c055e",
@@ -36940,8 +36977,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "82c2286aba81"
+   "date": null
   },
   {
    "id": "44764257fba6",
