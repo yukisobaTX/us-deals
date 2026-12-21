@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T01:36Z",
- "count": 1223,
+ "updated": "2026-12-21T02:10Z",
+ "count": 1224,
  "stats": {
   "h2s": {
    "read": 100,
@@ -8,11 +8,11 @@
   },
   "h2s-free": {
    "read": 100,
-   "added": 23
+   "added": 24
   },
   "doc": {
    "read": 15,
-   "added": 0
+   "added": 1
   },
   "ffp": {
    "read": 20,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 1
+   "added": 0
   },
   "cstx": {
    "read": 5,
@@ -58,12 +58,46 @@
    "gemini": 25,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 10,
+   "geminiToday": 11,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "aa4d4b505a7c",
+   "title": "UberEats: Promo Codes, Discounts & Other Savings: 20% Off Pickup Orders With Code THEQUEST",
+   "link": "https://www.doctorofcredit.com/ubereats-promo-codes-discounts-other-savings/",
+   "source": "Doctor of Credit",
+   "posted": "2026-12-21T01:46Z",
+   "firstSeen": "2026-12-21T02:10Z",
+   "expires": null,
+   "thumb": "https://www.doctorofcredit.com/wp-content/uploads/2024/05/garfield.png",
+   "hot": false,
+   "stores": [
+    "Uber Eats"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "coupon"
+   ],
+   "pct": 20,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Uber Eats：プロモーションコード、割引、その他の特典：コード「THEQUEST」で、お持ち帰り注文が 20% オフ",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Uber Eats",
+    "item": "Uber Eats：プロモーションコード、割引、その他の特典：コード「THEQUEST」で、お持ち帰り注文が 20% オフ",
+    "when": "",
+    "cond": "コード入力"
+   },
+   "date": null
+  },
   {
    "id": "e4d5182d1e21",
    "title": "Mini Fitness Trampoline Only $57 on Amazon (Reg. $119)",
@@ -7043,6 +7077,45 @@
    }
   },
   {
+   "id": "13f0f22198f9",
+   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
+   "link": "https://hip2save.com/deals/michaels-kids-classes/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-18T14:20Z",
+   "firstSeen": "2026-12-21T02:10Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Michaels"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": null
+   },
+   "sum": {
+    "store": "Michaels",
+    "item": "クッキーデコレーション",
+    "when": "2026-12-19",
+    "cond": "予約不要",
+    "what": "無料クッキー",
+    "where": "Michaels"
+   },
+   "ja": "クッキーデコレーション",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
    "id": "9d171173cbba",
    "title": "As Fairy Women’s Unlined Lace Full Coverage Underwire Minimizer Bra Only $9.xx on Amazon (Reg $27)",
    "link": "https://thefreebieguy.com/as-fairy-minimizer-bra/",
@@ -11447,45 +11520,6 @@
    },
    "date": null,
    "dup": "34d9f1a1e5b4"
-  },
-  {
-   "id": "1a2978a5897f",
-   "title": "What To Know Before Thursday’s Lighted Christmas Parade in Downtown Bryan",
-   "link": "https://wtaw.com/what-to-know-before-thursdays-lighted-christmas-parade-in-downtown-bryan/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-16T22:13Z",
-   "firstSeen": "2026-12-21T01:36Z",
-   "expires": null,
-   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/16160145/Lighted-Parade-Route-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "localDate": "2026-12-17",
-   "freebie": null,
-   "ja": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
-    "when": "12/17(木)",
-    "cond": ""
-   },
-   "date": "2026-12-17"
   },
   {
    "id": "0540f4e9bec0",
@@ -22587,13 +22621,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreensレトロミニフォトプリントセット2点無料（店舗での受け取り無料）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreensレトロミニフォトプリントセット2点無料（店舗での受け取り無料）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "ddfcfcba667f"
   },
   {
@@ -22658,13 +22694,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "月曜日の格安フードのお得情報 – バーガーキング、ダンキン、ダッチ・ブロスなど！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Dutch Bros・Dunkin'",
-    "item": "",
+    "item": "月曜日の格安フードのお得情報 – バーガーキング、ダンキン、ダッチ・ブロスなど！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e8dd2acfc639",
@@ -22728,13 +22766,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "CVS.comでバンブーオーナメントがわずか3ドル、当日受け取り可能（通常価格10ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "CVS.comでバンブーオーナメントがわずか3ドル、当日受け取り可能（通常価格10ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a3977bcabbc2",
@@ -22758,13 +22798,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "今週、Verizon Rewardsでユニバーサル・オーランドへの旅行を当てよう！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "今週、Verizon Rewardsでユニバーサル・オーランドへの旅行を当てよう！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "1aa5b989bdfa",
@@ -22792,13 +22834,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "クリスマスに何を欲しいのか全くわからない10代の男の子へのプレゼント15選",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart・Amazon",
-    "item": "",
+    "item": "クリスマスに何を欲しいのか全くわからない10代の男の子へのプレゼント15選",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "cb6f23cde30e",
@@ -24009,13 +24053,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*大人気* Instant Potデュアルアクション8-in-1マルチクッカーが送料込みでわずか$69.99（通常価格$170！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "*大人気* Instant Potデュアルアクション8-in-1マルチクッカーが送料込みでわずか$69.99（通常価格$170！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "326deb912388",
@@ -31689,13 +31735,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonオニオンスープ＆ディップシーズニングミックスが送料込みでわずか53セント",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonオニオンスープ＆ディップシーズニングミックスが送料込みでわずか53セント",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "8538c0567362",
@@ -31721,13 +31769,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Apple Barrelの塗料がAmazonで送料込みわずか58セント – クラフトプロジェクトに使える豊富な色",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Apple Barrelの塗料がAmazonで送料込みわずか58セント – クラフトプロジェクトに使える豊富な色",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "43bbc94b0896",
@@ -32502,13 +32552,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*お得* Amazon食品・生鮮食品 チキンブロス、32オンス、1個あたりわずか$0.59、送料無料！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "*お得* Amazon食品・生鮮食品 チキンブロス、32オンス、1個あたりわずか$0.59、送料無料！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d8a13dd3fa99",
@@ -32534,13 +32586,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウェルチのフルーツスナック、40個入りが送料込みでわずか$5.09！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ウェルチのフルーツスナック、40個入りが送料込みでわずか$5.09！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "ce2f4e3d5b60"
   },
   {
@@ -32567,13 +32621,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ターゲットでプロテインラーメン3パックがたったの$9.99（タンパク質最大28グラム！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ターゲットでプロテインラーメン3パックがたったの$9.99（タンパク質最大28グラム！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ebe673836486",
@@ -32599,13 +32655,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*大人気* インフレータブルSUPボードが送料込みでわずか$70.99！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "*大人気* インフレータブルSUPボードが送料込みでわずか$70.99！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "1bac74e04a7d",
@@ -32631,13 +32689,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Squirrel Brand スウィートブラウンバター カシューナッツ、3.5オンス（約99g）の再封可能な袋入りが、送料込みでわずか2.40ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Squirrel Brand スウィートブラウンバター カシューナッツ、3.5オンス（約99g）の再封可能な袋入りが、送料込みでわずか2.40ドル！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "c34b1ac1856f"
   },
   {
@@ -32664,13 +32724,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "サワードウブレッド用発酵バスケットセットがAmazonで送料込みわずか$17.49（通常価格$39）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "サワードウブレッド用発酵バスケットセットがAmazonで送料込みわずか$17.49（通常価格$39）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d34176a401e6",
@@ -32696,13 +32758,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "メンズ・ワークアウトパーカーがAmazonで13.99ドルから（通常価格25ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "メンズ・ワークアウトパーカーがAmazonで13.99ドルから（通常価格25ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "064b5d8abcdf",
@@ -32728,13 +32792,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonでイニシャルブレスレット＆ヘアタイセットが5.99ドルから（かわいいクリスマスプレゼント）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonでイニシャルブレスレット＆ヘアタイセットが5.99ドルから（かわいいクリスマスプレゼント）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4a6f32265b6c",
@@ -32760,13 +32826,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "SlimyGloopジェリージェルがAmazonで4.97ドルから（通常価格 9ドル）| 売り切れ必至！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "SlimyGloopジェリージェルがAmazonで4.97ドルから（通常価格 9ドル）| 売り切れ必至！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "7530fd17d3cb",
