@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T02:43Z",
- "count": 1226,
+ "updated": "2026-12-21T08:58Z",
+ "count": 1217,
  "stats": {
   "h2s": {
    "read": 100,
@@ -8,7 +8,7 @@
   },
   "h2s-free": {
    "read": 100,
-   "added": 23
+   "added": 24
   },
   "doc": {
    "read": 15,
@@ -20,7 +20,7 @@
   },
   "msm": {
    "read": 75,
-   "added": 4
+   "added": 3
   },
   "tfg": {
    "read": 40,
@@ -28,11 +28,11 @@
   },
   "mws": {
    "read": 20,
-   "added": 4
+   "added": 3
   },
   "wtaw": {
    "read": 20,
-   "added": 2
+   "added": 0
   },
   "cstx": {
    "read": 5,
@@ -56,9 +56,9 @@
   },
   "ja": {
    "gemini": 24,
-   "geminiEvent": 0,
+   "geminiEvent": 2,
    "mymemory": 25,
-   "geminiToday": 12,
+   "geminiToday": 2,
    "model": "gemini-flash-latest"
   }
  },
@@ -92,13 +92,15 @@
    ],
    "family": true,
    "freebie": null,
-   "ja": "バールソン郡、週末にコールドウェル近郊の住宅で発生した火災により家族が避難",
-   "jaVia": "mymemory",
+   "ja": "コールドウェル近郊の住宅火災に関するニュース",
+   "jaVia": "gemini-ev",
    "sum": {
-    "store": "",
-    "item": "バールソン郡、週末にコールドウェル近郊の住宅で発生した火災により家族が避難",
-    "when": "",
-    "cond": ""
+    "store": "Caldwell",
+    "item": "コールドウェル近郊の住宅火災に関するニュース",
+    "when": "日曜朝",
+    "cond": "",
+    "what": "火災ニュース",
+    "where": "コールドウェル近郊"
    },
    "date": null
   },
@@ -1800,74 +1802,6 @@
    "date": null
   },
   {
-   "id": "a7f8702fdebc",
-   "title": "30% Off Pillowfort Weighted Plush at Target (Today Only) | Prices from $10!",
-   "link": "https://thefreebieguy.com/pillowfort-weighted-plush-pillows/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-20T13:05Z",
-   "firstSeen": "2026-12-20T13:23Z",
-   "expires": "2026-12-20",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/Pillowfort-Weighted-Plush-840x630.png",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 30,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "TargetでPillowfortの重みのあるぬいぐるみ30%オフ（本日限り）| 価格は$10から！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "TargetでPillowfortの重みのあるぬいぐるみ30%オフ（本日限り）| 価格は$10から！",
-    "when": "12/20(日)まで",
-    "cond": ""
-   },
-   "date": "2026-12-20"
-  },
-  {
-   "id": "781c27cc8835",
-   "title": "Kids’ Weighted Plush Animals only $17.50 at Target Today! (Our Team Is Obsessed!)",
-   "link": "https://moneysavingmom.com/kids-weighted-plush-animals-at-target/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-20T13:00Z",
-   "firstSeen": "2026-12-20T13:23Z",
-   "expires": "2026-12-20",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/11/Weighted-Plush.jpg",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "キッズ用重みのあるぬいぐるみ動物が、本日ターゲットでたったの$17.50！（私たちのチームは夢中です！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "キッズ用重みのあるぬいぐるみ動物が、本日ターゲットでたったの$17.50！（私たちのチームは夢中です！）",
-    "when": "12/20(日)まで",
-    "cond": "子ども向け"
-   },
-   "date": "2026-12-20"
-  },
-  {
    "id": "bb2e4b8a6327",
    "title": "Wonder Nation Girls’ Pajama Set with Eye Mask only $6.99 (Reg. $13)!",
    "link": "https://moneysavingmom.com/wonder-nation-holiday-pajama-set-deal/",
@@ -1902,40 +1836,6 @@
    "date": null
   },
   {
-   "id": "f962530fc32a",
-   "title": "Pillowfort Weighted Plushies from $10.50 on Target.com – Today ONLY",
-   "link": "https://hip2save.com/deals/target-daily-deals/",
-   "source": "Hip2Save",
-   "posted": "2026-12-20T12:57Z",
-   "firstSeen": "2026-12-20T13:23Z",
-   "expires": "2026-12-20",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/04/Pillowfort-Weighted-Dragon-Plush.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Pillowfortの重みのあるぬいぐるみがTarget.comで10.50ドルから – 今日限り",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "Pillowfortの重みのあるぬいぐるみがTarget.comで10.50ドルから – 今日限り",
-    "when": "12/20(日)まで",
-    "cond": ""
-   },
-   "date": "2026-12-20"
-  },
-  {
    "id": "45a16ee7e05c",
    "title": "Lowest Price! Brondell 3-Speed HEPA Air Purifier Just $99.99 Shipped (Reg $180)",
    "link": "https://thefreebieguy.com/brondell-air-purifier/",
@@ -1968,40 +1868,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "4bbdcb7549a0",
-   "title": "Score FREE Kohl’s Cash Today ONLY (Win Up to $100 w/ No Purchase!)",
-   "link": "https://hip2save.com/news/kohls-giveaway/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-20T12:45Z",
-   "firstSeen": "2026-12-20T13:23Z",
-   "expires": "2026-12-20",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Kohls-Cash-Giveaway.jpeg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "本日限定でKohl's Cashを無料でゲット（購入なしで最大100ドルを獲得！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "本日限定でKohl's Cashを無料でゲット（購入なしで最大100ドルを獲得！）",
-    "when": "12/20(日)まで",
-    "cond": ""
-   },
-   "date": "2026-12-20"
   },
   {
    "id": "416ffa643455",
@@ -2075,45 +1941,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "454e7543059b",
-   "title": "Paris Baguette Deals | Free Chocolate Bar OR Bear with $20+ on Sunday, December 20",
-   "link": "https://thefreebieguy.com/paris-baguette-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-20T12:20Z",
-   "firstSeen": "2026-12-20T13:23Z",
-   "expires": "2026-12-20",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Paris-Baguette-840x630.png",
-   "hot": true,
-   "stores": [
-    "Paris Baguette"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-20"
-   },
-   "sum": {
-    "store": "Paris Baguette",
-    "item": "チョコバーまたはクマグッズ",
-    "when": "12/20(日)",
-    "cond": "$20以上購入",
-    "what": "無料チョコ等",
-    "where": "Paris Baguette"
-   },
-   "ja": "チョコバーまたはクマグッズ",
-   "jaVia": "gemini",
-   "date": "2026-12-20"
   },
   {
    "id": "8d20f07494c9",
@@ -5211,47 +5038,6 @@
    "date": null
   },
   {
-   "id": "6e4efcc5e2f4",
-   "title": "BOGO Shake Shack Burgers (+ Get FREE Chicken Sandwiches on Sunday)",
-   "link": "https://hip2save.com/deals/shake-shack-promo-code/",
-   "source": "Hip2Save",
-   "posted": "2026-12-18T19:06Z",
-   "firstSeen": "2026-12-18T20:37Z",
-   "expires": "2026-12-20",
-   "thumb": "https://hip2save.com/wp-content/uploads/2018/10/shake-shack-burger-2.png?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Shake Shack"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free",
-    "bogo"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null,
-    "bogo": true
-   },
-   "sum": {
-    "store": "Shake Shack",
-    "item": "Shake ShackバーガーBOGO+日曜はチキンサンド無料",
-    "cond": "1個購入",
-    "what": "バーガーBOGO",
-    "where": "Shake Shack",
-    "when": "日曜はチキンサンド無料"
-   },
-   "ja": "Shake ShackバーガーBOGO+日曜はチキンサンド無料",
-   "jaVia": "claude",
-   "date": "2026-12-20"
-  },
-  {
    "id": "abdf039f1bba",
    "title": "Mystery Squishy Dumplings Back in Stock for just $4.97!",
    "link": "https://moneysavingmom.com/mystery-squishy-dumplings-at-walmart/",
@@ -5831,47 +5617,6 @@
     "when": "",
     "cond": "子ども向け"
    }
-  },
-  {
-   "id": "d2df97a4cd6d",
-   "title": "Arby’s Specials & Coupons | BOGO Sandwiches through 12/20!",
-   "link": "https://thefreebieguy.com/arbys-specials-coupons/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-18T17:25Z",
-   "firstSeen": "2026-12-18T20:37Z",
-   "expires": "2026-12-20",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Arbys-BOGO-Free-Sandwiches-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Arby's"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free",
-    "bogo"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-20",
-    "bogo": true
-   },
-   "sum": {
-    "store": "Arby's",
-    "item": "Arby'sでサンド1個買うともう1個無料",
-    "when": "〜12/20(日)",
-    "cond": "1個購入",
-    "what": "サンドBOGO",
-    "where": "Arby's"
-   },
-   "ja": "Arby'sでサンド1個買うともう1個無料",
-   "jaVia": "claude",
-   "date": "2026-12-20"
   },
   {
    "id": "ade43d65ac9a",
@@ -7147,6 +6892,45 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "13f0f22198f9",
+   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
+   "link": "https://hip2save.com/deals/michaels-kids-classes/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-18T14:20Z",
+   "firstSeen": "2026-12-21T08:58Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Michaels"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": null
+   },
+   "sum": {
+    "store": "Michaels",
+    "item": "クッキーデコレーション無料",
+    "when": "2026-12-19",
+    "cond": "予約不要",
+    "what": "無料クッキー",
+    "where": "Michaels"
+   },
+   "ja": "クッキーデコレーション無料",
+   "jaVia": "gemini",
+   "date": null
   },
   {
    "id": "9d171173cbba",
@@ -11555,45 +11339,6 @@
    "dup": "34d9f1a1e5b4"
   },
   {
-   "id": "1a2978a5897f",
-   "title": "What To Know Before Thursday’s Lighted Christmas Parade in Downtown Bryan",
-   "link": "https://wtaw.com/what-to-know-before-thursdays-lighted-christmas-parade-in-downtown-bryan/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-16T22:13Z",
-   "firstSeen": "2026-12-21T02:43Z",
-   "expires": null,
-   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/16160145/Lighted-Parade-Route-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "localDate": "2026-12-17",
-   "freebie": null,
-   "ja": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "木曜日にブライアンのダウンタウンで開催されるライトアップされたクリスマスパレードの前に知っておくべきこと",
-    "when": "12/17(木)",
-    "cond": ""
-   },
-   "date": "2026-12-17"
-  },
-  {
    "id": "0540f4e9bec0",
    "title": "Highly Rated Kids Metal Detector Set Only $18.89 on Amazon (Reg. $30)",
    "link": "https://hip2save.com/deals/metal-detector/",
@@ -15707,48 +15452,6 @@
    "date": null
   },
   {
-   "id": "f9619dcfd370",
-   "title": "Rudolph The Red-Nosed Reindeer at The Theatre Company",
-   "link": "https://www.destinationbryan.com/events/rudolph-the-rednosed-reindeer-at-theatre-company/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-15T23:32Z",
-   "firstSeen": "2026-12-15T23:32Z",
-   "expires": "2026-12-20",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-19",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "The Theatre Company of Bryan/…",
-    "item": "「赤鼻のトナカイ」の家族向け舞台(昼公演あり)",
-    "when": "12/19(土)〜12/20(日)",
-    "cond": "家族向け・有料",
-    "what": "ルドルフの劇",
-    "where": "Theatre Company"
-   },
-   "ja": "「赤鼻のトナカイ」の家族向け舞台(昼公演あり)",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-19",
-   "freebie": null
-  },
-  {
    "id": "dd0b1bd4468a",
    "title": "Lake Walk Run Club",
    "link": "https://www.destinationbryan.com/events/lake-walk-run-club/",
@@ -15789,49 +15492,6 @@
    ],
    "family": true,
    "date": "2026-12-25",
-   "freebie": null
-  },
-  {
-   "id": "fadc4d000f54",
-   "title": "Rountree Market at Midtown Park",
-   "link": "https://www.destinationbryan.com/events/sunday-market-at-rountree/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-15T23:32Z",
-   "firstSeen": "2026-12-15T23:32Z",
-   "expires": "2026-12-20",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-20",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Rountree Market",
-    "item": "Midtown Park の日曜マーケット",
-    "when": "12/20(日)",
-    "what": "日曜マーケット",
-    "where": "Midtown Park",
-    "cond": "屋外"
-   },
-   "ja": "Midtown Park の日曜マーケット",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-20",
    "freebie": null
   },
   {
@@ -33480,13 +33140,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "もっと早く知っておきたかったTargetのお買い得品（2.25ドルから！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "もっと早く知っておきたかったTargetのお買い得品（2.25ドルから！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "fe2b623ee086",
@@ -33512,13 +33174,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Dearfoamsのメンズ＆レディーススリッパがウォルマートでたったの8ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Dearfoamsのメンズ＆レディーススリッパがウォルマートでたったの8ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c2ac3aada624",
@@ -33544,13 +33208,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonで食品・生鮮食品のコーナーからカボチャの缶詰（15オンス）4缶が、送料込みで1缶あたりわずか0.95ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonで食品・生鮮食品のコーナーからカボチャの缶詰（15オンス）4缶が、送料込みで1缶あたりわずか0.95ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "1f2ca80da0b3",
@@ -33576,13 +33242,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "トラベル用衣類スチーマーがAmazonでわずか$19.xx（通常価格$40）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "トラベル用衣類スチーマーがAmazonでわずか$19.xx（通常価格$40）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "dbabc61bf7d3",
@@ -33608,13 +33276,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "GO! Cook With Colorのスナックルボックス3個セット（アイスパック付き）がWalmart.comでわずか10ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "GO! Cook With Colorのスナックルボックス3個セット（アイスパック付き）がWalmart.comでわずか10ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "54ffb366abc2",
@@ -33640,13 +33310,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Gelli Gels スクイーズマシュマロがたったの$4.99（通常価格$9）！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Gelli Gels スクイーズマシュマロがたったの$4.99（通常価格$9）！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "26ec1a3d21e0",
@@ -33672,13 +33344,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "14段階調節可能なフロアチェアが、送料込みでわずか$39.99！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "14段階調節可能なフロアチェアが、送料込みでわずか$39.99！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "7c916bef5f06",
@@ -33704,13 +33378,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウェアラブル温熱パッドラップがAmazonでたったの$16.99（通常価格$40）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ウェアラブル温熱パッドラップがAmazonでたったの$16.99（通常価格$40）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "cd2535514086",
@@ -33736,13 +33412,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Betty Crockerのピザクラストミックスが送料込みでたったの$1.21！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Betty Crockerのピザクラストミックスが送料込みでたったの$1.21！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e6ea322d0144",
@@ -33768,13 +33446,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマートのフラッシュセール＝家電製品、家庭用品などが最大65%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマートのフラッシュセール＝家電製品、家庭用品などが最大65%オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "df58f3ff13a9",
@@ -33800,13 +33480,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "アタッチメント9個付きマッサージガンがAmazonで送料込みわずか$20.49（通常価格$41）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "アタッチメント9個付きマッサージガンがAmazonで送料込みわずか$20.49（通常価格$41）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "56403fb696a0",
@@ -33832,13 +33514,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "NADAIINミニステッカープリンターがAmazonでわずか$9.xx（通常価格$17）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "NADAIINミニステッカープリンターがAmazonでわずか$9.xx（通常価格$17）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "09105d3da540",
@@ -33864,13 +33548,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Craftsman V20コードレス電動スクラバーキットがLowes.comで送料込み99ドル（通常価格179ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Craftsman V20コードレス電動スクラバーキットがLowes.comで送料込み99ドル（通常価格179ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "7ad6359863e1",
@@ -33896,13 +33582,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "フェレロ・ロシェのギフトセットがなんと2.24ドルから！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "フェレロ・ロシェのギフトセットがなんと2.24ドルから！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "0f156d80289f",
@@ -33928,13 +33616,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "今すぐ！Amazonでグリンチの洗剤と香りビーズがそれぞれわずか$4.xx（通常価格$10）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "今すぐ！Amazonでグリンチの洗剤と香りビーズがそれぞれわずか$4.xx（通常価格$10）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "06cf67d7d937",
@@ -33960,13 +33650,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ランコム2026年ホリデービューティーボックスが、アルタでたったの89ドル（616ドル相当！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Ulta",
-    "item": "",
+    "item": "ランコム2026年ホリデービューティーボックスが、アルタでたったの89ドル（616ドル相当！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "faf90e1adb1e",
@@ -33992,13 +33684,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "バービー ドリームハウス ドールハウス プレイセットがAmazonでわずか$134（通常価格$215）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "バービー ドリームハウス ドールハウス プレイセットがAmazonでわずか$134（通常価格$215）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "bdd0d973f294",
@@ -34024,13 +33718,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "CVSでカスタム8×10フォトパネルがたったの5ドル（通常価格26ドル！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "CVSでカスタム8×10フォトパネルがたったの5ドル（通常価格26ドル！）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "8c41fb177148"
   },
   {
@@ -34057,13 +33753,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ターゲットには、今、たくさんの楽しいホリデーのお菓子や季節のお菓子があります。",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ターゲットには、今、たくさんの楽しいホリデーのお菓子や季節のお菓子があります。",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e59275dcc410",
