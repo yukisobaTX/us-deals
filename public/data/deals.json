@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22T22:00Z",
- "count": 1261,
+ "count": 1266,
  "stats": {
   "h2s": {
    "read": 100,
@@ -95,13 +95,14 @@
    },
    "sum": {
     "store": "Sonic",
-    "item": "アントレ1個買うと1個無料",
+    "item": "メイン1つ購入で1つ無料",
     "when": "〜12/27",
-    "what": "BOGOアントレ",
-    "where": "Sonic"
+    "what": "BOGOメイン",
+    "where": "Sonic",
+    "cond": "1つ購入"
    },
-   "ja": "アントレ1個買うと1個無料",
-   "jaVia": "gemini",
+   "ja": "メイン1つ購入で1つ無料",
+   "jaVia": "claude",
    "date": "2026-12-27"
   },
   {
@@ -170,14 +171,14 @@
    },
    "sum": {
     "store": "Shake Shack",
-    "item": "シャックバーガー1個無料",
+    "item": "ShackBurger 1個購入で1個無料",
     "when": "〜12/31",
-    "cond": "1個購入時",
+    "cond": "1個購入",
     "what": "BOGOバーガー",
     "where": "Shake Shack"
    },
-   "ja": "シャックバーガー1個無料",
-   "jaVia": "gemini",
+   "ja": "ShackBurger 1個購入で1個無料",
+   "jaVia": "claude",
    "date": "2026-12-31"
   },
   {
@@ -996,12 +997,13 @@
    },
    "sum": {
     "store": "Moroccanoil",
-    "item": "香水サンプル",
-    "what": "無料サンプル",
-    "where": "オンライン"
+    "item": "Moroccanoil の香水サンプルが無料でもらえる可能性",
+    "what": "香水サンプル",
+    "where": "オンライン",
+    "cond": "もらえない場合あり"
    },
-   "ja": "香水サンプル",
-   "jaVia": "gemini",
+   "ja": "Moroccanoil の香水サンプルが無料でもらえる可能性",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -1394,13 +1396,13 @@
    "freebie": null,
    "sum": {
     "store": "Walmart",
-    "item": "レディースパファージャケット",
-    "cond": "$10",
-    "what": "激安ジャケット",
+    "item": "レディースの中綿ジャケットが$10",
+    "cond": "オンライン",
+    "what": "防寒着$10",
     "where": "Walmart.com"
    },
-   "ja": "レディースパファージャケット",
-   "jaVia": "gemini",
+   "ja": "レディースの中綿ジャケットが$10",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2070,13 +2072,13 @@
    },
    "sum": {
     "store": "Great American Cookies",
-    "item": "クッキー1個無料",
+    "item": "シュガーかチョコチップのクッキーが無料",
     "when": "1/4〜",
-    "what": "クッキー無料",
-    "where": "Great American Cookies"
+    "what": "無料クッキー",
+    "where": "Great American…"
    },
-   "ja": "クッキー1個無料",
-   "jaVia": "gemini",
+   "ja": "シュガーかチョコチップのクッキーが無料",
+   "jaVia": "claude",
    "date": "2027-01-04"
   },
   {
@@ -2847,14 +2849,14 @@
    },
    "sum": {
     "store": "Tropical Smoothie",
-    "item": "スムージー1杯無料",
-    "when": "12/28-1/3",
-    "cond": "ボウル等購入",
-    "what": "スムージー無料",
-    "where": "Tropical Smoothie"
+    "item": "ボウルかフードの購入でスムージー1杯無料",
+    "when": "12/28〜1/3",
+    "cond": "ボウル・フード購入",
+    "what": "無料スムージー",
+    "where": "Trop. Smoothie"
    },
-   "ja": "スムージー1杯無料",
-   "jaVia": "gemini",
+   "ja": "ボウルかフードの購入でスムージー1杯無料",
+   "jaVia": "claude",
    "date": "2026-12-28"
   },
   {
@@ -3639,14 +3641,14 @@
    },
    "sum": {
     "store": "Walgreens",
-    "item": "8x10写真プリント無料",
-    "when": "12/23-25",
-    "cond": "当日受取",
-    "what": "写真無料",
+    "item": "8×10サイズの写真プリントが無料",
+    "when": "12/23〜12/25",
+    "cond": "当日店頭受取",
+    "what": "8×10写真1枚",
     "where": "Walgreens"
    },
-   "ja": "8x10写真プリント無料",
-   "jaVia": "gemini",
+   "ja": "8×10サイズの写真プリントが無料",
+   "jaVia": "claude",
    "date": "2026-12-23"
   },
   {
@@ -3880,15 +3882,15 @@
    ],
    "family": true,
    "freebie": null,
-   "ja": "年末年始の自治体窓口・ゴミ収集スケジュール",
-   "jaVia": "gemini-ev",
+   "ja": "年末の自治体窓口の休みとゴミ収集日のまとめ",
+   "jaVia": "claude-ev",
    "sum": {
     "store": "",
-    "item": "年末年始の自治体窓口・ゴミ収集スケジュール",
-    "when": "12/23(水)〜年末年始",
+    "item": "年末の自治体窓口の休みとゴミ収集日のまとめ",
+    "when": "年末",
     "cond": "",
     "what": "窓口・ゴミ収集",
-    "where": "各自治体窓口"
+    "where": "CS周辺の自治体"
    },
    "date": "2026-12-23"
   },
@@ -4331,12 +4333,13 @@
    },
    "sum": {
     "store": "Rare Beauty",
-    "item": "香水サンプル",
-    "what": "無料香水",
-    "where": "オンライン"
+    "item": "Rare Beauty の香水サンプルが無料でもらえる可能性",
+    "what": "香水サンプル",
+    "where": "オンライン",
+    "cond": "もらえない場合あり"
    },
-   "ja": "香水サンプル",
-   "jaVia": "gemini",
+   "ja": "Rare Beauty の香水サンプルが無料でもらえる可能性",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -4503,13 +4506,13 @@
    },
    "sum": {
     "store": "Capture the Magic",
-    "item": "サンタ合成アプリ",
+    "item": "家にサンタが来た写真を作れる無料アプリ",
     "cond": "アプリ",
-    "what": "無料アプリ",
+    "what": "サンタ写真アプリ",
     "where": "オンライン"
    },
-   "ja": "サンタ合成アプリ",
-   "jaVia": "gemini",
+   "ja": "家にサンタが来た写真を作れる無料アプリ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -4714,13 +4717,13 @@
    },
    "sum": {
     "store": "Shutterfly",
-    "item": "写真プリント101枚無料",
-    "cond": "送料要",
-    "what": "写真印刷無料",
+    "item": "写真プリント101枚が無料",
+    "cond": "送料は自己負担",
+    "what": "写真101枚",
     "where": "Shutterfly"
    },
-   "ja": "写真プリント101枚無料",
-   "jaVia": "gemini",
+   "ja": "写真プリント101枚が無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -4954,12 +4957,12 @@
    },
    "sum": {
     "store": "Progressive",
-    "item": "結婚サイン看板無料",
-    "what": "無料看板",
+    "item": "「Just Married」のサインが無料",
+    "what": "新婚サイン",
     "where": "Progressive"
    },
-   "ja": "結婚サイン看板無料",
-   "jaVia": "gemini",
+   "ja": "「Just Married」のサインが無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -5304,12 +5307,12 @@
     "when": null
    },
    "sum": {
-    "item": "詩月間ポスター無料",
-    "what": "無料ポスター",
+    "item": "2027年の全米詩月間ポスターが無料",
+    "what": "詩月間ポスター",
     "where": "オンライン"
    },
-   "ja": "詩月間ポスター無料",
-   "jaVia": "gemini",
+   "ja": "2027年の全米詩月間ポスターが無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -5472,12 +5475,12 @@
     "when": null
    },
    "sum": {
-    "item": "各種ステッカー無料",
-    "what": "無料シール",
+    "item": "今もらえる無料ステッカーのまとめ",
+    "what": "無料ステッカー",
     "where": "オンライン"
    },
-   "ja": "各種ステッカー無料",
-   "jaVia": "gemini",
+   "ja": "今もらえる無料ステッカーのまとめ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -5680,14 +5683,14 @@
     "when": null
    },
    "sum": {
-    "store": "All",
-    "item": "洗濯洗剤94回分が$8.60",
+    "store": "All Free Clear",
+    "item": "無香料の液体洗濯洗剤 94回分が$8.60",
     "cond": "送料無料",
-    "what": "洗剤特価",
+    "what": "洗剤94回分",
     "where": "オンライン"
    },
-   "ja": "洗濯洗剤94回分が$8.60",
-   "jaVia": "gemini",
+   "ja": "無香料の液体洗濯洗剤 94回分が$8.60",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -6336,13 +6339,13 @@
    },
    "sum": {
     "store": "American Red Cross",
-    "item": "オリジナルTシャツ無料",
-    "cond": "献血者限定",
-    "what": "無料Tシャツ",
+    "item": "献血・血小板の提供でTシャツが無料",
+    "cond": "献血した人",
+    "what": "献血でTシャツ",
     "where": "米国赤十字社"
    },
-   "ja": "オリジナルTシャツ無料",
-   "jaVia": "gemini",
+   "ja": "献血・血小板の提供でTシャツが無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -6674,13 +6677,13 @@
    },
    "sum": {
     "store": "Starbucks",
-    "item": "懸賞ゲーム2回プレイ無料",
+    "item": "Starbucks for Life の懸賞ゲームに無料で2回応募",
     "cond": "購入不要",
-    "what": "ゲーム無料枠",
+    "what": "懸賞の応募2回分",
     "where": "Starbucks"
    },
-   "ja": "懸賞ゲーム2回プレイ無料",
-   "jaVia": "gemini",
+   "ja": "Starbucks for Life の懸賞ゲームに無料で2回応募",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -6743,15 +6746,15 @@
    ],
    "family": true,
    "freebie": null,
-   "ja": "コールドウェル近郊の住宅火災に関するニュース",
-   "jaVia": "gemini-ev",
+   "ja": "Burleson郡の住宅火災で一家が避難",
+   "jaVia": "claude-ev",
    "sum": {
     "store": "Caldwell",
-    "item": "コールドウェル近郊の住宅火災に関するニュース",
-    "when": "日曜朝",
+    "item": "Burleson郡の住宅火災で一家が避難",
+    "when": "週末",
     "cond": "",
-    "what": "火災ニュース",
-    "where": "コールドウェル近郊"
+    "what": "住宅火災の報道",
+    "where": "Caldwell近郊"
    },
    "date": null
   },
@@ -7125,13 +7128,13 @@
    },
    "sum": {
     "store": "CVS",
-    "item": "歯磨き粉無料・アイシャドウ79¢他",
+    "item": "今週のCVSのお得まとめ。Colgate歯磨き粉が無料など",
     "when": "今週",
-    "what": "無料歯磨き粉他",
+    "what": "歯磨き粉ほか",
     "where": "CVS"
    },
-   "ja": "歯磨き粉無料・アイシャドウ79¢他",
-   "jaVia": "gemini",
+   "ja": "今週のCVSのお得まとめ。Colgate歯磨き粉が無料など",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -7928,13 +7931,13 @@
    },
    "sum": {
     "store": "Amazon",
-    "item": "プライム会員資格+5%還元",
-    "cond": "18〜24歳限定、学生証不要",
-    "what": "プライム無料",
+    "item": "18〜24歳はPrimeが6か月無料+買い物5%追加還元",
+    "cond": "18〜24歳・学生証不要",
+    "what": "Prime無料体験",
     "where": "Amazon"
    },
-   "ja": "プライム会員資格+5%還元",
-   "jaVia": "gemini",
+   "ja": "18〜24歳はPrimeが6か月無料+買い物5%追加還元",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -10809,12 +10812,12 @@
    },
    "sum": {
     "store": "Murphy USA",
-    "item": "Proper Wild",
-    "what": "無料エナジー",
+    "item": "30日間の特典企画で Proper Wild が無料",
+    "what": "無料エナジー飲料",
     "where": "Murphy USA"
    },
-   "ja": "Proper Wild",
-   "jaVia": "gemini",
+   "ja": "30日間の特典企画で Proper Wild が無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -11017,12 +11020,13 @@
     "when": null
    },
    "sum": {
-    "item": "サンタからの電話や手紙",
-    "what": "サンタ無料特典",
-    "where": "オンライン"
+    "item": "サンタからの電話・手紙・追跡など無料の企画まとめ",
+    "what": "サンタの電話・手紙",
+    "where": "オンライン",
+    "cond": "子供向け"
    },
-   "ja": "サンタからの電話や手紙",
-   "jaVia": "gemini",
+   "ja": "サンタからの電話・手紙・追跡など無料の企画まとめ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -11121,12 +11125,12 @@
    },
    "sum": {
     "store": "Epic Games Store",
-    "item": "PCゲーム",
+    "item": "Epic Games Store で配布中のPCゲームが無料",
     "what": "無料PCゲーム",
     "where": "Epic Games"
    },
-   "ja": "PCゲーム",
-   "jaVia": "gemini",
+   "ja": "Epic Games Store で配布中のPCゲームが無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -11156,13 +11160,13 @@
    },
    "sum": {
     "store": "Coinbase",
-    "item": "$25相当ポケモンパック",
-    "cond": "対象者限定",
-    "what": "ポケモンパック",
+    "item": "$25相当のポケモンカードのパックが無料",
+    "cond": "対象者のみ(人により異なる)",
+    "what": "$25相当パック",
     "where": "Coinbase"
    },
-   "ja": "$25相当ポケモンパック",
-   "jaVia": "gemini",
+   "ja": "$25相当のポケモンカードのパックが無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -11337,12 +11341,12 @@
    },
    "sum": {
     "store": "Walgreens",
-    "item": "写真プリント5枚",
-    "what": "無料写真印刷",
+    "item": "写真プリント5枚が無料。直前の贈り物向け",
+    "what": "写真プリント5枚",
     "where": "Walgreens"
    },
-   "ja": "写真プリント5枚",
-   "jaVia": "gemini",
+   "ja": "写真プリント5枚が無料。直前の贈り物向け",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -22051,13 +22055,13 @@
    "eventNews": false,
    "sum": {
     "store": "Lake Walk",
-    "item": "Lake Walk のランニングクラブ(誰でも参加)",
+    "item": "Lake Walk のランニングクラブ",
     "when": "12/25(金)",
     "what": "ランニング会",
     "where": "Lake Walk",
-    "cond": "屋外"
+    "cond": "屋外・祝日は要確認"
    },
-   "ja": "Lake Walk のランニングクラブ(誰でも参加)",
+   "ja": "Lake Walk のランニングクラブ",
    "jaVia": "claude-ev",
    "outing": [
     "公園・屋外",
@@ -41849,13 +41853,15 @@
     "grocery": false
    },
    "date": null,
-   "ja": "Perfectgift.com：ギフトカードが10%オフ、最大15ドル割引（Visa、Choice、Target、Home Depot、Lowe’s、Instacart、Uberなど）",
-   "jaVia": "mymemory",
+   "ja": "Visa・Target・Home Depotなどのギフトカードが1割引",
+   "jaVia": "claude",
    "sum": {
-    "store": "Target・Home Depot",
-    "item": "Perfectgift.com：ギフトカードが10%オフ、最大15ドル割引（Visa、Choice、Target、Home Depot、Lowe’s、Instacart、Uberなど）",
+    "store": "Perfectgift.com",
+    "item": "Visa・Target・Home Depotなどのギフトカードが1割引",
     "when": "",
-    "cond": ""
+    "cond": "割引は最大$15",
+    "what": "1割引",
+    "where": "Perfectgift.com"
    }
   },
   {
@@ -42282,12 +42288,16 @@
     "grocery": false
    },
    "sum": {
-    "store": "Lowe's・Dollar General",
-    "item": "",
+    "store": "Dollar General",
+    "item": "Lowe's・Roblox・飲食店などのギフトカードが割引",
     "when": "",
-    "cond": ""
+    "cond": "",
+    "what": "カード割引",
+    "where": "Dollar General"
    },
-   "date": null
+   "date": null,
+   "ja": "Lowe's・Roblox・飲食店などのギフトカードが割引",
+   "jaVia": "claude"
   },
   {
    "id": "0b7f5aded3eb",
@@ -42478,11 +42488,15 @@
    },
    "sum": {
     "store": "Olive Garden",
-    "item": "",
+    "item": "Olive Garden $50分のギフトカードが$42.50",
     "when": "",
-    "cond": ""
+    "cond": "",
+    "what": "$50を$42.50",
+    "where": "Olive Garden"
    },
-   "date": null
+   "date": null,
+   "ja": "Olive Garden $50分のギフトカードが$42.50",
+   "jaVia": "claude"
   },
   {
    "id": "130814c4d1fe",
@@ -42985,13 +42999,15 @@
    "gift": {
     "grocery": false
    },
-   "ja": "ベストバイでギフトカードのお得なセール！100ドル分のInstacartギフトカードが85ドル＋その他",
-   "jaVia": "mymemory",
+   "ja": "Instacart $100分のギフトカードが$85ほか",
+   "jaVia": "claude",
    "sum": {
-    "store": "Best Buy・Instacart",
-    "item": "ベストバイでギフトカードのお得なセール！100ドル分のInstacartギフトカードが85ドル＋その他",
+    "store": "Best Buy",
+    "item": "Instacart $100分のギフトカードが$85ほか",
     "when": "",
-    "cond": ""
+    "cond": "",
+    "what": "$100を$85",
+    "where": "Best Buy"
    },
    "date": null
   },
@@ -43198,7 +43214,7 @@
    "expires": "2027-05-16",
    "thumb": null,
    "noAlert": true,
-   "localDate": "2026-12-19",
+   "localDate": "2026-12-23",
    "calendar": true,
    "hot": false,
    "stores": [],
@@ -43213,9 +43229,9 @@
    "event": null,
    "eventNews": false,
    "sum": {
-    "store": "George H.W. Bush Presidential…",
+    "store": "ブッシュ大統領図書館・博物館",
     "item": "ブッシュ大統領図書館・博物館で米国の歩みをたどる特別展",
-    "when": "12/18〜5/16",
+    "when": "〜5/16",
     "what": "米国史の特別展",
     "where": "ブッシュ図書館",
     "cond": "博物館の展示"
@@ -43229,6 +43245,215 @@
    "freebie": null,
    "region": "College Station",
    "family": true
+  },
+  {
+   "id": "58b12e46b401",
+   "title": "Music Play at St. Andrew's Episcopal Church",
+   "link": "https://www.destinationbryan.com/events/music-play-st-andrews-church/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-22T23:32Z",
+   "firstSeen": "2026-12-22T23:32Z",
+   "expires": "2026-12-25",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-25",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Family-Friendly"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "St. Andrew's Episcopal Church",
+    "item": "歌・リズム・スカーフ遊びの親子音楽クラス(毎週金曜)",
+    "when": "12/25(金) 9:30",
+    "cond": "無料・0〜5歳・初回要予約・祝日は要確認",
+    "what": "乳幼児の音楽遊び",
+    "where": "St. Andrew's教会"
+   },
+   "ja": "歌・リズム・スカーフ遊びの親子音楽クラス(毎週金曜)",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ",
+    "子供向け"
+   ],
+   "family": true,
+   "date": "2026-12-25"
+  },
+  {
+   "id": "74f8cf90347a",
+   "title": "The Farmers' Market in Brazos County",
+   "link": "https://www.destinationbryan.com/events/the-farmers-market-in-brazos-county/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-22T23:32Z",
+   "firstSeen": "2026-12-22T23:32Z",
+   "expires": "2026-12-26",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-26",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Midtown Park",
+    "item": "地元農家が集まるファーマーズマーケット(毎週土曜)",
+    "when": "12/26(土) 8〜12時",
+    "cond": "入場無料",
+    "what": "農産物の朝市",
+    "where": "Midtown Park"
+   },
+   "ja": "地元農家が集まるファーマーズマーケット(毎週土曜)",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-26"
+  },
+  {
+   "id": "32d4aceeb0f9",
+   "title": "Community Yoga at Lake Walk",
+   "link": "https://www.destinationbryan.com/events/yoga-at-lake-walk/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-22T23:32Z",
+   "firstSeen": "2026-12-22T23:32Z",
+   "expires": "2026-12-26",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-26",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Lake Walk",
+    "item": "芝生の上で行う初心者歓迎の無料ヨガ(毎週土曜)",
+    "when": "12/26(土) 8〜9時",
+    "cond": "無料・マット持参・約7℃未満は中止",
+    "what": "屋外ヨガ",
+    "where": "Lake Walk"
+   },
+   "ja": "芝生の上で行う初心者歓迎の無料ヨガ(毎週土曜)",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "スポーツ"
+   ],
+   "family": true,
+   "date": "2026-12-26"
+  },
+  {
+   "id": "fadc4d000f54",
+   "title": "Rountree Market at Midtown Park",
+   "link": "https://www.destinationbryan.com/events/sunday-market-at-rountree/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-22T23:32Z",
+   "firstSeen": "2026-12-22T23:32Z",
+   "expires": "2026-12-27",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-27",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Rountree Market",
+    "item": "農産物・手作り雑貨・フードトラックの日曜マーケット",
+    "when": "12/27(日) 12〜16時",
+    "cond": "入場無料",
+    "what": "日曜マーケット",
+    "where": "Midtown Park横"
+   },
+   "ja": "農産物・手作り雑貨・フードトラックの日曜マーケット",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-27"
+  },
+  {
+   "id": "add101be409d",
+   "title": "Roll Into 2027 at Happy Feet Skating Rink",
+   "link": "https://www.destinationbryan.com/events/new-years-eve-party-on-wheels-at-happy-feet-skating-rink/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-22T23:32Z",
+   "firstSeen": "2026-12-22T23:32Z",
+   "expires": "2026-12-31",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-31",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Family-Friendly"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Happy Feet Skating Rink",
+    "item": "家族で滑る年越しローラースケート。21時と0時に乾杯",
+    "when": "12/31(木) 18時〜翌2時",
+    "cond": "$15・4〜12歳$7・靴レンタル$5",
+    "what": "年越しスケート",
+    "where": "Happy Feet"
+   },
+   "ja": "家族で滑る年越しローラースケート。21時と0時に乾杯",
+   "jaVia": "claude-ev",
+   "outing": [
+    "子供向け"
+   ],
+   "family": true,
+   "date": "2026-12-31"
   }
  ]
 }
