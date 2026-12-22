@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22T01:28Z",
+ "updated": "2026-12-22T03:34Z",
  "count": 1255,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 12
+   "added": 1
   },
   "h2s-free": {
    "read": 100,
-   "added": 24
+   "added": 23
   },
   "doc": {
    "read": 15,
@@ -20,11 +20,11 @@
   },
   "msm": {
    "read": 75,
-   "added": 7
+   "added": 2
   },
   "tfg": {
    "read": 40,
-   "added": 3
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 1
+   "added": 0
   },
   "cstx": {
    "read": 5,
@@ -55,15 +55,49 @@
    "added": 0
   },
   "ja": {
-   "gemini": 24,
-   "geminiEvent": 0,
+   "gemini": 20,
+   "geminiEvent": 1,
    "mymemory": 25,
-   "geminiToday": 5,
+   "geminiToday": 7,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "3c4a4cd439bd",
+   "title": "Kids Pottery Wheel Activity Set Only $14.84 on Amazon (Reg. $27)",
+   "link": "https://hip2save.com/deals/kids-activity-sets/",
+   "source": "Hip2Save",
+   "posted": "2026-12-22T01:30Z",
+   "firstSeen": "2026-12-22T03:34Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Skirfy-Pottery-Wheel-Activity-Set-2.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 45,
+   "price": 14.84,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "お子様用ろくろアクティビティセットがAmazonでたったの$14.84（通常価格$27）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "お子様用ろくろアクティビティセットがAmazonでたったの$14.84（通常価格$27）",
+    "when": "",
+    "cond": "子ども向け"
+   },
+   "date": null
+  },
   {
    "id": "7eacd3a0d75c",
    "title": "Local Government Holiday Hours and Trash Collection Schedules",
@@ -92,15 +126,17 @@
    ],
    "family": true,
    "freebie": null,
-   "ja": "地方自治体の祝祭日の営業時間とごみ収集スケジュール",
-   "jaVia": "mymemory",
+   "ja": "年末年始の自治体窓口・ゴミ収集スケジュール",
+   "jaVia": "gemini-ev",
    "sum": {
     "store": "",
-    "item": "地方自治体の祝祭日の営業時間とごみ収集スケジュール",
-    "when": "",
-    "cond": ""
+    "item": "年末年始の自治体窓口・ゴミ収集スケジュール",
+    "when": "12/23(水)〜年末年始",
+    "cond": "",
+    "what": "窓口・ゴミ収集",
+    "where": "各自治体窓口"
    },
-   "date": null
+   "date": "2026-12-23"
   },
   {
    "id": "121c25d13555",
@@ -615,8 +651,8 @@
     "when": "",
     "cond": "コード入力"
    },
-   "dup": "ffbac75b4c5b",
-   "date": null
+   "date": null,
+   "dup": "ffbac75b4c5b"
   },
   {
    "id": "750e15b10a20",
@@ -1922,13 +1958,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "これらのウォルマートのパジャマは、はるかに安い価格でLoveShackFancyのように見えます。",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "これらのウォルマートのパジャマは、はるかに安い価格でLoveShackFancyのように見えます。",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "bf841a663714",
@@ -1992,13 +2030,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Rao'sのスープがAmazonで送料込みわずか4ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Rao'sのスープがAmazonで送料込みわずか4ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "38d5c6062c8d",
@@ -2024,13 +2064,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazon食品・生鮮食品が25ドル以上で5ドルオフのお得なセール – お菓子、スナック菓子などを含む！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazon食品・生鮮食品が25ドル以上で5ドルオフのお得なセール – お菓子、スナック菓子などを含む！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "40a2c38ba343",
@@ -2056,13 +2098,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonでナーズのジューシーグミクラスターがセール中！価格は$3.xxから！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonでナーズのジューシーグミクラスターがセール中！価格は$3.xxから！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "1d376f971a74",
@@ -2088,13 +2132,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ヴァセリン・リップセラピー・ホリデーギフトセット（5個入り）がAmazonでたったの$9.xx（通常価格$18）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ヴァセリン・リップセラピー・ホリデーギフトセット（5個入り）がAmazonでたったの$9.xx（通常価格$18）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "99cad5cf5ef4",
@@ -2120,13 +2166,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "急いでクリスマスプレゼントが必要ですか？CVSのお得情報をご覧ください！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "CVS",
-    "item": "",
+    "item": "急いでクリスマスプレゼントが必要ですか？CVSのお得情報をご覧ください！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "0949028aeb51",
@@ -2152,13 +2200,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ミセス・マイヤーズのクリーンデイ ペパーミント マルチサーフェス エブリデイクリーナーがAmazonでたったの$2.xx（通常価格$6）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ミセス・マイヤーズのクリーンデイ ペパーミント マルチサーフェス エブリデイクリーナーがAmazonでたったの$2.xx（通常価格$6）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "35584984b622"
   },
   {
@@ -2185,13 +2235,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "クリスマスグラフィックTシャツがLowes.comで4.98ドルから送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "クリスマスグラフィックTシャツがLowes.comで4.98ドルから送料無料",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "89b1263835dc",
@@ -2217,13 +2269,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "充電式加熱グローブがAmazonでたったの$23.xx（通常価格$90）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "充電式加熱グローブがAmazonでたったの$23.xx（通常価格$90）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "0e5bc9d3a8b3",
@@ -2249,13 +2303,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "話題のMedicubeローズマリーPDRNリーブインコンディショナースプレーがAmazonでわずか$10.xx（通常価格$23）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "話題のMedicubeローズマリーPDRNリーブインコンディショナースプレーがAmazonでわずか$10.xx（通常価格$23）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "9bdc4fdbf8da"
   },
   {
@@ -2282,13 +2338,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walmart.comでWonder Nationの女の子用バッグチャーム付きハンドバッグがわずか$4.99（通常価格$10）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Walmart.comでWonder Nationの女の子用バッグチャーム付きハンドバッグがわずか$4.99（通常価格$10）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "257bdf8dabc9",
@@ -2314,13 +2372,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Shark Clean Sense空気清浄機がAmazonで送料込み99.99ドル（通常価格180ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Shark Clean Sense空気清浄機がAmazonで送料込み99.99ドル（通常価格180ドル）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "af3fb4d6123d"
   },
   {
@@ -2347,13 +2407,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2027-01-03",
+   "ja": "Amazonプライム：スタンダードAudibleが月額0.99ドルで4か月間＋Audibleクレジット20ドル分のボーナス（2027年1月3日まで）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonプライム：スタンダードAudibleが月額0.99ドルで4か月間＋Audibleクレジット20ドル分のボーナス（2027年1月3日まで）",
     "when": "1/3(日)まで",
     "cond": ""
    },
-   "date": "2027-01-03",
    "dup": "62ff2a69207f"
   },
   {
@@ -2380,13 +2442,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-21",
+   "ja": "今日Amazonで購入した10のランダムなギフト（すべてクリスマス前に到着します！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "今日Amazonで購入した10のランダムなギフト（すべてクリスマス前に到着します！）",
     "when": "12/21(月)まで",
     "cond": ""
-   },
-   "date": "2026-12-21"
+   }
   },
   {
    "id": "1267368dba14",
@@ -2412,13 +2476,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Target.comでキッズアウターウェアが50%オフ | スタイルが$11から",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "Target.comでキッズアウターウェアが50%オフ | スタイルが$11から",
     "when": "",
     "cond": "子ども向け"
-   },
-   "date": null
+   }
   },
   {
    "id": "bdde795e6f00",
@@ -2444,13 +2510,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "CrayolaアルファベットサッカーボールがAmazonでたったの$8.xx（通常価格$25）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "CrayolaアルファベットサッカーボールがAmazonでたったの$8.xx（通常価格$25）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6d9fe5a2bb78",
@@ -2476,13 +2544,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "タコベルが3ドルの「Luxe Value Menu」を発表。新登場のクリスピーチキンロールアップ、クランチラップディッパーなどを提供",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Taco Bell",
-    "item": "",
+    "item": "タコベルが3ドルの「Luxe Value Menu」を発表。新登場のクリスピーチキンロールアップ、クランチラップディッパーなどを提供",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9b791efc1925",
@@ -2508,13 +2578,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "4.3インチのハンドヘルドスネーク検査カメラがAmazonでわずか$16.xx（通常価格$30） — 排水管や車のDIYに最適",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "4.3インチのハンドヘルドスネーク検査カメラがAmazonでわずか$16.xx（通常価格$30） — 排水管や車のDIYに最適",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "71bdf6d8f990",
@@ -2543,13 +2615,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "サムズクラブでギフトカードが割引価格に：タコベル、ノードストローム、Roblox、IHOPなど",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Sam's Club・Taco Bell",
-    "item": "",
+    "item": "サムズクラブでギフトカードが割引価格に：タコベル、ノードストローム、Roblox、IHOPなど",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "deeec3dff710",
@@ -2575,13 +2649,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Scrubbing Bubblesトイレ用洗浄ブラシ替えパッド12個パックがAmazonでたったの$27.xx（通常価格$50）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Scrubbing Bubblesトイレ用洗浄ブラシ替えパッド12個パックがAmazonでたったの$27.xx（通常価格$50）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2560c571229b",
@@ -2643,13 +2719,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "SEHMUAワイヤレスソーラー式2カメラシステムがAmazonでわずか$59.xx（通常価格$130）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "SEHMUAワイヤレスソーラー式2カメラシステムがAmazonでわずか$59.xx（通常価格$130）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "568828678efb",
@@ -2675,13 +2753,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Target.comでAll in Motionのバッグがすべて50%オフ（スタイルは$7.50から）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "Target.comでAll in Motionのバッグがすべて50%オフ（スタイルは$7.50から）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b3fad2785a97",
@@ -2707,13 +2787,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ホリデーグラフィックシャツがロウズで4ドルから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "ホリデーグラフィックシャツがロウズで4ドルから",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "a7caaf101eda"
   },
   {
@@ -2740,13 +2822,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-21",
+   "ja": "ウォルマート抽選会は本日、12月21日午後5時（東部標準時）です — NeeDohのおもちゃとポケモンカードゲーム！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマート抽選会は本日、12月21日午後5時（東部標準時）です — NeeDohのおもちゃとポケモンカードゲーム！",
     "when": "12/21(月)まで 5PM",
     "cond": ""
-   },
-   "date": "2026-12-21"
+   }
   },
   {
    "id": "9ca53ab304e1",
@@ -9877,45 +9961,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "13f0f22198f9",
-   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
-   "link": "https://hip2save.com/deals/michaels-kids-classes/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-18T14:20Z",
-   "firstSeen": "2026-12-22T01:28Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": null
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "クッキーデコレーション体験",
-    "when": "12/19(土)",
-    "cond": "予約不要",
-    "what": "無料イベント",
-    "where": "Michaels"
-   },
-   "ja": "クッキーデコレーション体験",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
   },
   {
    "id": "9d171173cbba",
@@ -41129,8 +41174,7 @@
     "item": "クラフトのマカロニ＆チーズ4パックがAmazonで送料込みわずか$2.72",
     "when": "",
     "cond": ""
-   },
-   "dup": "2cf8048e23d6"
+   }
   },
   {
    "id": "c6b4b7785235",
@@ -41953,7 +41997,8 @@
     "item": "クラフトのマカロニ＆チーズ4パックがAmazonでたったの$2.xx（通常価格$7）",
     "when": "",
     "cond": ""
-   }
+   },
+   "dup": "9f2ffa5d5d1b"
   },
   {
    "id": "47fdb234342d",
