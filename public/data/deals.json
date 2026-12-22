@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-22T03:34Z",
- "count": 1255,
+ "updated": "2026-12-22T04:21Z",
+ "count": 1256,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 1
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
-   "added": 23
+   "added": 24
   },
   "doc": {
    "read": 15,
    "added": 0
   },
   "ffp": {
-   "read": 20,
-   "added": 4
+   "read": 0,
+   "added": 0
   },
   "msm": {
    "read": 75,
@@ -55,14 +55,17 @@
    "added": 0
   },
   "ja": {
-   "gemini": 20,
-   "geminiEvent": 1,
-   "mymemory": 25,
-   "geminiToday": 7,
-   "model": "gemini-flash-latest"
+   "gemini": 19,
+   "geminiEvent": 0,
+   "mymemory": 0,
+   "geminiToday": 8,
+   "model": "gemini-flash-latest",
+   "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
- "errors": [],
+ "errors": [
+  "Fast Food Post: https://www.fastfoodpost.com/feed/: HTTP Error 403: Forbidden"
+ ],
  "items": [
   {
    "id": "3c4a4cd439bd",
@@ -9961,6 +9964,45 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "13f0f22198f9",
+   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
+   "link": "https://hip2save.com/deals/michaels-kids-classes/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-18T14:20Z",
+   "firstSeen": "2026-12-22T04:21Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Michaels"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": null
+   },
+   "sum": {
+    "store": "Michaels",
+    "item": "クッキーデコレーション体験",
+    "when": "12/19",
+    "cond": "予約不要",
+    "what": "無料体験",
+    "where": "Michaels"
+   },
+   "ja": "クッキーデコレーション体験",
+   "jaVia": "gemini",
+   "date": "2026-12-19"
   },
   {
    "id": "9d171173cbba",
