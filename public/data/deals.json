@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-22T04:21Z",
- "count": 1256,
+ "updated": "2026-12-22T08:58Z",
+ "count": 1247,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 0
+   "added": 2
   },
   "h2s-free": {
    "read": 100,
-   "added": 24
+   "added": 23
   },
   "doc": {
    "read": 15,
    "added": 0
   },
   "ffp": {
-   "read": 0,
-   "added": 0
+   "read": 20,
+   "added": 4
   },
   "msm": {
    "read": 75,
@@ -55,18 +55,84 @@
    "added": 0
   },
   "ja": {
-   "gemini": 19,
+   "gemini": 0,
    "geminiEvent": 0,
-   "mymemory": 0,
-   "geminiToday": 8,
+   "mymemory": 25,
+   "geminiToday": 1,
    "model": "gemini-flash-latest",
-   "mymemoryError": "HTTP Error 429: Too Many Requests"
+   "geminiError": "HTTP Error 503: Service Unavailable {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}"
   }
  },
- "errors": [
-  "Fast Food Post: https://www.fastfoodpost.com/feed/: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "items": [
+  {
+   "id": "a3677ccbd87d",
+   "title": "Nutella Hazelnut Spread 2-Pack Only $11 Shipped on Amazon",
+   "link": "https://hip2save.com/deals/nutella-spread/",
+   "source": "Hip2Save",
+   "posted": "2026-12-22T04:50Z",
+   "firstSeen": "2026-12-22T08:58Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/03/nutella-2-pack.png?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ヌテラ ヘーゼルナッツスプレッド2個セットがAmazonで送料込みわずか$11",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "ヌテラ ヘーゼルナッツスプレッド2個セットがAmazonで送料込みわずか$11",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "7c7f12bb2cb5",
+   "title": "Cool Mist Steam Pet Brush Just $8.54 on Amazon (Reg. $17)",
+   "link": "https://hip2save.com/deals/amazon-pet-grooming-brush/",
+   "source": "Hip2Save",
+   "posted": "2026-12-22T04:30Z",
+   "firstSeen": "2026-12-22T08:58Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2024/05/cat-brush.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 50,
+   "price": 8.54,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "クールミストスチームペットブラシがAmazonでたったの$8.54（通常価格$17）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "クールミストスチームペットブラシがAmazonでたったの$8.54（通常価格$17）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "3c4a4cd439bd",
    "title": "Kids Pottery Wheel Activity Set Only $14.84 on Amazon (Reg. $27)",
@@ -830,45 +896,6 @@
    "date": null
   },
   {
-   "id": "9b18cb0d359e",
-   "title": "Starbucks Rewards Members Get FREE Drink Mods Every Monday!",
-   "link": "https://hip2save.com/deals/starbucks-rewards/",
-   "source": "Hip2Save",
-   "posted": "2026-12-21T18:55Z",
-   "firstSeen": "2026-12-21T19:01Z",
-   "expires": "2026-12-21",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Starbucks-Holiday-Drinks-2.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Starbucks"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Starbucks",
-    "item": "ドリンクカスタム無料",
-    "when": "毎週月曜日",
-    "cond": "会員限定",
-    "what": "無料カスタム",
-    "where": "Starbucks"
-   },
-   "ja": "ドリンクカスタム無料",
-   "jaVia": "gemini",
-   "date": "2026-12-21"
-  },
-  {
    "id": "136a48c211f1",
    "title": "Sony Portable Speaker Only $69 (Reg. $139) + Earn $10 Sam’s Cash",
    "link": "https://hip2save.com/deals/sony-speaker/",
@@ -1182,40 +1209,6 @@
    "date": null
   },
   {
-   "id": "43ed89eb022f",
-   "title": "Grace & Stella Lip Gloss Butter only $7.78 shipped, plus more! {Ends Tonight}",
-   "link": "https://moneysavingmom.com/grace-stella-lip-gloss-butter-bundle-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-21T18:14Z",
-   "firstSeen": "2026-12-21T19:01Z",
-   "expires": "2026-12-21",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/10/Grace-Stella-bundle-630x713.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Grace & Stellaリップグロスバターが送料込みでわずか$7.78、その他もお得！{今夜終了}",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Grace & Stellaリップグロスバターが送料込みでわずか$7.78、その他もお得！{今夜終了}",
-    "when": "12/21(月)まで",
-    "cond": ""
-   },
-   "date": "2026-12-21"
-  },
-  {
    "id": "e299b49ee647",
    "title": "Target’s NEW Stanley 1913 Valentine’s Day Tumblers Drop on December 27th",
    "link": "https://hip2save.com/deals/target-stanley-valentines-day-tumblers/",
@@ -1354,40 +1347,6 @@
    "date": null
   },
   {
-   "id": "7a3b07f1f382",
-   "title": "Target Deal of the Day: Skylight 10″ Digital Photo Frame only $99 shipped {TODAY ONLY!}",
-   "link": "https://moneysavingmom.com/target-deal-of-the-day-25-off-select-vitamins-nutrition-items-today-only/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-21T17:38Z",
-   "firstSeen": "2026-12-21T19:01Z",
-   "expires": "2026-12-21",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/Screenshot-2026-12-21-at-11.34.49-AM-630x522.png",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Targetのお買い得情報：Skylight 10インチデジタルフォトフレームが送料込みでわずか99ドル{本日限り！】",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "Targetのお買い得情報：Skylight 10インチデジタルフォトフレームが送料込みでわずか99ドル{本日限り！】",
-    "when": "12/21(月)まで",
-    "cond": ""
-   },
-   "date": "2026-12-21"
-  },
-  {
    "id": "1ce8ff61bed2",
    "title": "NEW Goose Creek Girl Scout 3-Wick Candles at Walmart",
    "link": "https://hip2save.com/deals/walmart-goose-creek-candles/",
@@ -1454,40 +1413,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "15e08b65603e",
-   "title": "10 Random Walmart Things Our Team Bought Today (All Arrive Before Christmas!)",
-   "link": "https://hip2save.com/deals/best-things-to-buy-at-walmart/",
-   "source": "Hip2Save",
-   "posted": "2026-12-21T17:20Z",
-   "firstSeen": "2026-12-21T19:01Z",
-   "expires": "2026-12-21",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Walmart-boxes-stacked-with-christmas-tree-planter.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "当社のチームが本日購入したウォルマートの商品10点（すべてクリスマス前に到着！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "当社のチームが本日購入したウォルマートの商品10点（すべてクリスマス前に到着！）",
-    "when": "12/21(月)まで",
-    "cond": ""
-   },
-   "date": "2026-12-21"
   },
   {
    "id": "9b0d8ddf7368",
@@ -2422,40 +2347,6 @@
    "dup": "62ff2a69207f"
   },
   {
-   "id": "3651a8980319",
-   "title": "10 Random Gifts We Bought on Amazon Today (All Arrive Before Christmas!)",
-   "link": "https://hip2save.com/product-reviews/best-things-to-buy-on-amazon/",
-   "source": "Hip2Save",
-   "posted": "2026-12-21T14:42Z",
-   "firstSeen": "2026-12-21T19:01Z",
-   "expires": "2026-12-21",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/amazon-boxes.jpeg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-21",
-   "ja": "今日Amazonで購入した10のランダムなギフト（すべてクリスマス前に到着します！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "今日Amazonで購入した10のランダムなギフト（すべてクリスマス前に到着します！）",
-    "when": "12/21(月)まで",
-    "cond": ""
-   }
-  },
-  {
    "id": "1267368dba14",
    "title": "50% Off Kids Outerwear on Target.com | Styles from $11",
    "link": "https://hip2save.com/deals/target-outerwear/",
@@ -2802,40 +2693,6 @@
    "dup": "a7caaf101eda"
   },
   {
-   "id": "badbe9016541",
-   "title": "Walmart Drawing Today, December 21st at 5PM EST — NeeDoh Toys, and Pokemon Card Games!",
-   "link": "https://thefreebieguy.com/walmart-drawing/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-21T13:22Z",
-   "firstSeen": "2026-12-21T19:01Z",
-   "expires": "2026-12-21",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/walmart-needoh-toys--840x630.png",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-21",
-   "ja": "ウォルマート抽選会は本日、12月21日午後5時（東部標準時）です — NeeDohのおもちゃとポケモンカードゲーム！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ウォルマート抽選会は本日、12月21日午後5時（東部標準時）です — NeeDohのおもちゃとポケモンカードゲーム！",
-    "when": "12/21(月)まで 5PM",
-    "cond": ""
-   }
-  },
-  {
    "id": "9ca53ab304e1",
    "title": "Shark Navigator Lift-Away Vacuum Only $71 Shipped on Walmart.com (Reg. $200) – Be Quick!",
    "link": "https://hip2save.com/deals/shark-navigator-lift-away/",
@@ -2859,13 +2716,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Shark Navigator Lift-Away掃除機がWalmart.comで送料込みわずか71ドル（通常価格 （通常価格200ドル）– お急ぎください！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Shark Navigator Lift-Away掃除機がWalmart.comで送料込みわずか71ドル（通常価格 （通常価格200ドル）– お急ぎください！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "78b4fb11040d",
@@ -2891,13 +2750,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ナーズ グミクラスターキャンディ、3オンス（12個入り）が送料込みでわずか9ドル、その他にも！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ナーズ グミクラスターキャンディ、3オンス（12個入り）が送料込みでわずか9ドル、その他にも！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "511aa0086966",
@@ -2922,13 +2783,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-25",
+   "ja": "Petcoでは毎月無料イベントを開催しています！12月25日まで1つ買うと1つ無料のセール！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "Petcoでは毎月無料イベントを開催しています！12月25日まで1つ買うと1つ無料のセール！",
     "when": "12/25(金)まで",
     "cond": ""
-   },
-   "date": "2026-12-25"
+   }
   },
   {
    "id": "f962530fc32a",
@@ -3064,45 +2927,6 @@
    "ja": "懸賞ゲーム2回プレイ無料",
    "jaVia": "gemini",
    "date": null
-  },
-  {
-   "id": "bca89ad0fedf",
-   "title": "Today Only: FREE Dunkin’ Donut w/ ANY Drink Purchase",
-   "link": "https://hip2save.com/deals/dunkin-free-donut/",
-   "source": "Hip2Save",
-   "posted": "2026-12-21T12:28Z",
-   "firstSeen": "2026-12-21T19:01Z",
-   "expires": "2026-12-21",
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/12/A-donut-on-top-of-a-Dunkin-Iced-Coffee.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Dunkin'"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-21"
-   },
-   "sum": {
-    "store": "Dunkin'",
-    "item": "ドーナツ1個無料",
-    "when": "12/21(月)",
-    "cond": "ドリンク購入",
-    "what": "無料ドーナツ",
-    "where": "Dunkin'"
-   },
-   "ja": "ドーナツ1個無料",
-   "jaVia": "gemini",
-   "date": "2026-12-21"
   },
   {
    "id": "2cdd39a23195",
@@ -4940,45 +4764,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "416ffa643455",
-   "title": "Scooter’s Coffee Deals | Free Air Freshener w/ Any Purchase on 12/21!",
-   "link": "https://thefreebieguy.com/scooters-coffee-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-20T12:30Z",
-   "firstSeen": "2026-12-20T13:23Z",
-   "expires": "2026-12-21",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Scooters-Coffee-Free-Tropical-Air-Freshener-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Scooter's Coffee"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-21"
-   },
-   "sum": {
-    "store": "Scooter’s Coffee",
-    "item": "芳香剤",
-    "when": "12/21",
-    "cond": "何か購入",
-    "what": "無料芳香剤",
-    "where": "Scooter's Coffee"
-   },
-   "ja": "芳香剤",
-   "jaVia": "gemini",
-   "date": "2026-12-21"
   },
   {
    "id": "75a01b61a0b6",
@@ -9964,45 +9749,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "13f0f22198f9",
-   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
-   "link": "https://hip2save.com/deals/michaels-kids-classes/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-18T14:20Z",
-   "firstSeen": "2026-12-22T04:21Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": null
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "クッキーデコレーション体験",
-    "when": "12/19",
-    "cond": "予約不要",
-    "what": "無料体験",
-    "where": "Michaels"
-   },
-   "ja": "クッキーデコレーション体験",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
   },
   {
    "id": "9d171173cbba",
@@ -18599,47 +18345,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "fb51494ff369",
-   "title": "Shake Shack Deals | BOGO Free ShackBurgers through December 21st!",
-   "link": "https://thefreebieguy.com/shake-shack-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-15T22:45Z",
-   "firstSeen": "2026-12-16T06:35Z",
-   "expires": "2026-12-21",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Shake-Shack-Free-Sandwiches-in-October-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Shake Shack"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free",
-    "bogo"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-21",
-    "bogo": true
-   },
-   "sum": {
-    "store": "Shake Shack",
-    "item": "Shake ShackでShackBurger1個買うともう1個無料",
-    "when": "〜12/21(月)",
-    "cond": "1個購入",
-    "what": "バーガーBOGO",
-    "where": "Shake Shack"
-   },
-   "ja": "Shake ShackでShackBurger1個買うともう1個無料",
-   "jaVia": "claude",
-   "date": "2026-12-21"
   },
   {
    "id": "634b5f92fbb8",
@@ -42943,38 +42648,6 @@
    "freebie": null,
    "sum": {
     "store": "Walmart",
-    "item": "",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "6e7d1e8a7f34",
-   "title": "These Classic Hasbro Board Games Are ONLY $4.50 at Walgreens (Great Gift or Donation Item!)",
-   "link": "https://hip2save.com/deals/walgreens-board-games/",
-   "source": "Hip2Save",
-   "posted": "2026-12-07T04:30Z",
-   "firstSeen": "2026-12-08T02:05Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2023/08/grab-and-go-hasbro-games.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walgreens"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Walgreens",
     "item": "",
     "when": "",
     "cond": ""
