@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-23T03:40Z",
- "count": 1277,
+ "updated": "2026-12-23T10:09Z",
+ "count": 1255,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 2
+   "added": 1
   },
   "h2s-free": {
    "read": 100,
-   "added": 25
+   "added": 24
   },
   "doc": {
    "read": 15,
@@ -55,15 +55,50 @@
    "added": 0
   },
   "ja": {
-   "gemini": 20,
+   "gemini": 0,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 6,
-   "model": "gemini-flash-latest"
+   "geminiToday": 1,
+   "model": "gemini-flash-latest",
+   "geminiError": "HTTP Error 503: Service Unavailable {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "80a6a94fff66",
+   "title": "*HOT* Amazon Grocery Marshmallows Just 76¢ Shipped",
+   "link": "https://hip2save.com/deals/amazon-grocery-marshmallows/",
+   "source": "Hip2Save",
+   "posted": "2026-12-23T04:30Z",
+   "firstSeen": "2026-12-23T10:09Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/06/Amazon-Grocery-Marshmallows.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "*お得* Amazon食品・生鮮食品のマシュマロが送料込みでわずか76セント",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "*お得* Amazon食品・生鮮食品のマシュマロが送料込みでわずか76セント",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "f19b267c45a0",
    "title": "Powerade 8-Packs from $2.41 Shipped on Amazon",
@@ -131,43 +166,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "6fc45998ef1d",
-   "title": "Curology Prescription Skincare Set Just $14.95 Shipped + Get Two FREE Gifts!",
-   "link": "https://thefreebieguy.com/curology-freebie/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-23T01:31Z",
-   "firstSeen": "2026-12-23T02:25Z",
-   "expires": "2026-12-22",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Curology-Skincare-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Curology",
-    "item": "スキンケアセット $14.95 + ギフト2個",
-    "when": "2026-12-22",
-    "cond": "送料無料",
-    "what": "スキンケアセット",
-    "where": "Curology"
-   },
-   "ja": "スキンケアセット $14.95 + ギフト2個",
-   "jaVia": "gemini",
-   "date": "2026-12-22"
   },
   {
    "id": "725cb09f1378",
@@ -304,42 +302,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "b556366ca366",
-   "title": "The Ultimate Guide to Freebies You Can Score Right Now!",
-   "link": "https://thefreebieguy.com/ultimate-freebies-guide/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-22T23:55Z",
-   "firstSeen": "2026-12-23T02:25Z",
-   "expires": "2026-12-22",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Kendall-holding-a-big-box-of-FREE-Stuff-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null,
-    "roundup": true
-   },
-   "sum": {
-    "item": "無料特典ガイド",
-    "when": "2026-12-22",
-    "what": "無料ガイド",
-    "where": "オンライン"
-   },
-   "ja": "無料特典ガイド",
-   "jaVia": "gemini",
-   "date": "2026-12-22"
   },
   {
    "id": "58b12e46b401",
@@ -659,42 +621,6 @@
    "date": null
   },
   {
-   "id": "3fd77f4afc33",
-   "title": "Free Movie Tickets to See “Artificial” at Atom Theaters",
-   "link": "https://thefreebieguy.com/free-atom-movie-tickets/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-22T22:35Z",
-   "firstSeen": "2026-12-23T02:25Z",
-   "expires": "2026-12-22",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Free-Artificial-Movie-Tickets-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Atom Theaters",
-    "item": "映画「Artificial」鑑賞チケット",
-    "when": "2026-12-22",
-    "what": "無料映画チケット",
-    "where": "Atom Theaters"
-   },
-   "ja": "映画「Artificial」鑑賞チケット",
-   "jaVia": "gemini",
-   "date": "2026-12-22"
-  },
-  {
    "id": "539196c7bf7c",
    "title": "Amazon: $100 Visa Physical Card For $100",
    "link": "https://www.doctorofcredit.com/amazon-100-visa-egiftcard-physical-card-for-100-limit-1/",
@@ -840,41 +766,6 @@
    "ja": "メイン1つ購入で1つ無料",
    "jaVia": "claude",
    "date": "2026-12-27"
-  },
-  {
-   "id": "d82c1acd56d7",
-   "title": "*HOT* Crock-Pot 4.5qt Manual Slow Cooker only $17.99! {Today Only}",
-   "link": "https://moneysavingmom.com/crock-pot-4-5qt-manual-slow-cooker-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-22T21:52Z",
-   "firstSeen": "2026-12-22T22:00Z",
-   "expires": "2026-12-22",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/11/Crock-Pot-4.5qt-Manual-Slow-Cooker.jpg",
-   "hot": false,
-   "stores": [
-    "Target",
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "*お買い得* Crock-Pot 4.5クォート手動スロークッカーがたったの$17.99！{本日限り}",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target・Kohl's",
-    "item": "*お買い得* Crock-Pot 4.5クォート手動スロークッカーがたったの$17.99！{本日限り}",
-    "when": "12/22(火)まで",
-    "cond": ""
-   },
-   "date": "2026-12-22"
   },
   {
    "id": "24f181b19eb5",
@@ -1463,40 +1354,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "38adbb534adf",
-   "title": "TODAY ONLY! 30% Off Select Bissell Floor Care Items at Target – Prices from $4.xx!",
-   "link": "https://thefreebieguy.com/bissell-floor-care-items/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-22T20:17Z",
-   "firstSeen": "2026-12-22T22:00Z",
-   "expires": "2026-12-22",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Bissell-Floor-Care-840x630.jpg",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 30,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "本日限り！TargetでBissellのフロアケア用品の一部が30%オフ – 価格は$4.xxから！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "本日限り！TargetでBissellのフロアケア用品の一部が30%オフ – 価格は$4.xxから！",
-    "when": "12/22(火)まで",
-    "cond": ""
-   },
-   "date": "2026-12-22"
   },
   {
    "id": "5e9e0d01e827",
@@ -2121,43 +1978,6 @@
    }
   },
   {
-   "id": "a3977bcabbc2",
-   "title": "Score 1 Free Hour of TopGolf w/ Verizon Rewards Today",
-   "link": "https://thefreebieguy.com/possible-freebie-from-verizon/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-22T18:37Z",
-   "firstSeen": "2026-12-22T22:00Z",
-   "expires": "2026-12-22",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Verizon-Store-Front-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-22"
-   },
-   "sum": {
-    "store": "TopGolf",
-    "item": "1時間無料プレイ",
-    "when": "12/22",
-    "cond": "Verizonリワード会員",
-    "what": "1時間無料",
-    "where": "TopGolf"
-   },
-   "ja": "1時間無料プレイ",
-   "jaVia": "gemini",
-   "date": "2026-12-22"
-  },
-  {
    "id": "0a633cb58c1f",
    "title": "Monopoly Deal: NFL Edition Card Game Just $3 on Amazon",
    "link": "https://hip2save.com/deals/monopoly-deal-card-game/",
@@ -2257,40 +2077,6 @@
     "store": "Amazon",
     "item": "NYXバターグロスがAmazonで送料込みわずか$2.84（通常価格$6）",
     "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "34a23fb272ec",
-   "title": "*HOT* Bearpaw Throw Blankets just $14.99 (Reg. $40!) {Today Only}",
-   "link": "https://moneysavingmom.com/bearpaw-throw-blanket-deals/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-22T18:13Z",
-   "firstSeen": "2026-12-22T22:00Z",
-   "expires": "2026-12-22",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/08/Bearpaw-Willow-Melange-Sherpa-Throw-Blanket.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 63,
-   "price": 14.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-22",
-   "ja": "*大人気* Bearpawのスローブランケットがたったの$14.99（通常価格$40！）{本日限り}",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "*大人気* Bearpawのスローブランケットがたったの$14.99（通常価格$40！）{本日限り}",
-    "when": "12/22(火)まで",
     "cond": ""
    }
   },
@@ -2533,40 +2319,6 @@
    }
   },
   {
-   "id": "54102c860089",
-   "title": "Pyrex 22-Piece Glass Food Storage Set just $21.59! {Today Only}",
-   "link": "https://moneysavingmom.com/pyrex-22-piece-glass-food-storage-set-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-22T17:46Z",
-   "firstSeen": "2026-12-22T22:00Z",
-   "expires": "2026-12-22",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/04/Pyrex-22-pc.-Glass-Food-Storage-Set.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-22",
-   "ja": "パイレックス22ピースガラス製食品保存容器セットがたったの$21.59！{本日限り}",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "パイレックス22ピースガラス製食品保存容器セットがたったの$21.59！{本日限り}",
-    "when": "12/22(火)まで",
-    "cond": ""
-   }
-  },
-  {
    "id": "4e1a34c96821",
    "title": "10 Kohl’s New Year’s Eve Dresses – All Under $30!",
    "link": "https://hip2save.com/deals/kohls-womens-dresses/",
@@ -2598,40 +2350,6 @@
     "item": "コールズの大晦日用ドレス10選 – すべて30ドル未満！",
     "when": "",
     "cond": ""
-   }
-  },
-  {
-   "id": "5e6373b4a327",
-   "title": "Kohl’s Promo Code: Extra 40% off + Earn Kohl’s Cash! {Today Only}",
-   "link": "https://moneysavingmom.com/kohls-coupon-and-deals-store-online/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-22T17:36Z",
-   "firstSeen": "2026-12-22T22:00Z",
-   "expires": "2026-12-22",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2019/04/kohls-cover-1240x700.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "coupon"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-22",
-   "ja": "Kohl'sプロモーションコード：さらに40%オフ＋Kohl'sキャッシュを獲得！{本日限り}",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "Kohl'sプロモーションコード：さらに40%オフ＋Kohl'sキャッシュを獲得！{本日限り}",
-    "when": "12/22(火)まで",
-    "cond": "コード入力"
    }
   },
   {
@@ -3940,40 +3658,6 @@
    }
   },
   {
-   "id": "7a3b07f1f382",
-   "title": "Target Deal of the Day: 30% Off Bissell Floor Care Products {TODAY ONLY!}",
-   "link": "https://moneysavingmom.com/target-deal-of-the-day-25-off-select-vitamins-nutrition-items-today-only/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-22T14:13Z",
-   "firstSeen": "2026-12-22T16:50Z",
-   "expires": "2026-12-22",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-8.07.27-AM.png",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 30,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-22",
-   "ja": "ターゲットの今日の特売：Bissellフロアケア製品が30%オフ{本日限り！】",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "ターゲットの今日の特売：Bissellフロアケア製品が30%オフ{本日限り！】",
-    "when": "12/22(火)まで",
-    "cond": ""
-   }
-  },
-  {
    "id": "c2218a68d38a",
    "title": "Buy 1, Get 2 Free Blankets at Dick’s Sporting Goods + Free In-Store Pickup!",
    "link": "https://thefreebieguy.com/blankets-dicks-sporting-goods/",
@@ -4074,38 +3758,6 @@
    }
   },
   {
-   "id": "746e2c3a66c8",
-   "title": "Extra 40% Off Coupon + Earns Kohl’s Cash (Today Only!)",
-   "link": "https://hip2save.com/deals/kohls-coupon/",
-   "source": "Hip2Save",
-   "posted": "2026-12-22T14:01Z",
-   "firstSeen": "2026-12-22T16:50Z",
-   "expires": "2026-12-22",
-   "thumb": "https://hip2save.com/wp-content/uploads/2019/03/Woman-holding-a-large-Kohls-Paper-bag.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "coupon"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Kohl's",
-    "item": "",
-    "when": "12/22(火)まで",
-    "cond": ""
-   },
-   "date": "2026-12-22"
-  },
-  {
    "id": "a7313f90af17",
    "title": "*HOT* Physician’s Choice Collagen Peptides (35 servings) only $11.98 shipped {Over 36K Five Star Reviews!}",
    "link": "https://moneysavingmom.com/physicians-choice-collagen-peptides-35-servings-deal/",
@@ -4129,13 +3781,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*大人気* Physician’s Choiceコラーゲンペプチド（35回分）が送料込みでわずか$11.98 {5つ星レビューが36,000件以上！】",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "*大人気* Physician’s Choiceコラーゲンペプチド（35回分）が送料込みでわずか$11.98 {5つ星レビューが36,000件以上！】",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "8b94d1cae113",
@@ -4161,13 +3815,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "The Big OneのスローブランケットがKohls.comで8.99ドルから。直前のお買い物でも受け取り可能です！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "The Big OneのスローブランケットがKohls.comで8.99ドルから。直前のお買い物でも受け取り可能です！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b192947b328d",
@@ -4196,50 +3852,15 @@
    "gift": {
     "grocery": false
    },
+   "date": null,
+   "ja": "Lowe'sギフトカードのお得な情報！100ドルのeギフトカードを購入すると、20ドルのボーナスeギフトカードがもらえます（急なプレゼントに最適）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Lowe'sギフトカードのお得な情報！100ドルのeギフトカードを購入すると、20ドルのボーナスeギフトカードがもらえます（急なプレゼントに最適）",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "15c5c305639f",
-   "title": "T-Mobile Tuesdays for T-Mobile & Metro Customers – Score a $5 Movie Ticket, Free Hostess Snack and MORE!",
-   "link": "https://thefreebieguy.com/t-mobile-tuesdays-deals-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-22T13:35Z",
-   "firstSeen": "2026-12-22T16:50Z",
-   "expires": "2026-12-22",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Kendall-Gas-Station-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "T-Mobile",
-    "item": "$5映画券やスナックが無料",
-    "when": "12/22",
-    "cond": "会員限定",
-    "what": "映画券無料",
-    "where": "T-Mobile"
-   },
-   "ja": "$5映画券やスナックが無料",
-   "jaVia": "gemini",
-   "date": "2026-12-22"
+   }
   },
   {
    "id": "389b9d210eaf",
@@ -4265,13 +3886,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "20以上のPrime Videoチャンネルが月額1.99ドル | Hallmark+、PBS Kidsなど",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "20以上のPrime Videoチャンネルが月額1.99ドル | Hallmark+、PBS Kidsなど",
     "when": "",
     "cond": "子ども向け"
-   },
-   "date": null
+   }
   },
   {
    "id": "9e167d10e8f1",
@@ -4304,45 +3927,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "4daa39b858ce",
-   "title": "HOT! Get a FREE $20 Lowe’s eGift Card When You Spend $100!",
-   "link": "https://hip2save.com/deals/lowes-gift-card/",
-   "source": "Hip2Save",
-   "posted": "2026-12-22T13:07Z",
-   "firstSeen": "2026-12-22T16:50Z",
-   "expires": "2026-12-22",
-   "thumb": "https://hip2save.com/wp-content/uploads/2023/09/Lowes-Gift-Cards.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Lowe's",
-    "item": "$20ギフトカード",
-    "when": "12/22",
-    "cond": "$100以上購入",
-    "what": "ギフトカード",
-    "where": "Lowe's"
-   },
-   "ja": "$20ギフトカード",
-   "jaVia": "gemini",
-   "date": "2026-12-22"
   },
   {
    "id": "ef956746146f",
@@ -4578,45 +4162,6 @@
    "date": "2026-12-23"
   },
   {
-   "id": "09244b7997ca",
-   "title": "Cheap Food Deals & Freebies For Tuesday! Taco Bell, Burger King, & More!",
-   "link": "https://thefreebieguy.com/cheap-tuesday-food-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-22T12:17Z",
-   "firstSeen": "2026-12-22T16:50Z",
-   "expires": "2026-12-22",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Tuesday-Food-Deals-840x630.png",
-   "hot": true,
-   "stores": [
-    "Taco Bell",
-    "Burger King"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null,
-    "roundup": true
-   },
-   "sum": {
-    "item": "タコベル等のフードが無料・割引",
-    "when": "12/22",
-    "what": "フード無料",
-    "where": "タコベル等"
-   },
-   "ja": "タコベル等のフードが無料・割引",
-   "jaVia": "gemini",
-   "date": "2026-12-22"
-  },
-  {
    "id": "9623529a3e50",
    "title": "Physician’s Choice Digestive Enzymes, 60 Count only $9.98 shipped!",
    "link": "https://moneysavingmom.com/physicians-choice-digestive-enzymes-deal/",
@@ -4647,36 +4192,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "6d1ad6612af0",
-   "title": "Krystal Deals | $2 Small Peppermint Tinsel Shakes Today Only",
-   "link": "https://thefreebieguy.com/krystal-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-22T12:00Z",
-   "firstSeen": "2026-12-22T16:50Z",
-   "expires": "2026-12-22",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Krystal-Restaurant-TFG-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "",
-    "item": "",
-    "when": "12/22(火)まで",
-    "cond": ""
-   },
-   "date": "2026-12-22"
   },
   {
    "id": "a3677ccbd87d",
@@ -14433,45 +13948,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "13f0f22198f9",
-   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
-   "link": "https://hip2save.com/deals/michaels-kids-classes/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-18T14:20Z",
-   "firstSeen": "2026-12-23T03:40Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": null
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "クッキーデコレーション体験",
-    "when": "12/19",
-    "cond": "予約不要",
-    "what": "無料イベント",
-    "where": "Michaels"
-   },
-   "ja": "クッキーデコレーション体験",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
   },
   {
    "id": "9d171173cbba",
@@ -24827,40 +24303,6 @@
    }
   },
   {
-   "id": "cd485ec6691c",
-   "title": "Taco Bell Deals | $1 Nacho Fries for First 20,000 on December 22nd!",
-   "link": "https://thefreebieguy.com/taco-bell-deals-coupons/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-15T18:00Z",
-   "firstSeen": "2026-12-16T06:35Z",
-   "expires": "2026-12-22",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Taco-Bell-Nacho-Fries-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Taco Bell"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-22",
-   "ja": "タコベルのお得情報 | 12 月 22 日、先着 2 万名様にナチョスフライを 1 ドルでご提供！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Taco Bell",
-    "item": "タコベルのお得情報 | 12 月 22 日、先着 2 万名様にナチョスフライを 1 ドルでご提供！",
-    "when": "12/22(火)まで",
-    "cond": "先着20,000名"
-   }
-  },
-  {
    "id": "6e160839dc45",
    "title": "Amazon Basics Portable Space Heater Just $8.xx (Reg. $19)",
    "link": "https://thefreebieguy.com/amazon-basics-heater/",
@@ -26361,40 +25803,6 @@
    "sum": {
     "store": "Kohl's",
     "item": "Kohl'sのSephoraフレグランスが特別価格に | Sol de Janeiroギフトセットがわずか$16",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "fe449c353f5a",
-   "title": "Walgreens Photo Book Only $4.99 + Free Store Pickup (Easy Stocking Stuffer!)",
-   "link": "https://hip2save.com/deals/walgreens-photo-book/",
-   "source": "Hip2Save",
-   "posted": "2026-12-15T04:32Z",
-   "firstSeen": "2026-12-15T12:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/walgreens-photo-book-oipen.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Walgreens"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Walgreensフォトブックがわずか$4.99 + 店舗での受け取りが無料（クリスマスプレゼントに最適！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walgreens",
-    "item": "Walgreensフォトブックがわずか$4.99 + 店舗での受け取りが無料（クリスマスプレゼントに最適！）",
     "when": "",
     "cond": ""
    }
@@ -32438,38 +31846,6 @@
    }
   },
   {
-   "id": "21d12d5bcff2",
-   "title": "Yogurtland Deals | 12 Days of Froyo Deals through 12/22!",
-   "link": "https://thefreebieguy.com/yogurtland-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T00:00Z",
-   "firstSeen": "2026-12-12T03:25Z",
-   "expires": "2026-12-22",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/03/2-People-holding-Yogurtland-Yogurt-Cups-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ヨーグルトランドのお得情報 | 12月22日まで、12日間フロヨーのお得情報！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "ヨーグルトランドのお得情報 | 12月22日まで、12日間フロヨーのお得情報！",
-    "when": "12/22(火)まで",
-    "cond": ""
-   },
-   "date": "2026-12-22"
-  },
-  {
    "id": "4d213c116b37",
    "title": "Attorney General Ken Paxton Secures Landmark Legal Victory Requiring TikTok to Implement New Age Ratings to Protect Children from Harmful Content",
    "link": "https://wtaw.com/attorney-general-ken-paxton-secures-landmark-legal-victory-requiring-tiktok-to-implement-new-age-ratings-to-protect-children-from-harmful-content/",
@@ -36102,40 +35478,6 @@
     "store": "Texas Roadhouse",
     "item": "テキサス・ロードハウスで早めのディナーを12.99ドルで！",
     "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "f4de4cc6178e",
-   "title": "Taco Bell’s Nacho Fries Are Here To Stay (+ Score Them for $1 on 12/22!)",
-   "link": "https://hip2save.com/deals/taco-bell-taco-tuesday/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T17:07Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": "2026-12-22",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/07/taco-bell-nacho-fries.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Taco Bell"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-22",
-   "ja": "タコベルのナチョスフライが定番メニューに（12月22日は1ドルでゲット！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Taco Bell",
-    "item": "タコベルのナチョスフライが定番メニューに（12月22日は1ドルでゲット！）",
-    "when": "12/22(火)まで",
     "cond": ""
    }
   },
@@ -43651,106 +42993,6 @@
    "sum": {
     "store": "Amazon",
     "item": "Dream Pairsレディーススリッパが送料込みでわずか$24.99、その他多数！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "aad3a2ec67ac",
-   "title": "10 of the Best Gifts Under $20",
-   "link": "https://momswhosave.com/best-gifts-under-20/",
-   "source": "Moms Who Save",
-   "posted": "2026-12-08T08:35Z",
-   "firstSeen": "2026-12-09T07:14Z",
-   "expires": null,
-   "thumb": "https://momswhosave.com/wp-content/uploads/2018/01/gifts-under-20.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Amazon",
-    "item": "",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "5d5fcc41628a",
-   "title": "The Cutest Way to Give a Gift Card | Only $11 on Amazon!",
-   "link": "https://hip2save.com/deals/amazon-gift-card-snow-globe/",
-   "source": "Hip2Save",
-   "posted": "2026-12-08T04:50Z",
-   "firstSeen": "2026-12-08T07:55Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/amazon-snow-globe.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "gc"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ギフトカードを贈る最も可愛い方法 | Amazonでたったの11ドル！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ギフトカードを贈る最も可愛い方法 | Amazonでたったの11ドル！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "1ea58657829d",
-   "title": "LEGO Christmas Table Decoration Only $24.99 on Amazon (Reg. $40)",
-   "link": "https://hip2save.com/deals/lego-christmas-table-decoration/",
-   "source": "Hip2Save",
-   "posted": "2026-12-08T04:25Z",
-   "firstSeen": "2026-12-08T07:55Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/lego-christmas-decor-set.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 38,
-   "price": 24.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "LEGOクリスマス用テーブルデコレーションがAmazonでたったの$24.99（通常価格$40）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "LEGOクリスマス用テーブルデコレーションがAmazonでたったの$24.99（通常価格$40）",
     "when": "",
     "cond": ""
    },
