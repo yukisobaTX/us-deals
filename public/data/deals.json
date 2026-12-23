@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-23T02:25Z",
+ "updated": "2026-12-23T02:57Z",
  "count": 1275,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 5
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
-   "added": 25
+   "added": 24
   },
   "doc": {
    "read": 15,
-   "added": 2
+   "added": 0
   },
   "ffp": {
    "read": 20,
@@ -24,7 +24,7 @@
   },
   "tfg": {
    "read": 40,
-   "added": 6
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -55,10 +55,10 @@
    "added": 0
   },
   "ja": {
-   "gemini": 23,
+   "gemini": 19,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 4,
+   "geminiToday": 5,
    "model": "gemini-flash-latest"
   }
  },
@@ -71,7 +71,7 @@
    "source": "The Freebie Guy",
    "posted": "2026-12-23T01:31Z",
    "firstSeen": "2026-12-23T02:25Z",
-   "expires": null,
+   "expires": "2026-12-22",
    "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Curology-Skincare-840x630.png",
    "hot": true,
    "stores": [],
@@ -99,7 +99,7 @@
    },
    "ja": "スキンケアセット $14.95 + ギフト2個",
    "jaVia": "gemini",
-   "date": null
+   "date": "2026-12-22"
   },
   {
    "id": "725cb09f1378",
@@ -244,7 +244,7 @@
    "source": "The Freebie Guy",
    "posted": "2026-12-22T23:55Z",
    "firstSeen": "2026-12-23T02:25Z",
-   "expires": null,
+   "expires": "2026-12-22",
    "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Kendall-holding-a-big-box-of-FREE-Stuff-840x630.png",
    "hot": true,
    "stores": [],
@@ -271,7 +271,7 @@
    },
    "ja": "無料特典ガイド",
    "jaVia": "gemini",
-   "date": null
+   "date": "2026-12-22"
   },
   {
    "id": "58b12e46b401",
@@ -553,8 +553,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "fefb177bafdb",
-   "date": null
+   "date": null,
+   "dup": "fefb177bafdb"
   },
   {
    "id": "f64f3e9a517e",
@@ -597,7 +597,7 @@
    "source": "The Freebie Guy",
    "posted": "2026-12-22T22:35Z",
    "firstSeen": "2026-12-23T02:25Z",
-   "expires": null,
+   "expires": "2026-12-22",
    "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Free-Artificial-Movie-Tickets-thefreebieguy-840x630.png",
    "hot": true,
    "stores": [],
@@ -624,7 +624,7 @@
    },
    "ja": "映画「Artificial」鑑賞チケット",
    "jaVia": "gemini",
-   "date": null
+   "date": "2026-12-22"
   },
   {
    "id": "539196c7bf7c",
@@ -807,6 +807,40 @@
     "cond": ""
    },
    "date": "2026-12-22"
+  },
+  {
+   "id": "24f181b19eb5",
+   "title": "*HOT* ULTA Beauty Sets as low as $5!",
+   "link": "https://moneysavingmom.com/hot-ulta-beauty-box-deal/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-22T21:51Z",
+   "firstSeen": "2026-12-23T02:57Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/JoyBright-Lip-Glossary.jpg",
+   "hot": false,
+   "stores": [
+    "Ulta"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "*大人気* ULTAビューティーセットがなんと5ドルから！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Ulta",
+    "item": "*大人気* ULTAビューティーセットがなんと5ドルから！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "fb51494ff369",
@@ -2318,13 +2352,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "サンペレグリノ・ゼロシュガー24本セットがAmazonで送料込みわずか$13（通常価格$28）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "サンペレグリノ・ゼロシュガー24本セットがAmazonで送料込みわずか$13（通常価格$28）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4c20652eae7d",
@@ -2350,13 +2386,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Flip 7カードゲームがWalmart.comでたったの$6.92 | 楽しいクリスマスプレゼント",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Flip 7カードゲームがWalmart.comでたったの$6.92 | 楽しいクリスマスプレゼント",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5e3908ecddca",
@@ -2382,13 +2420,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "SamsClub.comでバービーのプレイセットが最大50%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Sam's Club",
-    "item": "",
+    "item": "SamsClub.comでバービーのプレイセットが最大50%オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "38b70860ce37",
@@ -2414,13 +2454,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "The Big Oneの特大スーパーソフトプラッシュスローがたったの$8.99！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "The Big Oneの特大スーパーソフトプラッシュスローがたったの$8.99！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "54102c860089",
@@ -2446,13 +2488,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-22",
+   "ja": "パイレックス22ピースガラス製食品保存容器セットがたったの$21.59！{本日限り}",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "パイレックス22ピースガラス製食品保存容器セットがたったの$21.59！{本日限り}",
     "when": "12/22(火)まで",
     "cond": ""
-   },
-   "date": "2026-12-22"
+   }
   },
   {
    "id": "4e1a34c96821",
@@ -2478,13 +2522,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "コールズの大晦日用ドレス10選 – すべて30ドル未満！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "コールズの大晦日用ドレス10選 – すべて30ドル未満！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5e6373b4a327",
@@ -2510,13 +2556,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-22",
+   "ja": "Kohl'sプロモーションコード：さらに40%オフ＋Kohl'sキャッシュを獲得！{本日限り}",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Kohl'sプロモーションコード：さらに40%オフ＋Kohl'sキャッシュを獲得！{本日限り}",
     "when": "12/22(火)まで",
     "cond": "コード入力"
-   },
-   "date": "2026-12-22"
+   }
   },
   {
    "id": "0db38b2460d8",
@@ -2542,13 +2590,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kohls.comで可愛いリボン付きセーター＆カーディガンが14ドルから（通常価格35ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Kohls.comで可愛いリボン付きセーター＆カーディガンが14ドルから（通常価格35ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c842b1c102df",
@@ -2574,13 +2624,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ターゲットの3.50ドルのクリスマスマグカップは、直前でも間に合う素晴らしいギフトです！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ターゲットの3.50ドルのクリスマスマグカップは、直前でも間に合う素晴らしいギフトです！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2f90eedb1192",
@@ -2606,13 +2658,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "コカ・コーラがお好きですか？Kohl'sでは、コカ・コーラのロゴ入りスウェットシャツやTシャツが12ドルから揃っています！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "コカ・コーラがお好きですか？Kohl'sでは、コカ・コーラのロゴ入りスウェットシャツやTシャツが12ドルから揃っています！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ff07aa81d54e",
@@ -2638,13 +2692,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "NutriBullet 1200ワットブレンダーコンボが送料込みでわずか$59.99 + $10のKohl’sキャッシュ！（通常価格$150）！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "NutriBullet 1200ワットブレンダーコンボが送料込みでわずか$59.99 + $10のKohl’sキャッシュ！（通常価格$150）！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "7117efd27aaf",
@@ -2668,13 +2724,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Nalaキャットフードの「愛の缶詰」3缶がキャッシュバックで無料に",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "Nalaキャットフードの「愛の缶詰」3缶がキャッシュバックで無料に",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5c957d4ac31c",
@@ -2700,13 +2758,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ビリー・アイリッシュの香水がAmazonでわずか$28（通常価格$62）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ビリー・アイリッシュの香水がAmazonでわずか$28（通常価格$62）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "12b2b4ce794d"
   },
   {
@@ -2733,13 +2793,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kohl'sでBearpawのスローブランケットがなんと14.99ドル（通常価格40ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Kohl'sでBearpawのスローブランケットがなんと14.99ドル（通常価格40ドル）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "34a23fb272ec"
   },
   {
@@ -2766,13 +2828,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ヴァセリン プロビタミンB3 セラムバーストローションがAmazonで送料込みわずか$1.79（通常価格$7）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ヴァセリン プロビタミンB3 セラムバーストローションがAmazonで送料込みわずか$1.79（通常価格$7）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "6119aa7a9420"
   },
   {
@@ -2835,13 +2899,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Hearth & Hand バレンタインデー グラスタンブラーがTarget.comでたったの$11.99",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "Hearth & Hand バレンタインデー グラスタンブラーがTarget.comでたったの$11.99",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "8dfdd6fe8355",
@@ -2867,13 +2933,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "MOXIEダブルロールペーパータオル12ロール入りが、Lowes.comで送料込みわずか$16.50",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "MOXIEダブルロールペーパータオル12ロール入りが、Lowes.comで送料込みわずか$16.50",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2c41cc66063d",
@@ -2899,13 +2967,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Lowe's：100ドル以上のeギフトカードを購入すると、20%のボーナスカードを進呈（最大40ドルのボーナス）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Lowe's：100ドル以上のeギフトカードを購入すると、20%のボーナスカードを進呈（最大40ドルのボーナス）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "753d1a8ad0b3",
@@ -2931,13 +3001,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonでこの防犯カメラ4台パックが200ドル以上割引（ご自宅の安全を守りましょう！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonでこの防犯カメラ4台パックが200ドル以上割引（ご自宅の安全を守りましょう！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "62c9636b6269",
@@ -2963,13 +3035,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ロウズのゴールドグリッターミニバケツが送料込みでわずか$4.98",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "ロウズのゴールドグリッターミニバケツが送料込みでわずか$4.98",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "12b2b4ce794d",
@@ -2995,13 +3069,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ビリー・アイリッシュの香水がAmazonでたったの$28（通常価格$62）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ビリー・アイリッシュの香水がAmazonでたったの$28（通常価格$62）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "af44bc26851b",
@@ -3027,13 +3103,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ミニマグネット式お絵かきボード6枚セットがAmazonで9.99ドル | お手頃価格で簡単に用意できるクリスマスプレゼント",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ミニマグネット式お絵かきボード6枚セットがAmazonで9.99ドル | お手頃価格で簡単に用意できるクリスマスプレゼント",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "06d082ab265d",
@@ -3059,13 +3137,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "スターバックスのレッドカップデーを逃しましたか？この5個セットを送料込みでわずか$11.99でゲット！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Starbucks",
-    "item": "",
+    "item": "スターバックスのレッドカップデーを逃しましたか？この5個セットを送料込みでわずか$11.99でゲット！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "15a49d6b348f",
@@ -3091,13 +3171,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Dollar Generalのペニーリスト：毎週更新＋ペニーショッピングガイド⭐",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Dollar General",
-    "item": "",
+    "item": "Dollar Generalのペニーリスト：毎週更新＋ペニーショッピングガイド⭐",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "85111968575f",
@@ -6832,8 +6914,7 @@
     "item": "Amazonプライム：スタンダードAudibleが月額0.99ドルで4か月間＋Audibleクレジット20ドル分のボーナス（2027年1月3日まで）",
     "when": "1/3(日)まで",
     "cond": ""
-   },
-   "dup": "62ff2a69207f"
+   }
   },
   {
    "id": "1267368dba14",
@@ -14238,45 +14319,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "13f0f22198f9",
-   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
-   "link": "https://hip2save.com/deals/michaels-kids-classes/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-18T14:20Z",
-   "firstSeen": "2026-12-23T02:25Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": null
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "クッキーデコレーション体験",
-    "when": "2026-12-19",
-    "cond": "予約不要",
-    "what": "無料体験",
-    "where": "Michaels"
-   },
-   "ja": "クッキーデコレーション体験",
-   "jaVia": "gemini",
-   "date": null
   },
   {
    "id": "9d171173cbba",
