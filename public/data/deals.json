@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22T22:00Z",
- "count": 1266,
+ "updated": "2026-12-23T02:25Z",
+ "count": 1275,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 27
+   "added": 5
   },
   "h2s-free": {
    "read": 100,
-   "added": 24
+   "added": 25
   },
   "doc": {
    "read": 15,
@@ -20,11 +20,11 @@
   },
   "msm": {
    "read": 75,
-   "added": 17
+   "added": 2
   },
   "tfg": {
    "read": 40,
-   "added": 15
+   "added": 6
   },
   "mws": {
    "read": 20,
@@ -55,15 +55,683 @@
    "added": 0
   },
   "ja": {
-   "gemini": 25,
+   "gemini": 23,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 3,
+   "geminiToday": 4,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "6fc45998ef1d",
+   "title": "Curology Prescription Skincare Set Just $14.95 Shipped + Get Two FREE Gifts!",
+   "link": "https://thefreebieguy.com/curology-freebie/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-23T01:31Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Curology-Skincare-840x630.png",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Curology",
+    "item": "スキンケアセット $14.95 + ギフト2個",
+    "when": "2026-12-22",
+    "cond": "送料無料",
+    "what": "スキンケアセット",
+    "where": "Curology"
+   },
+   "ja": "スキンケアセット $14.95 + ギフト2個",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
+   "id": "725cb09f1378",
+   "title": "$1 Stocking Stuffers at Walmart | Most Can Be Delivered in Under an Hour",
+   "link": "https://thefreebieguy.com/1-stocking-stuffers-at-walmart/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-23T01:30Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/walmart-stocking-stuffers-1-840x630.png",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ウォルマートでクリスマスソックスに入れるプレゼントが1ドル | ほとんどの商品は1時間以内に配達されます",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walmart",
+    "item": "ウォルマートでクリスマスソックスに入れるプレゼントが1ドル | ほとんどの商品は1時間以内に配達されます",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "efda33b24327",
+   "title": "Metal Kitchen Shears 3-Pack Only $9.99 for Amazon Prime Members",
+   "link": "https://hip2save.com/deals/metal-kitchen-shears/",
+   "source": "Hip2Save",
+   "posted": "2026-12-23T01:00Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/08/kitchen-shears.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "金属製キッチン用はさみ3本セットが、Amazonプライム会員ならわずか9.99ドル",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "金属製キッチン用はさみ3本セットが、Amazonプライム会員ならわずか9.99ドル",
+    "when": "",
+    "cond": "会員限定"
+   },
+   "date": null
+  },
+  {
+   "id": "d9b60b475521",
+   "title": "Cinnamon Dental Floss Just 95¢ Shipped on Amazon",
+   "link": "https://hip2save.com/deals/gurunanda-dental-floss/",
+   "source": "Hip2Save",
+   "posted": "2026-12-23T00:40Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/12/guru-nanda-cinnamon-dental-floss.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "シナモンデンタルフロスがAmazonで送料込みでわずか95セント",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "シナモンデンタルフロスがAmazonで送料込みでわずか95セント",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "de5945308b9f",
+   "title": "277-Piece First-Aid Kit Only $8.99 on Amazon (Reg. $20)",
+   "link": "https://hip2save.com/deals/first-aid-kit/",
+   "source": "Hip2Save",
+   "posted": "2026-12-23T00:00Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/03/first-aid-kit-1.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 55,
+   "price": 8.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "277点セットの応急処置キットがAmazonでたったの$8.99（通常価格$20）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "277点セットの応急処置キットがAmazonでたったの$8.99（通常価格$20）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "b556366ca366",
+   "title": "The Ultimate Guide to Freebies You Can Score Right Now!",
+   "link": "https://thefreebieguy.com/ultimate-freebies-guide/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-22T23:55Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Kendall-holding-a-big-box-of-FREE-Stuff-840x630.png",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null,
+    "roundup": true
+   },
+   "sum": {
+    "item": "無料特典ガイド",
+    "when": "2026-12-22",
+    "what": "無料ガイド",
+    "where": "オンライン"
+   },
+   "ja": "無料特典ガイド",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
+   "id": "58b12e46b401",
+   "title": "Music Play at St. Andrew's Episcopal Church",
+   "link": "https://www.destinationbryan.com/events/music-play-st-andrews-church/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-22T23:32Z",
+   "firstSeen": "2026-12-22T23:32Z",
+   "expires": "2026-12-25",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-25",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Family-Friendly"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "St. Andrew's Episcopal Church",
+    "item": "歌・リズム・スカーフ遊びの親子音楽クラス(毎週金曜)",
+    "when": "12/25(金) 9:30",
+    "cond": "無料・0〜5歳・初回要予約・祝日は要確認",
+    "what": "乳幼児の音楽遊び",
+    "where": "St. Andrew's教会"
+   },
+   "ja": "歌・リズム・スカーフ遊びの親子音楽クラス(毎週金曜)",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ",
+    "子供向け"
+   ],
+   "family": true,
+   "date": "2026-12-25",
+   "freebie": null
+  },
+  {
+   "id": "74f8cf90347a",
+   "title": "The Farmers' Market in Brazos County",
+   "link": "https://www.destinationbryan.com/events/the-farmers-market-in-brazos-county/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-22T23:32Z",
+   "firstSeen": "2026-12-22T23:32Z",
+   "expires": "2026-12-26",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-26",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Midtown Park",
+    "item": "地元農家が集まるファーマーズマーケット(毎週土曜)",
+    "when": "12/26(土) 8〜12時",
+    "cond": "入場無料",
+    "what": "農産物の朝市",
+    "where": "Midtown Park"
+   },
+   "ja": "地元農家が集まるファーマーズマーケット(毎週土曜)",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-26",
+   "freebie": null
+  },
+  {
+   "id": "32d4aceeb0f9",
+   "title": "Community Yoga at Lake Walk",
+   "link": "https://www.destinationbryan.com/events/yoga-at-lake-walk/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-22T23:32Z",
+   "firstSeen": "2026-12-22T23:32Z",
+   "expires": "2026-12-26",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-26",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Lake Walk",
+    "item": "芝生の上で行う初心者歓迎の無料ヨガ(毎週土曜)",
+    "when": "12/26(土) 8〜9時",
+    "cond": "無料・マット持参・約7℃未満は中止",
+    "what": "屋外ヨガ",
+    "where": "Lake Walk"
+   },
+   "ja": "芝生の上で行う初心者歓迎の無料ヨガ(毎週土曜)",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "スポーツ"
+   ],
+   "family": true,
+   "date": "2026-12-26",
+   "freebie": null
+  },
+  {
+   "id": "fadc4d000f54",
+   "title": "Rountree Market at Midtown Park",
+   "link": "https://www.destinationbryan.com/events/sunday-market-at-rountree/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-22T23:32Z",
+   "firstSeen": "2026-12-22T23:32Z",
+   "expires": "2026-12-27",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-27",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Rountree Market",
+    "item": "農産物・手作り雑貨・フードトラックの日曜マーケット",
+    "when": "12/27(日) 12〜16時",
+    "cond": "入場無料",
+    "what": "日曜マーケット",
+    "where": "Midtown Park横"
+   },
+   "ja": "農産物・手作り雑貨・フードトラックの日曜マーケット",
+   "jaVia": "claude-ev",
+   "outing": [
+    "公園・屋外",
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2026-12-27",
+   "freebie": null
+  },
+  {
+   "id": "add101be409d",
+   "title": "Roll Into 2027 at Happy Feet Skating Rink",
+   "link": "https://www.destinationbryan.com/events/new-years-eve-party-on-wheels-at-happy-feet-skating-rink/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-22T23:32Z",
+   "firstSeen": "2026-12-22T23:32Z",
+   "expires": "2026-12-31",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2026-12-31",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "Family-Friendly"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Happy Feet Skating Rink",
+    "item": "家族で滑る年越しローラースケート。21時と0時に乾杯",
+    "when": "12/31(木) 18時〜翌2時",
+    "cond": "$15・4〜12歳$7・靴レンタル$5",
+    "what": "年越しスケート",
+    "where": "Happy Feet"
+   },
+   "ja": "家族で滑る年越しローラースケート。21時と0時に乾杯",
+   "jaVia": "claude-ev",
+   "outing": [
+    "子供向け"
+   ],
+   "family": true,
+   "date": "2026-12-31",
+   "freebie": null
+  },
+  {
+   "id": "77d52499ef1f",
+   "title": "LAURA GELLER The Delectables 14-Well Baked Eyeshadow Palette Only $14.xx on Amazon (Reg. $56)",
+   "link": "https://thefreebieguy.com/laura-geller-the-delectables-eyeshadow-palette/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-22T23:20Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/LAURA-GELLER-The-Delectables-Eyeshadow-Palette-840x630.jpg",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 75,
+   "price": 14.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ローラ・ゲラー The Delectables 14色 ベイクドアイシャドウパレットがAmazonでたったの$14.xx（通常価格$56）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "ローラ・ゲラー The Delectables 14色 ベイクドアイシャドウパレットがAmazonでたったの$14.xx（通常価格$56）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "c0238684ce12",
+   "title": "Up to 50% Off Toys at Target | LEGO, NERF, Hatchimals & More",
+   "link": "https://hip2save.com/deals/target-toys/",
+   "source": "Hip2Save",
+   "posted": "2026-12-22T23:10Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Lego-Christmas-Stocking-Box-Feature-Image.jpeg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Target"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 50,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ターゲットのおもちゃが最大50%オフ | LEGO、NERF、Hatchimalsなど",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Target",
+    "item": "ターゲットのおもちゃが最大50%オフ | LEGO、NERF、Hatchimalsなど",
+    "when": "",
+    "cond": ""
+   },
+   "dup": "fefb177bafdb",
+   "date": null
+  },
+  {
+   "id": "f64f3e9a517e",
+   "title": "Scrubbing Bubbles Drop-Ins 5-Pack Only $3.68 Shipped on Amazon",
+   "link": "https://hip2save.com/deals/scrubbing-bubbles-drop-ins/",
+   "source": "Hip2Save",
+   "posted": "2026-12-22T22:50Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2024/11/Scrubbing-Bubbles-Drop-Ins.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "スクラビングバブルズ ドロップイン 5個パックがAmazonで送料込みわずか$3.68",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "スクラビングバブルズ ドロップイン 5個パックがAmazonで送料込みわずか$3.68",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "3fd77f4afc33",
+   "title": "Free Movie Tickets to See “Artificial” at Atom Theaters",
+   "link": "https://thefreebieguy.com/free-atom-movie-tickets/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-22T22:35Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Free-Artificial-Movie-Tickets-thefreebieguy-840x630.png",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Atom Theaters",
+    "item": "映画「Artificial」鑑賞チケット",
+    "when": "2026-12-22",
+    "what": "無料映画チケット",
+    "where": "Atom Theaters"
+   },
+   "ja": "映画「Artificial」鑑賞チケット",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
+   "id": "539196c7bf7c",
+   "title": "Amazon: $100 Visa Physical Card For $100",
+   "link": "https://www.doctorofcredit.com/amazon-100-visa-egiftcard-physical-card-for-100-limit-1/",
+   "source": "Doctor of Credit",
+   "posted": "2026-12-22T22:23Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": null,
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Amazon：100ドル分のVisa実物カードが100ドル",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Amazon：100ドル分のVisa実物カードが100ドル",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "d7457a41df6b",
+   "title": "Chipotle: Purchase $50 Giftcard, Get $10 Promotional Code",
+   "link": "https://www.doctorofcredit.com/chipotle-purchase-50-giftcard-get-10-promotional-code/",
+   "source": "Doctor of Credit",
+   "posted": "2026-12-22T22:08Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": null,
+   "hot": false,
+   "stores": [
+    "Chipotle"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "coupon",
+    "gc"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "gift": {
+    "grocery": false
+   },
+   "ja": "Chipotle：50ドルのギフトカードを購入すると、10ドルのプロモーションコードがもらえます",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Chipotle",
+    "item": "Chipotle：50ドルのギフトカードを購入すると、10ドルのプロモーションコードがもらえます",
+    "when": "",
+    "cond": "コード入力"
+   },
+   "date": null
+  },
+  {
+   "id": "5cb053e0f1e3",
+   "title": "Burt’s Bees Party Pack Lip Balm Set Only $6.xx on Amazon (Reg. $12)",
+   "link": "https://thefreebieguy.com/burts-bees-gift-set/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-22T22:00Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/burts-bees-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 50,
+   "price": 6.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Burt's Bees パーティーパック リップバームセットがAmazonでたったの$6.xx（通常価格$12）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Burt's Bees パーティーパック リップバームセットがAmazonでたったの$6.xx（通常価格$12）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "04f68b5dc208",
    "title": "Sonic Deals | BOGO Entrées through December 27th!",
@@ -216,6 +884,40 @@
    "date": null
   },
   {
+   "id": "54e8f9a26b26",
+   "title": "Women’s Embellished Beanie and Gloves/Mittens Sets just $10!",
+   "link": "https://moneysavingmom.com/womens-beanie-and-glove-sets-at-walmart/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-22T21:44Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Free-Assembly-Womens-Embellished-Beanie-Hat-and-Gloves-Set.jpg",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "レディースの装飾付きビーニーと手袋／ミトンセットがたったの$10！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walmart",
+    "item": "レディースの装飾付きビーニーと手袋／ミトンセットがたったの$10！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "53a32a2dfc18",
    "title": "Amazon Grocery Onion Soup & Dip Seasoning Mix only $0.46 each, shipped!",
    "link": "https://moneysavingmom.com/amazon-grocery-onion-soup-dip-seasoning-mix-deal/",
@@ -247,8 +949,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "fc027b6543bd",
-   "date": null
+   "date": null,
+   "dup": "fc027b6543bd"
   },
   {
    "id": "7d69ff5e985b",
@@ -967,8 +1669,8 @@
     "when": "",
     "cond": "子ども向け"
    },
-   "dup": "5035dbcdbfb4",
-   "date": null
+   "date": null,
+   "dup": "5035dbcdbfb4"
   },
   {
    "id": "fd6f606dd772",
@@ -1038,7 +1740,6 @@
     "when": "",
     "cond": ""
    },
-   "dup": "563e7ab06a4f",
    "date": null
   },
   {
@@ -1065,14 +1766,16 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-31",
+   "ja": "12月31日、Cracker Barrelでパンケーキ食べ放題が5ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Cracker Barrel",
-    "item": "",
+    "item": "12月31日、Cracker Barrelでパンケーキ食べ放題が5ドル",
     "when": "12/31(木)まで",
     "cond": ""
    },
-   "dup": "121c25d13555",
-   "date": "2026-12-31"
+   "dup": "121c25d13555"
   },
   {
    "id": "ae3cf2815b0c",
@@ -1098,13 +1801,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "コストコ、関税還付によりステーキ、トイレットペーパーなどの価格を引き下げ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Costco",
-    "item": "",
+    "item": "コストコ、関税還付によりステーキ、トイレットペーパーなどの価格を引き下げ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "abe894ddb6df",
@@ -1130,13 +1835,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Google NestサーモスタットがAmazonでわずか75.xxドル（通常価格130ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Google NestサーモスタットがAmazonでわずか75.xxドル（通常価格130ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6a9ef8d2b883",
@@ -1162,14 +1869,16 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Lite-Brite Colorpop エルフ・オン・ザ・シェルフがAmazonでたったの$8.94（通常価格$25）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Lite-Brite Colorpop エルフ・オン・ザ・シェルフがAmazonでたったの$8.94（通常価格$25）",
     "when": "",
     "cond": ""
    },
-   "dup": "9e167d10e8f1",
-   "date": null
+   "dup": "9e167d10e8f1"
   },
   {
    "id": "5f57cfd75a03",
@@ -1197,13 +1906,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*すごい* プライム会員ならスターバックスのカップ＆タンブラーが15.99ドルから送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Starbucks・Amazon",
-    "item": "",
+    "item": "*すごい* プライム会員ならスターバックスのカップ＆タンブラーが15.99ドルから送料無料",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "0d4c36029c9e",
@@ -1229,13 +1940,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonでたったの$6.99の癒やし系マスコット「Squishy Nugget」",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonでたったの$6.99の癒やし系マスコット「Squishy Nugget」",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4e35cef98f53",
@@ -1261,13 +1974,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Elemisスキンケア製品が最大45%オフ＋プライム会員は送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Elemisスキンケア製品が最大45%オフ＋プライム会員は送料無料",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "c874b7333094",
@@ -1293,13 +2008,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ビューティー製品が最大50%オフ＋プライム会員は送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ビューティー製品が最大50%オフ＋プライム会員は送料無料",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "a3977bcabbc2",
@@ -1362,13 +2079,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "モノポリー・ディール：NFLエディションのカードゲームがAmazonでたったの3ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "モノポリー・ディール：NFLエディションのカードゲームがAmazonでたったの3ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9d577ca11315",
@@ -1429,13 +2148,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "NYXバターグロスがAmazonで送料込みわずか$2.84（通常価格$6）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "NYXバターグロスがAmazonで送料込みわずか$2.84（通常価格$6）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "34a23fb272ec",
@@ -1461,13 +2182,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2026-12-22",
+   "ja": "*大人気* Bearpawのスローブランケットがたったの$14.99（通常価格$40！）{本日限り}",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "*大人気* Bearpawのスローブランケットがたったの$14.99（通常価格$40！）{本日限り}",
     "when": "12/22(火)まで",
     "cond": ""
-   },
-   "date": "2026-12-22"
+   }
   },
   {
    "id": "4c5d9131e2c1",
@@ -1493,13 +2216,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "GO！ディズニー・ズーム・ライドオン、ズームカーのみがサムズクラブでわずか15.71ドル（通常価格35ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Sam's Club",
-    "item": "",
+    "item": "GO！ディズニー・ズーム・ライドオン、ズームカーのみがサムズクラブでわずか15.71ドル（通常価格35ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "cbc442157011",
@@ -1525,13 +2250,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Caddiseのスキンケア用ホイップビーフタローがAmazonでわずか$ $xx",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Caddiseのスキンケア用ホイップビーフタローがAmazonでわずか$ $xx",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d45d3ff67502",
@@ -1557,13 +2284,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Jifピーナッツバターまとめ買いセール：6個セットが送料込みでわずか$8.02！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Jifピーナッツバターまとめ買いセール：6個セットが送料込みでわずか$8.02！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4351a2af6860",
@@ -1977,8 +2706,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "12b2b4ce794d",
-   "date": null
+   "date": null,
+   "dup": "12b2b4ce794d"
   },
   {
    "id": "472113ac16aa",
@@ -2010,8 +2739,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "34a23fb272ec",
-   "date": null
+   "date": null,
+   "dup": "34a23fb272ec"
   },
   {
    "id": "563e7ab06a4f",
@@ -2043,7 +2772,8 @@
     "when": "",
     "cond": ""
    },
-   "date": null
+   "date": null,
+   "dup": "6119aa7a9420"
   },
   {
    "id": "d030780c269e",
@@ -3619,7 +4349,7 @@
    "source": "Hip2Save",
    "posted": "2026-12-22T12:19Z",
    "firstSeen": "2026-12-22T16:50Z",
-   "expires": "2026-12-23",
+   "expires": "2026-12-25",
    "thumb": "https://hip2save.com/wp-content/uploads/2026/08/Walgreens-8x10-Print.jpg?resize=306,182",
    "hot": true,
    "stores": [
@@ -3892,7 +4622,7 @@
     "what": "窓口・ゴミ収集",
     "where": "CS周辺の自治体"
    },
-   "date": "2026-12-23"
+   "date": null
   },
   {
    "id": "121c25d13555",
@@ -13508,6 +14238,45 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "13f0f22198f9",
+   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
+   "link": "https://hip2save.com/deals/michaels-kids-classes/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-18T14:20Z",
+   "firstSeen": "2026-12-23T02:25Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Michaels"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": null
+   },
+   "sum": {
+    "store": "Michaels",
+    "item": "クッキーデコレーション体験",
+    "when": "2026-12-19",
+    "cond": "予約不要",
+    "what": "無料体験",
+    "where": "Michaels"
+   },
+   "ja": "クッキーデコレーション体験",
+   "jaVia": "gemini",
+   "date": null
   },
   {
    "id": "9d171173cbba",
@@ -25572,45 +26341,6 @@
    }
   },
   {
-   "id": "baf04dd88162",
-   "title": "Birthday Freebies 2026: 197 Places for Free Food, Gifts & Deals",
-   "link": "https://thefreebieguy.com/birthday-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-14T23:29Z",
-   "firstSeen": "2026-12-15T12:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Birthday-Freebies-2026-Free-food-gifts-and-discounts-from-The-Freebie-Guy-840x630.png",
-   "hot": true,
-   "stores": [
-    "レストラン全般"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "",
-    "item": "誕生日特典197か所まとめ",
-    "when": "",
-    "cond": "誕生日",
-    "what": "誕生日特典",
-    "where": "197店"
-   },
-   "date": null,
-   "ja": "誕生日特典197か所まとめ",
-   "jaVia": "claude"
-  },
-  {
    "id": "d494deb26359",
    "title": "Flat Hair Clips 10-Pack Just $5.99 on Amazon",
    "link": "https://hip2save.com/deals/claw-clips/",
@@ -28599,8 +29329,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "1ff737e36c40"
+   "date": null
   },
   {
    "id": "1eb48561b3aa",
@@ -34049,8 +34778,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "0848de9a5315"
+   "date": null
   },
   {
    "id": "c6a2f2563996",
@@ -42868,184 +43596,6 @@
    "date": null
   },
   {
-   "id": "a44df07ec6e1",
-   "title": "Up to 80% Off Fabletics Black Friday Sale + 2 for $24 Leggings!",
-   "link": "https://hip2save.com/deals/fabletics-black-friday/",
-   "source": "Hip2Save",
-   "posted": "2026-12-08T01:40Z",
-   "firstSeen": "2026-12-08T13:17Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/fabletics-jacket.jpg?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 80,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Fableticsのセールで最大80%オフ、レギンス2枚$24",
-   "jaVia": "claude",
-   "sum": {
-    "store": "Fabletics",
-    "item": "Fableticsのセールで最大80%オフ、レギンス2枚$24",
-    "when": "",
-    "cond": "オンライン",
-    "what": "最大80%オフ",
-    "where": "Fabletics"
-   },
-   "date": null
-  },
-  {
-   "id": "62ff2a69207f",
-   "title": "Audible Just 99¢/Month for 3 Months + $20 Bonus Credit",
-   "link": "https://thefreebieguy.com/amazon-audible-deal/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-08T01:31Z",
-   "firstSeen": "2026-12-08T02:05Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Audible-Free-Trial-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Audibleが3か月間月額わずか99セント＋20ドルのボーナスクレジット",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Audibleが3か月間月額わずか99セント＋20ドルのボーナスクレジット",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "a2ea9695115a",
-   "title": "Walmart TV Sale w/ Prices from $68 Shipped!",
-   "link": "https://thefreebieguy.com/walmart-tv-sale/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-08T01:30Z",
-   "firstSeen": "2026-12-08T02:05Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/walmart-tv-clearance-840x630.png",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ウォルマートのテレビセール、送料込み68ドルから！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ウォルマートのテレビセール、送料込み68ドルから！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "7f3f254ae800",
-   "title": "Hot Gift Card Deals at Best Buy! $100 Instacart Gift Card for $85 + More",
-   "link": "https://hip2save.com/deals/best-buy-gift-card-promo/",
-   "source": "Hip2Save",
-   "posted": "2026-12-07T22:20Z",
-   "firstSeen": "2026-12-08T02:05Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/instacart-giftcard.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Best Buy",
-    "Instacart"
-   ],
-   "cats": [
-    "home",
-    "food",
-    "online"
-   ],
-   "types": [
-    "gc"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "gift": {
-    "grocery": false
-   },
-   "ja": "Instacart $100分のギフトカードが$85ほか",
-   "jaVia": "claude",
-   "sum": {
-    "store": "Best Buy",
-    "item": "Instacart $100分のギフトカードが$85ほか",
-    "when": "",
-    "cond": "",
-    "what": "$100を$85",
-    "where": "Best Buy"
-   },
-   "date": null
-  },
-  {
-   "id": "7faaee6f6bee",
-   "title": "Handheld Clothes Steamer Just $9.99 on Amazon (Reg. $23)",
-   "link": "https://hip2save.com/deals/amazon-clothes-steamer/",
-   "source": "Hip2Save",
-   "posted": "2026-12-07T22:10Z",
-   "firstSeen": "2026-12-08T02:05Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/04/HiLife-Handheld-Clothes-Steamer.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 57,
-   "price": 9.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ハンディ衣類スチーマーがAmazonでたったの$9.99（通常価格$23）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ハンディ衣類スチーマーがAmazonでたったの$9.99（通常価格$23）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
    "id": "633f472600fc",
    "title": "Free Claw Machine Bank Workshop Event at Home Depot on January 2nd | Register Now",
    "link": "https://thefreebieguy.com/free-home-depot-kids-workshop/",
@@ -43241,219 +43791,10 @@
    "outing": [
     "エンタメ"
    ],
-   "date": "2026-12-18",
+   "date": "2026-05-16",
    "freebie": null,
    "region": "College Station",
    "family": true
-  },
-  {
-   "id": "58b12e46b401",
-   "title": "Music Play at St. Andrew's Episcopal Church",
-   "link": "https://www.destinationbryan.com/events/music-play-st-andrews-church/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-22T23:32Z",
-   "firstSeen": "2026-12-22T23:32Z",
-   "expires": "2026-12-25",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-25",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Family-Friendly"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "St. Andrew's Episcopal Church",
-    "item": "歌・リズム・スカーフ遊びの親子音楽クラス(毎週金曜)",
-    "when": "12/25(金) 9:30",
-    "cond": "無料・0〜5歳・初回要予約・祝日は要確認",
-    "what": "乳幼児の音楽遊び",
-    "where": "St. Andrew's教会"
-   },
-   "ja": "歌・リズム・スカーフ遊びの親子音楽クラス(毎週金曜)",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ",
-    "子供向け"
-   ],
-   "family": true,
-   "date": "2026-12-25"
-  },
-  {
-   "id": "74f8cf90347a",
-   "title": "The Farmers' Market in Brazos County",
-   "link": "https://www.destinationbryan.com/events/the-farmers-market-in-brazos-county/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-22T23:32Z",
-   "firstSeen": "2026-12-22T23:32Z",
-   "expires": "2026-12-26",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-26",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Midtown Park",
-    "item": "地元農家が集まるファーマーズマーケット(毎週土曜)",
-    "when": "12/26(土) 8〜12時",
-    "cond": "入場無料",
-    "what": "農産物の朝市",
-    "where": "Midtown Park"
-   },
-   "ja": "地元農家が集まるファーマーズマーケット(毎週土曜)",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-26"
-  },
-  {
-   "id": "32d4aceeb0f9",
-   "title": "Community Yoga at Lake Walk",
-   "link": "https://www.destinationbryan.com/events/yoga-at-lake-walk/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-22T23:32Z",
-   "firstSeen": "2026-12-22T23:32Z",
-   "expires": "2026-12-26",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-26",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Lake Walk",
-    "item": "芝生の上で行う初心者歓迎の無料ヨガ(毎週土曜)",
-    "when": "12/26(土) 8〜9時",
-    "cond": "無料・マット持参・約7℃未満は中止",
-    "what": "屋外ヨガ",
-    "where": "Lake Walk"
-   },
-   "ja": "芝生の上で行う初心者歓迎の無料ヨガ(毎週土曜)",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "スポーツ"
-   ],
-   "family": true,
-   "date": "2026-12-26"
-  },
-  {
-   "id": "fadc4d000f54",
-   "title": "Rountree Market at Midtown Park",
-   "link": "https://www.destinationbryan.com/events/sunday-market-at-rountree/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-22T23:32Z",
-   "firstSeen": "2026-12-22T23:32Z",
-   "expires": "2026-12-27",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-27",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Rountree Market",
-    "item": "農産物・手作り雑貨・フードトラックの日曜マーケット",
-    "when": "12/27(日) 12〜16時",
-    "cond": "入場無料",
-    "what": "日曜マーケット",
-    "where": "Midtown Park横"
-   },
-   "ja": "農産物・手作り雑貨・フードトラックの日曜マーケット",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-27"
-  },
-  {
-   "id": "add101be409d",
-   "title": "Roll Into 2027 at Happy Feet Skating Rink",
-   "link": "https://www.destinationbryan.com/events/new-years-eve-party-on-wheels-at-happy-feet-skating-rink/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-22T23:32Z",
-   "firstSeen": "2026-12-22T23:32Z",
-   "expires": "2026-12-31",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-31",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Family-Friendly"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Happy Feet Skating Rink",
-    "item": "家族で滑る年越しローラースケート。21時と0時に乾杯",
-    "when": "12/31(木) 18時〜翌2時",
-    "cond": "$15・4〜12歳$7・靴レンタル$5",
-    "what": "年越しスケート",
-    "where": "Happy Feet"
-   },
-   "ja": "家族で滑る年越しローラースケート。21時と0時に乾杯",
-   "jaVia": "claude-ev",
-   "outing": [
-    "子供向け"
-   ],
-   "family": true,
-   "date": "2026-12-31"
   }
  ]
 }
