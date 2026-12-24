@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-24T02:56Z",
- "count": 1266,
+ "updated": "2026-12-24T03:19Z",
+ "count": 1265,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 3
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
-   "added": 20
+   "added": 19
   },
   "doc": {
    "read": 15,
    "added": 0
   },
   "ffp": {
-   "read": 20,
-   "added": 3
+   "read": 0,
+   "added": 0
   },
   "msm": {
    "read": 75,
-   "added": 1
+   "added": 0
   },
   "tfg": {
    "read": 40,
-   "added": 8
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 1
+   "added": 0
   },
   "cstx": {
    "read": 5,
@@ -55,15 +55,17 @@
    "added": 0
   },
   "ja": {
-   "gemini": 20,
-   "geminiEvent": 1,
+   "gemini": 15,
+   "geminiEvent": 0,
    "mymemory": 0,
-   "geminiToday": 5,
+   "geminiToday": 6,
    "model": "gemini-flash-latest",
    "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
- "errors": [],
+ "errors": [
+  "Fast Food Post: https://www.fastfoodpost.com/feed/: HTTP Error 403: Forbidden"
+ ],
  "items": [
   {
    "id": "523239b677e7",
@@ -233,7 +235,7 @@
    "source": "WTAW(カレッジステーション)",
    "posted": "2026-12-24T00:39Z",
    "firstSeen": "2026-12-24T02:56Z",
-   "expires": null,
+   "expires": "2026-12-23",
    "thumb": "https://wtaw.com/wp-content/uploads/2026/08/KenPaxtonLogo-300x169.jpg",
    "noAlert": true,
    "region": "College Station",
@@ -260,7 +262,7 @@
    },
    "ja": "Roblox社と和解し子供の安全改革を実施",
    "jaVia": "gemini-ev",
-   "date": null
+   "date": "2026-12-23"
   },
   {
    "id": "3d2153bea910",
@@ -292,8 +294,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "da580f8e6aff",
-   "date": null
+   "date": null,
+   "dup": "da580f8e6aff"
   },
   {
    "id": "55ce9b4adc91",
@@ -17563,45 +17565,6 @@
    }
   },
   {
-   "id": "13f0f22198f9",
-   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
-   "link": "https://hip2save.com/deals/michaels-kids-classes/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-18T14:20Z",
-   "firstSeen": "2026-12-24T02:56Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": null
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "クッキーデコレーションイベント無料",
-    "when": "2026-12-19",
-    "cond": "予約不要",
-    "what": "クッキー体験",
-    "where": "Michaels"
-   },
-   "ja": "クッキーデコレーションイベント無料",
-   "jaVia": "gemini",
-   "date": null
-  },
-  {
    "id": "9d171173cbba",
    "title": "As Fairy Women’s Unlined Lace Full Coverage Underwire Minimizer Bra Only $9.xx on Amazon (Reg $27)",
    "link": "https://thefreebieguy.com/as-fairy-minimizer-bra/",
@@ -22003,8 +21966,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "34d9f1a1e5b4"
+   "date": null
   },
   {
    "id": "0540f4e9bec0",
@@ -31680,7 +31642,7 @@
     "cond": ""
    },
    "date": null,
-   "dup": "34d9f1a1e5b4"
+   "dup": "a4daabafc846"
   },
   {
    "id": "4616d0ea45ed",
@@ -42941,8 +42903,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "34d9f1a1e5b4"
+   "date": null
   },
   {
    "id": "349c763f35ae",
