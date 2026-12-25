@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-25T13:53Z",
- "count": 1181,
+ "updated": "2026-12-25T19:52Z",
+ "count": 1120,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 7
+   "added": 4
   },
   "h2s-free": {
    "read": 100,
-   "added": 20
+   "added": 18
   },
   "doc": {
    "read": 15,
@@ -24,7 +24,7 @@
   },
   "tfg": {
    "read": 40,
-   "added": 2
+   "added": 3
   },
   "mws": {
    "read": 20,
@@ -55,10 +55,10 @@
    "added": 0
   },
   "ja": {
-   "gemini": 17,
-   "geminiEvent": 0,
+   "gemini": 15,
+   "geminiEvent": 1,
    "mymemory": 25,
-   "geminiToday": 4,
+   "geminiToday": 6,
    "model": "gemini-flash-latest"
   }
  },
@@ -1165,45 +1165,6 @@
    "date": null
   },
   {
-   "id": "fb50d9860ee3",
-   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
-   "link": "https://hip2save.com/deals/sams-club-bakery/",
-   "source": "Hip2Save",
-   "posted": "2026-12-24T15:25Z",
-   "firstSeen": "2026-12-25T13:53Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Sam's Club"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Sam's Club",
-    "item": "ホリデークッキー",
-    "when": "〜12/24(木)",
-    "cond": "来店中",
-    "what": "無料クッキー",
-    "where": "Sam's Club"
-   },
-   "ja": "ホリデークッキー",
-   "jaVia": "gemini",
-   "date": "2026-12-24"
-  },
-  {
    "id": "d9a865db3b78",
    "title": "Free 2027 Delallo Recipe Calendar",
    "link": "https://thefreebieguy.com/free-yearly-delallo-recipe-calendar/",
@@ -1373,6 +1334,40 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "6e1216bc9a32",
+   "title": "Amazon Haul Holiday Sale – Items for 50¢ Each!",
+   "link": "https://thefreebieguy.com/amazon-haul/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-24T15:08Z",
+   "firstSeen": "2026-12-25T19:52Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/kendall-with-amazon-boxes-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Amazon Haulホリデーセール – 各商品が50セント！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Amazon Haulホリデーセール – 各商品が50セント！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "25e8c77ac46b",
@@ -1958,8 +1953,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "53a32a2dfc18",
-   "date": null
+   "date": null,
+   "dup": "53a32a2dfc18"
   },
   {
    "id": "f7e39c2a2e30",
@@ -3332,13 +3327,15 @@
    "eventNews": false,
    "freebie": null,
    "date": null,
-   "ja": "パクストン司法長官、Robloxとの7,500万ドルの和解を成立させ、大規模な児童安全改革を義務付けることで児童をオンライン搾取から保護",
-   "jaVia": "mymemory",
+   "ja": "Roblox社と和解金7,500万ドルの合意",
+   "jaVia": "gemini-ev",
    "sum": {
-    "store": "",
-    "item": "パクストン司法長官、Robloxとの7,500万ドルの和解を成立させ、大規模な児童安全改革を義務付けることで児童をオンライン搾取から保護",
-    "when": "",
-    "cond": ""
+    "store": "AUSTIN, TX",
+    "item": "Roblox社と和解金7,500万ドルの合意",
+    "when": "2026-12-23",
+    "cond": "子供の安全保護対策",
+    "what": "Roblox和解",
+    "where": "テキサス州"
    }
   },
   {
@@ -5300,13 +5297,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "洗濯機用クリーナー錠剤48個がAmazonでわずか$8.xx（通常価格$35）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "洗濯機用クリーナー錠剤48個がAmazonでわずか$8.xx（通常価格$35）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a9eea54cd676",
@@ -5370,13 +5369,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "MAREEレチノール配合アイブライトナースティックが送料込みでわずか$7.98（通常価格$20！）など！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "MAREEレチノール配合アイブライトナースティックが送料込みでわずか$7.98（通常価格$20！）など！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "80a6a94fff66",
@@ -6142,13 +6143,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*大人気* Bearpawのスローブランケットがたったの$14.99（通常価格$40！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "*大人気* Bearpawのスローブランケットがたったの$14.99（通常価格$40！）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "472113ac16aa"
   },
   {
@@ -6421,13 +6424,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*お得* Crock-Pot 4.5クォート手動スロークッカーがたったの$17.99！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target・Kohl's",
-    "item": "",
+    "item": "*お得* Crock-Pot 4.5クォート手動スロークッカーがたったの$17.99！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "8c24a938446f",
@@ -9065,13 +9070,15 @@
    "gift": {
     "grocery": false
    },
+   "date": null,
+   "ja": "ギフトカードの割引（{$50のOlive Gardenギフトカードがわずか$42、その他多数！】）＝お得なギフトのアイデア！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Olive Garden",
-    "item": "",
+    "item": "ギフトカードの割引（{$50のOlive Gardenギフトカードがわずか$42、その他多数！】）＝お得なギフトのアイデア！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "fa05318db39f",
@@ -9370,13 +9377,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ライトブライト・カラーポップ・エルフ・オン・ザ・シェルフがAmazonでわずか$8.xx（通常価格$25）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ライトブライト・カラーポップ・エルフ・オン・ザ・シェルフがAmazonでわずか$8.xx（通常価格$25）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "1bac74e04a7d",
@@ -9402,13 +9411,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Squirrel Brand スイートブラウンバター カシューナッツ、3.5オンス（約99g）の再封可能な袋入りが、送料込みでわずか2.40ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Squirrel Brand スイートブラウンバター カシューナッツ、3.5オンス（約99g）の再封可能な袋入りが、送料込みでわずか2.40ドル！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "5e713247814a"
   },
   {
@@ -9435,13 +9446,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "SharkスチームポケットモップがAmazonでたったの$79.xx（通常価格$150）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "SharkスチームポケットモップがAmazonでたったの$79.xx（通常価格$150）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "b15c61148bc6"
   },
   {
@@ -9468,13 +9481,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "バンブー製まな板3点セットがたったの$19.99（通常価格$40）！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "バンブー製まな板3点セットがたったの$19.99（通常価格$40）！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "f0a58457aeda"
   },
   {
@@ -9501,13 +9516,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "K-POPデーモンハンタースクイッシュトイがWalmart.comでたったの$4.97",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "K-POPデーモンハンタースクイッシュトイがWalmart.comでたったの$4.97",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5c2acdebc7e1",
@@ -9533,13 +9550,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Summer's Eve Blissful Escape デイリーリフレッシング オールオーバー フェミニン ボディウォッシュがAmazonでたったの$1.xx",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Summer's Eve Blissful Escape デイリーリフレッシング オールオーバー フェミニン ボディウォッシュがAmazonでたったの$1.xx",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "bde5d7dd28b5",
@@ -9565,13 +9584,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Scruff a Luvsユニコーンぬいぐるみ Amazonでわずか10.99ドル（通常価格20ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Scruff a Luvsユニコーンぬいぐるみ Amazonでわずか10.99ドル（通常価格20ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "992c8e367ec2",
@@ -9597,13 +9618,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ニュートロジーナ ハイドロブースト ハイドレーティング ハイドロゲルマスクがAmazonでたったの$1.xx",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ニュートロジーナ ハイドロブースト ハイドレーティング ハイドロゲルマスクがAmazonでたったの$1.xx",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "24fbd62f70f5",
@@ -9668,13 +9691,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Physician’s Choiceの消化酵素、60粒入りが送料込みでわずか$9.98！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Physician’s Choiceの消化酵素、60粒入りが送料込みでわずか$9.98！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a3677ccbd87d",
@@ -11223,13 +11248,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "今週のWalgreensのお買い得品（2ドル未満）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "今週のWalgreensのお買い得品（2ドル未満）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ffbac75b4c5b",
@@ -19391,45 +19418,6 @@
    }
   },
   {
-   "id": "13f0f22198f9",
-   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
-   "link": "https://hip2save.com/deals/michaels-kids-classes/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-18T14:20Z",
-   "firstSeen": "2026-12-25T13:53Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": null
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "クッキーデコ体験",
-    "when": "12/19(土)",
-    "cond": "予約不要",
-    "what": "無料イベント",
-    "where": "Michaels"
-   },
-   "ja": "クッキーデコ体験",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
-  },
-  {
    "id": "9d171173cbba",
    "title": "As Fairy Women’s Unlined Lace Full Coverage Underwire Minimizer Bra Only $9.xx on Amazon (Reg $27)",
    "link": "https://thefreebieguy.com/as-fairy-minimizer-bra/",
@@ -20905,41 +20893,6 @@
    }
   },
   {
-   "id": "be4826fbf454",
-   "title": "FREE Three-Month Trial of Amazon Music Unlimited! (Includes A Free Audiobook Each Month!)",
-   "link": "https://moneysavingmom.com/amazon-music-unlimited-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-17T19:24Z",
-   "firstSeen": "2026-12-17T22:49Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2024/10/Screenshot-2024-11-11-at-12.10.08 PM-630x630.jpg",
-   "hot": true,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Amazon Music Unlimitedの3か月無料トライアル！（毎月無料のオーディオブック1冊を含む！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazon Music Unlimitedの3か月無料トライアル！（毎月無料のオーディオブック1冊を含む！）",
-    "when": "",
-    "cond": ""
-   },
-   "dup": "3444edb9cc3c"
-  },
-  {
    "id": "610bd089a496",
    "title": "Anthro-Inspired Christmas Icon Glass Tumbler & Mug Sets Just $14.99 at Target",
    "link": "https://hip2save.com/deals/target-icon-glasses/",
@@ -21144,112 +21097,6 @@
    }
   },
   {
-   "id": "6b2ffa5c2f77",
-   "title": "Free Tree for People In Need with The Christmas Tree Project",
-   "link": "https://thefreebieguy.com/free-tree-for-people-in-need-with-the-christmas-tree-project/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-17T19:02Z",
-   "firstSeen": "2026-12-17T22:49Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/11/The-Christmas-Tree-Project-2026--840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "The Christmas Tree Project",
-    "item": "Christmas Tree Projectが困っている家庭にツリー無料",
-    "cond": "生活困窮者",
-    "what": "無料ツリー",
-    "where": "Christmas Tree"
-   },
-   "ja": "Christmas Tree Projectが困っている家庭にツリー無料",
-   "jaVia": "claude",
-   "date": null
-  },
-  {
-   "id": "b9b4840ec6c4",
-   "title": "The FREE Party Game That Had Our Entire Family Laughing (Even the Teenagers!)",
-   "link": "https://hip2save.com/tips/salad-bowl-game/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T19:00Z",
-   "firstSeen": "2026-12-17T22:49Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2022/12/Salad-Game-Santa-Claus-Clue-e1702923509220.jpg?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "item": "家族で遊べる道具いらずのパーティーゲーム紹介",
-    "what": "無料ゲーム",
-    "where": "オンライン"
-   },
-   "ja": "家族で遊べる道具いらずのパーティーゲーム紹介",
-   "jaVia": "claude",
-   "date": null
-  },
-  {
-   "id": "308ba842e308",
-   "title": "Every Kid Outdoors Passes Grant Students a Free Christmas Tree Permit!",
-   "link": "https://thefreebieguy.com/every-kid-outdoors-passes-grant-students-a-free-christmas-tree-permit/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-17T19:00Z",
-   "firstSeen": "2026-12-17T22:49Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Christmas-Trees-for-Fourth-Graders-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Every Kid Outdoors",
-    "item": "Every Kid Outdoorsパスでクリスマスツリー伐採許可が無料",
-    "cond": "パスを持つ児童",
-    "what": "ツリー許可証",
-    "where": "国有林"
-   },
-   "ja": "Every Kid Outdoorsパスでクリスマスツリー伐採許可が無料",
-   "jaVia": "claude",
-   "date": null
-  },
-  {
    "id": "65c5ef1724a6",
    "title": "Magnetic Block Travel Sets Only $6 on Target.com (Reg. $10) | Fun Stocking Stuffer!",
    "link": "https://hip2save.com/deals/cubetech-magnetic-block-travel-sets/",
@@ -21386,42 +21233,6 @@
    }
   },
   {
-   "id": "5b4001c212f5",
-   "title": "FREE Laura Geller Lipstick (Just pay shipping!) – A $24 Value!",
-   "link": "https://moneysavingmom.com/free-laura-geller-lipstick-just-pay-shipping/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-17T18:21Z",
-   "firstSeen": "2026-12-17T18:28Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/ITALIAN-MARBLE-LIPSTICK-630x897.jpg",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Laura Geller",
-    "item": "Laura Gellerの口紅が無料($24相当)",
-    "cond": "送料は自己負担",
-    "what": "無料リップ",
-    "where": "Laura Geller"
-   },
-   "ja": "Laura Gellerの口紅が無料($24相当)",
-   "jaVia": "claude",
-   "date": null
-  },
-  {
    "id": "b8443ec8154c",
    "title": "Marker Gift Sets Just $14.99 on Target.com (Reg. $30)",
    "link": "https://hip2save.com/deals/target-marker-sets/",
@@ -21453,41 +21264,6 @@
     "when": "",
     "cond": ""
    },
-   "date": null
-  },
-  {
-   "id": "c1a823af289c",
-   "title": "Free Fortnite Cosmetics, Rewards, & More!",
-   "link": "https://thefreebieguy.com/fortnite-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-17T18:12Z",
-   "firstSeen": "2026-12-17T18:28Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Fortnite-Infinite-Season-1-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Fortnite",
-    "item": "Fortniteの無料アイテム・報酬まとめ",
-    "what": "無料ゲーム報酬",
-    "where": "Fortnite"
-   },
-   "ja": "Fortniteの無料アイテム・報酬まとめ",
-   "jaVia": "claude",
    "date": null
   },
   {
@@ -22042,45 +21818,6 @@
    "date": null
   },
   {
-   "id": "68f892fb2da8",
-   "title": "Potbelly Sandwich Shop: Buy One Sandwich or Wrap, Get One Free!",
-   "link": "https://moneysavingmom.com/potbelly-sandwich-shop-buy-one-sandwich-or-salad-get-one-free/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-17T16:36Z",
-   "firstSeen": "2026-12-17T18:28Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/01/3ac2b39ad528f8c8c5dc77c59abb683d-630x504.jpeg",
-   "hot": true,
-   "stores": [
-    "Potbelly"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null,
-    "bogo": true
-   },
-   "sum": {
-    "store": "Potbelly Sandwich Shop",
-    "item": "Potbellyでサンドかラップ1個買うともう1個無料",
-    "cond": "1個購入",
-    "what": "サンドBOGO",
-    "where": "Potbelly"
-   },
-   "ja": "Potbellyでサンドかラップ1個買うともう1個無料",
-   "jaVia": "claude",
-   "date": null
-  },
-  {
    "id": "e51f28809dac",
    "title": "Amazon Grocery Whole Kernel Canned Corn 4-Pack only $2.01 shipped!",
    "link": "https://moneysavingmom.com/amazon-grocery-canned-vegetables-deals/",
@@ -22255,40 +21992,6 @@
    "date": null
   },
   {
-   "id": "3444edb9cc3c",
-   "title": "FREE Amazon Music Unlimited 3-Month Trial + Free Audiobook (Reg. $13/Month)",
-   "link": "https://thefreebieguy.com/new-amazon-music-unlimited-offer/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-17T15:59Z",
-   "firstSeen": "2026-12-17T18:28Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/Amazon-Music-840x630.png",
-   "hot": true,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Amazon Music Unlimited 3か月無料トライアル＋無料オーディオブック（通常月額$13）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazon Music Unlimited 3か月無料トライアル＋無料オーディオブック（通常月額$13）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
    "id": "4b7f937dafbb",
    "title": "Sol de Janeiro Cheirosa 76 Perfume Mist Only $12 Shipped on Amazon (Reg. $26)",
    "link": "https://hip2save.com/deals/sol-de-janeiro-perfume-mist/",
@@ -22459,38 +22162,6 @@
    }
   },
   {
-   "id": "3f9d4eee589f",
-   "title": "Coca-Cola Holiday Sweepstakes | Over 82K Will Win FREE Coke, Gift Cards & More",
-   "link": "https://hip2save.com/deals/coca-cola-holiday-sweepstakes/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T15:10Z",
-   "firstSeen": "2026-12-17T18:28Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/coco-cola-bottle-with-phone-sweeps.jpg?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "コカ・コーラのホリデー懸賞 | 8万2千人以上が無料のコカ・コーラ、ギフトカードなどを獲得",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "コカ・コーラのホリデー懸賞 | 8万2千人以上が無料のコカ・コーラ、ギフトカードなどを獲得",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
    "id": "ed2fae44e38b",
    "title": "Goldfish Cheddar Cheese Crackers 27.3 Oz Carton Only $5.xx on Amazon (Reg $10)",
    "link": "https://thefreebieguy.com/goldfish-cheddar-cheese-crackers-amazon/",
@@ -22590,40 +22261,6 @@
    "sum": {
     "store": "Target・Starbucks",
     "item": "お得なVerizon特典オファー：スターバックス、Roblox、Targetなどのギフトカードの価値が2倍に！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "57f17def1adc",
-   "title": "*HOT* Walgreens: 5 FREE 4×6 Photo Prints (+ Free In-Store Pickup!)",
-   "link": "https://moneysavingmom.com/walgreens-free-photo-prints-free-in-store-pickup-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-17T14:53Z",
-   "firstSeen": "2026-12-17T18:28Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2023/10/Screenshot-2023-10-18-at-12.55.22-PM-630x642.png",
-   "hot": true,
-   "stores": [
-    "Walgreens"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "*お得情報* Walgreens：4×6サイズの写真プリント5枚無料（＋店舗での受け取りも無料！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walgreens",
-    "item": "*お得情報* Walgreens：4×6サイズの写真プリント5枚無料（＋店舗での受け取りも無料！）",
     "when": "",
     "cond": ""
    }
@@ -27194,8 +26831,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "eace57a91a49"
+   "date": null
   },
   {
    "id": "3e46be019c52",
@@ -38888,1707 +38524,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "9371939b6542",
-   "title": "TWO Ghirardelli Chocolate Gift Towers Only $37.78 Shipped on Amazon (Reg. $80)",
-   "link": "https://hip2save.com/deals/ghirardelli-chocolates/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T19:40Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/03/ghirardelli-tower.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 53,
-   "price": 37.78,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ギラデリ・チョコレートのギフトタワー2つが、Amazonで送料込みわずか$37.78（通常価格$80）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ギラデリ・チョコレートのギフトタワー2つが、Amazonで送料込みわずか$37.78（通常価格$80）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "7dbe75dddf0c",
-   "title": "Ulta Beauty Sale! Up to 50% Off + Extra $10 or $20 Off",
-   "link": "https://thefreebieguy.com/ulta-beauty-sale/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T19:22Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/ULTA-FRAGRANCES-840x630.png",
-   "hot": false,
-   "stores": [
-    "Ulta"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Ulta Beautyセール！最大50%オフ＋さらに10ドルまたは20ドルオフ",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Ulta",
-    "item": "Ulta Beautyセール！最大50%オフ＋さらに10ドルまたは20ドルオフ",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "ca52a57ffa21",
-   "title": "TWO Sally Hansen Nail Treatments Just $3.38 After CVS Rewards",
-   "link": "https://hip2save.com/deals/sally-hansen-nail-treatments/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T19:21Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Sally-Handen-Hard-As-Nails-CVS.jpeg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "CVS"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "CVSリワード適用後、サリーハンセンのネイルトリートメント2点わずか3.38ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "CVS",
-    "item": "CVSリワード適用後、サリーハンセンのネイルトリートメント2点わずか3.38ドル",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "4c24b6c7f0e4",
-   "title": "Birkenstock-Inspired Suede Clogs from $16 Shipped on Amazon",
-   "link": "https://hip2save.com/deals/clogs-for-women/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T19:14Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/07/Stelle-Suede-Clogs.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ビルケンシュトック風スエードクロッグがAmazonで16ドルから送料無料",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ビルケンシュトック風スエードクロッグがAmazonで16ドルから送料無料",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "5b2cdd1b3cc7",
-   "title": "Mars Variety Pack Full Size Candy Bars, 18 count only $18 shipped!",
-   "link": "https://moneysavingmom.com/mars-variety-pack-full-size-candy-bars-18-count-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T19:13Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/10/Candy-Bars-630x616.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "マース バラエティパック フルサイズキャンディバー、18個入りが送料込みでわずか$18！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "マース バラエティパック フルサイズキャンディバー、18個入りが送料込みでわずか$18！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "890df285ee9c",
-   "title": "Women’s Smocked Sleeveless Jumpsuit w/ Pockets Only $12.99 on Amazon",
-   "link": "https://hip2save.com/deals/amazon-womens-sleeveless-jumpsuit/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T18:32Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Navy-Smocked-Jumpsuit-Mirror-Selfie.png?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ポケット付きレディーススモックノースリーブジャンプスーツがAmazonでたったの$12.99",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ポケット付きレディーススモックノースリーブジャンプスーツがAmazonでたったの$12.99",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "5533b8d152ee",
-   "title": "Bluey Cruise Ship Playset Only $24.99 on Amazon (Reg. $65)",
-   "link": "https://hip2save.com/deals/bluey-cruise-ship-playset/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T18:25Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Bluey-Cruise-Ship-Set.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 62,
-   "price": 24.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ブルーイのクルーズ船プレイセットがAmazonでたったの$24.99（通常価格$65）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ブルーイのクルーズ船プレイセットがAmazonでたったの$24.99（通常価格$65）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "3231b6df12a2",
-   "title": "Jeefu Karaoke Machine Only $8.xx on Amazon (Reg. $20)",
-   "link": "https://thefreebieguy.com/jeefu-karaoke-machine/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T18:25Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Jeefu-Karaoke-Machine-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 60,
-   "price": 8.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "JeefuカラオケマシンがAmazonでたったの$8.xx（通常価格$20）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "JeefuカラオケマシンがAmazonでたったの$8.xx（通常価格$20）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "6729e1daeca7",
-   "title": "*HOT* Lenny & Larry’s The Complete Cookie, 16g Protein, (Pack of 12) only $8.59 shipped!",
-   "link": "https://moneysavingmom.com/lenny-amp-larrys-the-complete-cookie-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T18:19Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/01/Lenny-LarryS-The-Complete-Cookie-Peanut-Butter.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "*大人気* Lenny & Larry’s The Complete Cookie、タンパク質16g、（12個入り）送料込みでわずか$8.59！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "*大人気* Lenny & Larry’s The Complete Cookie、タンパク質16g、（12個入り）送料込みでわずか$8.59！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "b9c0a9cef5e9",
-   "title": "Create an Easy Gift Stash w/ Dove Holiday Gift Sets (+ Score Up to $3 Walmart Cash!)",
-   "link": "https://hip2save.com/deals/savings-walmart-dove-gift-sets/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T18:15Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/sweet-as-a-cookie-gift.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Doveのホリデーギフトセットで手軽なギフトストックを作りましょう（最大$3のウォルマートキャッシュも獲得！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "Doveのホリデーギフトセットで手軽なギフトストックを作りましょう（最大$3のウォルマートキャッシュも獲得！）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "25de2a5b9e96",
-   "title": "Easy Holiday Gift Ideas for the Person Who Has Everything",
-   "link": "https://hip2save.com/deals/gift-ideas-for-people-who-have-everything/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T18:12Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Walmart-Candle-Lamp-Target-Candle.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart",
-    "Target"
-   ],
-   "cats": [
-    "grocery",
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "すべてを持っている人のための簡単なホリデーギフトのアイデア",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart・Target",
-    "item": "すべてを持っている人のための簡単なホリデーギフトのアイデア",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "74653beea986",
-   "title": "GobiDex Magnetic Blocks Magwonder Cave World Only $11.xx on Amazon",
-   "link": "https://thefreebieguy.com/gobidex-magnetic-blocks-magwonder-cave-world/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T18:09Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/04/GobiDex-Magnetic-Blocks-Magwonder-Cave-World-1-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "GobiDexマグネットブロック Magwonder Cave WorldがAmazonでたったの$11.xx",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "GobiDexマグネットブロック Magwonder Cave WorldがAmazonでたったの$11.xx",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "a1dbece300b8",
-   "title": "Kobalt Magnetic Tool Holder Mats Just $19.98 Shipped on Lowes.com",
-   "link": "https://hip2save.com/deals/kobalt-magnetic-tool-holder/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T18:06Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Kobalt-Tool-Mat.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Kobaltマグネット式ツールホルダーマットがLowes.comで送料込みわずか19.98ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Lowe's",
-    "item": "Kobaltマグネット式ツールホルダーマットがLowes.comで送料込みわずか19.98ドル",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "a9c8a399d32d",
-   "title": "eos Holiday Lip Balm Sets only $3.61 shipped",
-   "link": "https://moneysavingmom.com/eos-holiday-lip-balm-sets-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T18:05Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/eos-Holiday--630x516.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "eosホリデーリップバームセットが送料込みでわずか$3.61",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "eosホリデーリップバームセットが送料込みでわずか$3.61",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "d504cada5aaa",
-   "title": "HOT Deal on Kraft Easy Mac & Cheese: Microwavable Dinner Packets, 18 count only $4.88 shipped!",
-   "link": "https://moneysavingmom.com/kraft-easy-mac-cheese-microwavable-dinner-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T18:00Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/02/Screenshot-2025-02-26-at-7.36.38 AM-630x508.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Kraft Easy Mac & Cheeseのお得なセール：電子レンジ対応のディナーパック18個入りが、送料込みでたったの$4.88！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Kraft Easy Mac & Cheeseのお得なセール：電子レンジ対応のディナーパック18個入りが、送料込みでたったの$4.88！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "72726ec18d44",
-   "title": "2 eos Holiday Lip Balm Sets Just $7 Shipped on Amazon (Perfect Stocking Stuffers!)",
-   "link": "https://hip2save.com/deals/eos-lip-balm/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T17:22Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Holiday-EOS-Lip-Balm.png?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Amazonでeosホリデーリップバームセットが送料込みでわずか7ドル（クリスマスプレゼントに最適！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonでeosホリデーリップバームセットが送料込みでわずか7ドル（クリスマスプレゼントに最適！）",
-    "when": "",
-    "cond": ""
-   },
-   "dup": "a9c8a399d32d"
-  },
-  {
-   "id": "af9cf8662ce1",
-   "title": "Keychain Portable Charger as low as $21.59! {Great Teen Gift Idea}",
-   "link": "https://moneysavingmom.com/rorry-keychain-portable-charger-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T17:13Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/RORRY-CharmGo®-Portable-Charger-3-in-1-Mini-Power-Bank-.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "キーチェーン式ポータブル充電器がなんと21.59ドル！{ティーン向けの素晴らしいギフトアイデア}",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "キーチェーン式ポータブル充電器がなんと21.59ドル！{ティーン向けの素晴らしいギフトアイデア}",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "e59b0f8b53fd",
-   "title": "$12.99 Entrees for Early Dining at Texas Roadhouse!",
-   "link": "https://moneysavingmom.com/12-99-entrees-for-early-dining-at-texas-roadhouse/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T17:13Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/steak-potato_ig_gallery2026-630x630.jpg",
-   "hot": false,
-   "stores": [
-    "Texas Roadhouse"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "テキサス・ロードハウスで早めのディナーを12.99ドルで！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Texas Roadhouse",
-    "item": "テキサス・ロードハウスで早めのディナーを12.99ドルで！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "39cb6906a06f",
-   "title": "TWO Old Spice Gift Sets $15.98 After Cash Back at Walgreens (Only $7.99 Each)",
-   "link": "https://hip2save.com/deals/old-spice-gift-set/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T17:00Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/old-spice-giftset.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walgreens"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Walgreensでキャッシュバック後15.98ドルでオールドスパイスのギフトセット2個（1個あたりわずか7.99ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walgreens",
-    "item": "Walgreensでキャッシュバック後15.98ドルでオールドスパイスのギフトセット2個（1個あたりわずか7.99ドル）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "529fa542ac34",
-   "title": "These Affordable Walmart Jewelry Finds Make the Prettiest Stocking Stuffers!",
-   "link": "https://hip2save.com/deals/walmart-jewelry/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T16:56Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Free-Assembly-Earring-Set.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "お手頃価格のウォルマートのジュエリーは、クリスマスプレゼントにぴったり！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "お手頃価格のウォルマートのジュエリーは、クリスマスプレゼントにぴったり！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "a9cbf740254a",
-   "title": "Gold Bond Cashmere Cream Body Lotion only $4.97 after Walmart Cash!",
-   "link": "https://moneysavingmom.com/gold-bond-cashmere-cream-body-lotion-only-4-97-after-walmart-cash/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T16:43Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-10.36.51-AM.png",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ゴールドボンド カシミアクリーム ボディローションが、ウォルマートキャッシュ適用後わずか$4.97！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ゴールドボンド カシミアクリーム ボディローションが、ウォルマートキャッシュ適用後わずか$4.97！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "9cd2325830f4",
-   "title": "Old Spice Gift Sets as low as $9 after Walmart Cash! {Stuffing Stuffer Idea}",
-   "link": "https://moneysavingmom.com/old-spice-gift-sets-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T16:34Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Old-Spice-Holiday-Gift-Pack-for-Men-2-Pack.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ウォルマートキャッシュ適用後、Old Spiceギフトセットがわずか$9に！{クリスマスプレゼントのアイデア}",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ウォルマートキャッシュ適用後、Old Spiceギフトセットがわずか$9に！{クリスマスプレゼントのアイデア}",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "6b700baaee0f",
-   "title": "AmEx Offers: $5 off $25 Starbucks eGiftcard",
-   "link": "https://www.doctorofcredit.com/amex-offers-5-off-25-starbucks-egiftcard/",
-   "source": "Doctor of Credit",
-   "posted": "2026-12-10T16:33Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://www.doctorofcredit.com/wp-content/uploads/2024/10/Screenshot-2026-12-10-at-11.28.04-AM-1024x637.png",
-   "hot": false,
-   "stores": [
-    "Starbucks"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "AmEx特典：スターバックスのeギフトカード25ドルが5ドル割引",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Starbucks",
-    "item": "AmEx特典：スターバックスのeギフトカード25ドルが5ドル割引",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "c77d4e592cfe",
-   "title": "Tetris: The Board Game only $10.49 shipped (Reg. $21!)",
-   "link": "https://moneysavingmom.com/tetris-the-board-game-only-10-49-shipped-reg-21/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T16:32Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-10.28.18-AM-630x580.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": 10.49,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "テトリス：ボードゲームが送料込みでわずか10.49ドル（通常価格21ドル！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "テトリス：ボードゲームが送料込みでわずか10.49ドル（通常価格21ドル！）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "b022a31da48a",
-   "title": "Target Pokémon Drawings! Enter for a Chance to Shop Future Drops",
-   "link": "https://thefreebieguy.com/target-pokemon-drawings/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T16:31Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/pokemon-target-draw-840x630.png",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ポケモンイラストを狙おう！応募して今後のドロップを購入するチャンスを手に入れよう",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "ポケモンイラストを狙おう！応募して今後のドロップを購入するチャンスを手に入れよう",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "8c1584244d27",
-   "title": "Score 30% off Men’s Denim at Target!",
-   "link": "https://moneysavingmom.com/30-off-select-mens-denim-at-target/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T16:27Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-10.14.50-AM-630x633.png",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 30,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ターゲットでメンズデニムが30%オフ！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "ターゲットでメンズデニムが30%オフ！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "5f9652aca614",
-   "title": "Amazon Grocery 32oz Broth JUST $1 Shipped",
-   "link": "https://hip2save.com/deals/amazon-grocery-broth/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T16:26Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Amazon-Grocery-Chicken-Broth-Display.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Amazon Grocery 32オンススープが送料込みでたったの1ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazon Grocery 32オンススープが送料込みでたったの1ドル",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "3042f3ef0a2c",
-   "title": "2-Camera Solar Outdoor Security System Just $59.99 Shipped for Prime Members",
-   "link": "https://hip2save.com/deals/sehmua-security-camera-system/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T16:15Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/solar-wireless-security-cam-amazon.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "プライム会員なら、ソーラー式屋外防犯カメラ2台セットが送料込みでわずか59.99ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "プライム会員なら、ソーラー式屋外防犯カメラ2台セットが送料込みでわずか59.99ドル",
-    "when": "",
-    "cond": "会員限定"
-   }
-  },
-  {
-   "id": "b37d3047bf0a",
-   "title": "Cra-Z-Slimy Sugar Pop Dumpling Slime Just $7.99 at Target",
-   "link": "https://hip2save.com/deals/cra-z-slimy/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T16:03Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/target-crazy-slime.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Cra-Z-Slimyシュガーポップ・ダンプリングスライムがターゲットでたったの$7.99",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "Cra-Z-Slimyシュガーポップ・ダンプリングスライムがターゲットでたったの$7.99",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "823fe2deddce",
-   "title": "Women’s Crewneck Sweater just $8, plus more!",
-   "link": "https://moneysavingmom.com/walmart-clothing-deals/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T16:03Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Free-Assembly-Womens-Cozy-Yarn-Crewneck-Sweater.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "レディースクルーネックセーターがわずか8ドル、その他多数！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "レディースクルーネックセーターがわずか8ドル、その他多数！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "39142030c902",
-   "title": "Women’s 2 Pack Pajama Sets only $18.99 shipped (Reg. $44!)",
-   "link": "https://moneysavingmom.com/womens-2-pack-pajama-sets-only-18-99-shipped-reg-44/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T15:59Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-9.51.22-AM-630x644.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 57,
-   "price": 18.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "レディースパジャマセット2着組が送料込みでわずか$18.99（通常価格$44！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "レディースパジャマセット2着組が送料込みでわずか$18.99（通常価格$44！）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "b0a6bcb0a8b1",
-   "title": "HOT Mattress Sale at Walmart | King Size Mattress Only $159 (Reg. $318)",
-   "link": "https://thefreebieguy.com/walmart-mattress-sale/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T15:54Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/Avenco-King-Size-Mattress-840x630.png",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": 159.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ウォルマートでマットレスの大特価セール | キングサイズマットレスがたったの$159（通常価格$318）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ウォルマートでマットレスの大特価セール | キングサイズマットレスがたったの$159（通常価格$318）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "4d29cd53004a",
-   "title": "Levi’s Jeans Only $15 on Walmart.com (Reg. $30)",
-   "link": "https://hip2save.com/deals/walmart-levi-jeans/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T15:48Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/levis-jeans-walmart.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": 15.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "リーバイスのジーンズがWalmart.comでたったの$15（通常価格$30）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "リーバイスのジーンズがWalmart.comでたったの$15（通常価格$30）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "199ed7032471",
-   "title": "EOS Holiday Lip Balm Sticks 4-Pack Just $7 on Amazon (Reg $12)",
-   "link": "https://thefreebieguy.com/eos-lip-balm/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T15:44Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/eos-Holiday-Lip-Balm-Sticks-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 42,
-   "price": 7.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "EOSホリデーリップバームスティック4本セットがAmazonでたったの$7（通常価格$12）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "EOSホリデーリップバームスティック4本セットがAmazonでたったの$7（通常価格$12）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "fc67c4d38b11",
-   "title": "GO! These Premium Sony Headphones Just Dropped $20 LESS Than Black Friday",
-   "link": "https://hip2save.com/deals/sony-headphones/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T15:43Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Sony-Headphones-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": "black-friday",
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Sony",
-    "item": "Sonyの高級ヘッドホンがBF比さらに$20安",
-    "what": "ヘッドホン値下げ",
-    "where": "Sony"
-   },
-   "ja": "Sonyの高級ヘッドホンがBF比さらに$20安",
-   "jaVia": "claude",
-   "date": null
-  },
-  {
-   "id": "60d36d3bd2c1",
-   "title": "Women’s Holiday Pajama Sets just $7!",
-   "link": "https://moneysavingmom.com/womens-pajama-sets-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T15:40Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/11/Womens-Christmas-Pointelle-Pajama-Top-and-Pants-Set.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "レディースのホリデーパジャマセットがたったの$7！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "レディースのホリデーパジャマセットがたったの$7！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "2114819e54f9",
-   "title": "SKINNYPOP Elf Maple Syrup Flavored Christmas Popcorn Only $2.xx on Amazon",
-   "link": "https://thefreebieguy.com/skinnypop-elf-maple-syrup-flavored-christmas-popcorn/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T15:39Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/SKINNYPOP-Elf-Maple-Syrup-Flavored-Christmas-Popcorn-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "SKINNYPOP エルフ メープルシロップ風味のクリスマスポップコーンがAmazonでたったの$2.xx",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "SKINNYPOP エルフ メープルシロップ風味のクリスマスポップコーンがAmazonでたったの$2.xx",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "ef7449ed7573",
-   "title": "Extra Savings on Sports Fan Gear + Free Shipping for Prime Members",
-   "link": "https://hip2save.com/deals/woot-sports-fan-gear/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T15:33Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Dallas-Cowboys-NFL-Blanket-and-Tumbler-Set.jpeg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "スポーツファン向けグッズがさらにお得に＋プライム会員は送料無料",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "スポーツファン向けグッズがさらにお得に＋プライム会員は送料無料",
-    "when": "",
-    "cond": "会員限定"
-   }
-  },
-  {
-   "id": "8f802ab92fb8",
-   "title": "Our Amazon Subscribe & Save Faves Have Extra Holiday Savings!",
-   "link": "https://hip2save.com/deals/team-amazon-subscriptions/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T15:30Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2019/03/woman-holding-amazon-box-outside.png?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Amazonの「定期お得便」のお気に入り商品が、ホリデーシーズン限定でさらにお得に！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonの「定期お得便」のお気に入り商品が、ホリデーシーズン限定でさらにお得に！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "7f369a8d11a1",
-   "title": "WOW! Up to 50% Off Sephora Beauty Gift Sets on Kohls.com",
-   "link": "https://hip2save.com/deals/sephora-beauty-gift-sets/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T15:23Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Sephora-Collection-Get-UnReady-Set.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "なんと！Kohls.comでSephoraのビューティーギフトセットが最大50%オフ",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "なんと！Kohls.comでSephoraのビューティーギフトセットが最大50%オフ",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "5a05e24b7328",
-   "title": "medicube Retinal Booster Serum Only $12.64 Shipped on Amazon + More",
-   "link": "https://hip2save.com/deals/medicube/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T15:15Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/medicube-Vita-A-Retinal-Volume-Booster-Serum.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "medicubeレチナルブースターセラムがAmazonで送料込み12.64ドルのみ＋その他",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "medicubeレチナルブースターセラムがAmazonで送料込み12.64ドルのみ＋その他",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "4c381ee56120",
-   "title": "Adidas Women’s Cushioned 3-Stripe Socks 3-Pack only $7.xx on Amazon (Reg. $15)",
-   "link": "https://thefreebieguy.com/adidas-socks/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T15:07Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/07/adidas-Womens-Cushioned-3-Stripe-Socks-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 53,
-   "price": 7.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "アディダス レディース クッション入り3ストライプソックス3足セットがAmazonでわずか$7.xx（通常価格$15）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "アディダス レディース クッション入り3ストライプソックス3足セットがAmazonでわずか$7.xx（通常価格$15）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "b48b9ff77b2e",
-   "title": "Dr Teal’s Gift Sets as low as $3! {Stocking Stuffer Idea}",
-   "link": "https://moneysavingmom.com/dr-teals-gift-set-deals/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T15:06Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Dr-Teals-Eucalyptus-Foaming-Bath-Epsom-Salt-Soak-Gift-Set-2-Piece.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Dr Teal'sのギフトセットがなんと3ドルから！{クリスマスソックスに入れるプレゼントのアイデア}",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "Dr Teal'sのギフトセットがなんと3ドルから！{クリスマスソックスに入れるプレゼントのアイデア}",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "e8d8fed6a016",
-   "title": "Yesterday’s Best Amazon Deals You Can Still Grab",
-   "link": "https://hip2save.com/deals/amazon-top-sellers/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T15:01Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/12/Jet-Puffed-Bits-by-box.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "昨日のお買い得情報から、まだ購入可能なAmazonのお買い得品",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "昨日のお買い得情報から、まだ購入可能なAmazonのお買い得品",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "cc167ca93ab3",
-   "title": "Women’s Winter Boots Only $31 Shipped on Amazon (Reg. $57)",
-   "link": "https://hip2save.com/deals/dream-pairs-boots/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T14:58Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Amazon-Dream-Pairs-Womens-Winter-Boots.jpeg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 46,
-   "price": 31.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "レディースウィンターブーツがAmazonで送料込み31ドル（通常価格57ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "レディースウィンターブーツがAmazonで送料込み31ドル（通常価格57ドル）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "6cd21a546ddd",
-   "title": "Mini Water Bottle Lip Balm Holder Keychain Only $7.99 on Amazon (Perfect Stocking Stuffer!)",
-   "link": "https://hip2save.com/deals/bottle-keychain-lip-balm-holder/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T14:40Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/amazon-bottle-keychain.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ミニウォーターボトルリップバームホルダーキーチェーンがAmazonでたったの$7.99（クリスマスプレゼントに最適！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ミニウォーターボトルリップバームホルダーキーチェーンがAmazonでたったの$7.99（クリスマスプレゼントに最適！）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "dfba62f3e0f6",
-   "title": "Lotus Biscoff Cookies 20ct Only $4.xx on Amazon",
-   "link": "https://thefreebieguy.com/lotus-biscoff-cookies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T14:29Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Lotus-Biscoff-Cookies-1-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ロータス・ビスコフクッキー20枚入りがAmazonでたったの$4.xx",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ロータス・ビスコフクッキー20枚入りがAmazonでたったの$4.xx",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "b2ff710e11d9",
-   "title": "Kroger’s 12 Merry Days of Deals | 33% Off Chocolate Morsels & Nuts",
-   "link": "https://thefreebieguy.com/krogers-12-merry-days-of-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T14:25Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Kroger-12-Merry-Days-840x630.png",
-   "hot": false,
-   "stores": [
-    "Kroger"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 33,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Krogerの12日間のお得なセール | チョコレートチップとナッツが33%オフ",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kroger",
-    "item": "Krogerの12日間のお得なセール | チョコレートチップとナッツが33%オフ",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "043d76f87c59",
-   "title": "NEW Snack & Drink Deals on Amazon | Prices Start UNDER $1!",
-   "link": "https://thefreebieguy.com/amazon-snack-drink-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T14:14Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Best-Amazon-Snack-Deals-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Amazonで新登場のおやつ＆ドリンクのお得情報 | 価格は1ドル未満から！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonで新登場のおやつ＆ドリンクのお得情報 | 価格は1ドル未満から！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "b0018bdd6797",
-   "title": "Price Drop! Muk Luks Cozy Holiday Slippers Only $5.99 at Walmart (Reg. $42)",
-   "link": "https://thefreebieguy.com/muk-luks-slippers/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T14:06Z",
-   "firstSeen": "2026-12-10T18:19Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/MUK-LUK-HOLIDAY-SLIPPERS-840x630.png",
-   "hot": true,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 86,
-   "price": 5.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "値下げ！WalmartでMuk LuksのCozy Holidayスリッパがわずか$5.99（通常価格$42）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "値下げ！WalmartでMuk LuksのCozy Holidayスリッパがわずか$5.99（通常価格$42）",
-    "when": "",
-    "cond": ""
-   }
   },
   {
    "id": "633f472600fc",
