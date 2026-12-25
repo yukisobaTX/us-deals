@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-25T02:47Z",
- "count": 1203,
+ "updated": "2026-12-25T06:07Z",
+ "count": 1192,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 4
+   "added": 2
   },
   "h2s-free": {
    "read": 100,
-   "added": 20
+   "added": 19
   },
   "doc": {
    "read": 15,
@@ -20,7 +20,7 @@
   },
   "msm": {
    "read": 75,
-   "added": 4
+   "added": 3
   },
   "tfg": {
    "read": 40,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 0
+   "added": 1
   },
   "cstx": {
    "read": 5,
@@ -55,11 +55,13 @@
    "added": 0
   },
   "ja": {
-   "gemini": 17,
+   "gemini": 15,
    "geminiEvent": 0,
-   "mymemory": 25,
-   "geminiToday": 6,
-   "model": "gemini-flash-latest"
+   "mymemory": 0,
+   "geminiToday": 2,
+   "model": "gemini-flash-latest",
+   "geminiError": "HTTP Error 429: Too Many Requests {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai",
+   "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
  "errors": [],
@@ -347,40 +349,6 @@
    "date": null
   },
   {
-   "id": "e2c53ad7b556",
-   "title": "Up to 65% Off Joybright Beauty Gift Sets on ULTA.com (Today Only!)",
-   "link": "https://hip2save.com/deals/ulta-joybright/",
-   "source": "Hip2Save",
-   "posted": "2026-12-24T19:00Z",
-   "firstSeen": "2026-12-25T02:47Z",
-   "expires": "2026-12-24",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/JoyBright-by-Ulta-Beauty-Lip-Glossary.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Ulta"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 65,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ULTA.comでJoybright Beautyギフトセットが最大65%オフ（本日限り！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Ulta",
-    "item": "ULTA.comでJoybright Beautyギフトセットが最大65%オフ（本日限り！）",
-    "when": "12/24(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-24"
-  },
-  {
    "id": "5c3a42af1255",
    "title": "I Wore a $40 Smart Ring Next to My $350 Oura Ring… and the Results Shocked Me",
    "link": "https://hip2save.com/deals/amazon-smart-ring/",
@@ -413,74 +381,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "d26b4057b00f",
-   "title": "Target’s Holiday Price Match Guarantee Ends Tonight!",
-   "link": "https://thefreebieguy.com/target-price-match-guarantee/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-24T18:03Z",
-   "firstSeen": "2026-12-24T18:47Z",
-   "expires": "2026-12-24",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/target-christmas-840x630.png",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ターゲットのホリデー価格保証は今夜終了します！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "ターゲットのホリデー価格保証は今夜終了します！",
-    "when": "12/24(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-24"
-  },
-  {
-   "id": "47aeb696ec0a",
-   "title": "Last-Minute Gift Ideas from Walmart (Pick Them Up or Get Them Delivered Today!)",
-   "link": "https://hip2save.com/deals/walmart-last-minute-gifts/",
-   "source": "Hip2Save",
-   "posted": "2026-12-24T17:50Z",
-   "firstSeen": "2026-12-24T18:47Z",
-   "expires": "2026-12-24",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/walmart-last-minute-gifts.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ウォルマートからのラストミニッツギフトのアイデア（受け取りまたは本日配達！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "ウォルマートからのラストミニッツギフトのアイデア（受け取りまたは本日配達！）",
-    "when": "12/24(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-24"
   },
   {
    "id": "bb4871d1ec97",
@@ -1131,40 +1031,6 @@
    "date": null
   },
   {
-   "id": "c742615e6690",
-   "title": "BOGO Hair Accessories at Target – Today Only! Order For Last Minute Pickup!",
-   "link": "https://thefreebieguy.com/hair-accessories-target/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-24T15:45Z",
-   "firstSeen": "2026-12-24T18:47Z",
-   "expires": "2026-12-24",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/target-hair-accessories--840x630.png",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "bogo"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Targetでヘアアクセサリーが1つ買うと1つ無料 – 今日限り！直前のお持ち帰り注文もOK！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "Targetでヘアアクセサリーが1つ買うと1つ無料 – 今日限り！直前のお持ち帰り注文もOK！",
-    "when": "12/24(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-24"
-  },
-  {
    "id": "604407370a7c",
    "title": "Bluetooth Thermal Label Printer Only $34.xx on Amazon (Reg $70)",
    "link": "https://thefreebieguy.com/hkhkpi-bluetooth-thermal-label-printer/",
@@ -1299,45 +1165,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "fb50d9860ee3",
-   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
-   "link": "https://hip2save.com/deals/sams-club-bakery/",
-   "source": "Hip2Save",
-   "posted": "2026-12-24T15:25Z",
-   "firstSeen": "2026-12-25T02:47Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Sam's Club"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Sam's Club",
-    "item": "ホリデークッキー",
-    "when": "〜12/24(木)",
-    "cond": "買い物中",
-    "what": "無料クッキー",
-    "where": "Sam's Club"
-   },
-   "ja": "ホリデークッキー",
-   "jaVia": "gemini",
-   "date": "2026-12-24"
   },
   {
    "id": "d9a865db3b78",
@@ -1925,43 +1752,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "a3977bcabbc2",
-   "title": "500 Free Robux w/ Verizon Rewards Today",
-   "link": "https://thefreebieguy.com/possible-freebie-from-verizon/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-24T12:14Z",
-   "firstSeen": "2026-12-24T18:47Z",
-   "expires": "2026-12-24",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Verizon-Store-Front-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-24"
-   },
-   "sum": {
-    "store": "Verizon",
-    "item": "500 Robux",
-    "when": "12/24",
-    "cond": "会員限定",
-    "what": "無料Robux",
-    "where": "Verizon"
-   },
-   "ja": "500 Robux",
-   "jaVia": "gemini",
-   "date": "2026-12-24"
   },
   {
    "id": "74f3f4eff910",
@@ -3410,6 +3200,38 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "d23d991c9a9e",
+   "title": "Attorney General Paxton Secures $75 Million Settlement with Roblox to Protect Children from Online Exploitation by Requiring Sweeping Child Safety Reforms",
+   "link": "https://wtaw.com/attorney-general-paxton-secures-75-million-settlement-with-roblox-to-protect-children-from-online-exploitation-by-requiring-sweeping-child-safety-reforms/",
+   "source": "WTAW(カレッジステーション)",
+   "posted": "2026-12-23T18:00Z",
+   "firstSeen": "2026-12-25T06:07Z",
+   "expires": null,
+   "thumb": "https://wtaw.com/wp-content/uploads/2026/08/KenPaxtonLogo-300x169.jpg",
+   "noAlert": true,
+   "region": "College Station",
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "",
+    "item": "Attorney General Paxton Secures $75 Million Settlement with Roblox to Protect Children from Online Exploitation by Requiring Sweeping Child Safety Reforms",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "6ea9ef090e5a",
@@ -9453,8 +9275,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "5e713247814a",
-   "date": null
+   "date": null,
+   "dup": "5e713247814a"
   },
   {
    "id": "ef956746146f",
@@ -19434,45 +19256,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "13f0f22198f9",
-   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
-   "link": "https://hip2save.com/deals/michaels-kids-classes/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-18T14:20Z",
-   "firstSeen": "2026-12-25T02:47Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Michaels"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": null
-   },
-   "sum": {
-    "store": "Michaels",
-    "item": "クッキーデコ体験",
-    "when": "12/19(土)",
-    "cond": "予約不要",
-    "what": "無料体験",
-    "where": "Michaels"
-   },
-   "ja": "クッキーデコ体験",
-   "jaVia": "gemini",
-   "date": "2026-12-19"
   },
   {
    "id": "9d171173cbba",
@@ -41110,180 +40893,6 @@
    "sum": {
     "store": "Amazon",
     "item": "木製の13ピースクリスマスキリスト降誕シーンセットがたったの$7.99！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "1aff4f631e91",
-   "title": "Costco Membership Just $45 Out-of-Pocket: Join for $65 & Get a $20 Costco Shop Card",
-   "link": "https://momswhosave.com/costco-membership-deal-2/",
-   "source": "Moms Who Save",
-   "posted": "2026-12-10T05:18Z",
-   "firstSeen": "2026-12-24T11:32Z",
-   "expires": null,
-   "thumb": "https://momswhosave.com/wp-content/uploads/2017/08/costco.jpg",
-   "hot": false,
-   "stores": [
-    "Costco"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "Costco",
-    "item": "",
-    "when": "",
-    "cond": ""
-   },
-   "date": null,
-   "dup": "3f01f516753b"
-  },
-  {
-   "id": "d8db9b49256c",
-   "title": "15 Gifts for Tween Girls They’ll Actually Want (Starting at Just $5.50!)",
-   "link": "https://hip2save.com/deals/tween-girl-gifts/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T04:20Z",
-   "firstSeen": "2026-12-10T11:36Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/05/Embroidery-custom-pencil-case.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart",
-    "Target",
-    "Kohl's",
-    "Amazon"
-   ],
-   "cats": [
-    "grocery",
-    "home",
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ティーンの女の子が本当に欲しいギフト15選（わずか5.50ドルから！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart・Target",
-    "item": "ティーンの女の子が本当に欲しいギフト15選（わずか5.50ドルから！）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "d315e1a0ff86",
-   "title": "Amazon Pizza Sauce Just 88¢ Shipped",
-   "link": "https://hip2save.com/deals/amazon-pizza-sauce/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T04:10Z",
-   "firstSeen": "2026-12-10T11:36Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/amazon-saver-pizza-sauce.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Amazonのピザソースが送料込みでわずか88セント",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonのピザソースが送料込みでわずか88セント",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "fc027b6543bd",
-   "title": "Amazon Onion Soup & Dip Seasoning Mix Just 53¢ Shipped",
-   "link": "https://hip2save.com/deals/amazon-onion-soup-and-dip-seasoning-mix/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T03:50Z",
-   "firstSeen": "2026-12-10T11:36Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Amazon-onion-soup-mix.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Amazonオニオンスープ＆ディップシーズニングミックスが送料込みでわずか53セント",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonオニオンスープ＆ディップシーズニングミックスが送料込みでわずか53セント",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "8538c0567362",
-   "title": "Apple Barrel Paint Just 58¢ Shipped on Amazon – Lots of Colors for Craft Projects",
-   "link": "https://hip2save.com/deals/apple-barrel-acrylic-paint/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T03:30Z",
-   "firstSeen": "2026-12-10T11:36Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2021/06/Apple-Barrel-Paints-1-e1623011839852.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Apple Barrelの塗料がAmazonで送料込みわずか58セント – クラフトプロジェクトに使える豊富な色",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Apple Barrelの塗料がAmazonで送料込みわずか58セント – クラフトプロジェクトに使える豊富な色",
     "when": "",
     "cond": ""
    }
