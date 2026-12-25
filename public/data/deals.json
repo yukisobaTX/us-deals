@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24T23:28Z",
- "count": 1205,
+ "updated": "2026-12-25T02:47Z",
+ "count": 1203,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 7
+   "added": 4
   },
   "h2s-free": {
    "read": 100,
-   "added": 19
+   "added": 20
   },
   "doc": {
    "read": 15,
@@ -20,11 +20,11 @@
   },
   "msm": {
    "read": 75,
-   "added": 5
+   "added": 4
   },
   "tfg": {
    "read": 40,
-   "added": 5
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -56,9 +56,9 @@
   },
   "ja": {
    "gemini": 17,
-   "geminiEvent": 1,
+   "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 5,
+   "geminiToday": 6,
    "model": "gemini-flash-latest"
   }
  },
@@ -309,8 +309,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "1621059b1831",
-   "date": null
+   "date": null,
+   "dup": "1621059b1831"
   },
   {
    "id": "b08ba7224332",
@@ -345,6 +345,40 @@
     "cond": ""
    },
    "date": null
+  },
+  {
+   "id": "e2c53ad7b556",
+   "title": "Up to 65% Off Joybright Beauty Gift Sets on ULTA.com (Today Only!)",
+   "link": "https://hip2save.com/deals/ulta-joybright/",
+   "source": "Hip2Save",
+   "posted": "2026-12-24T19:00Z",
+   "firstSeen": "2026-12-25T02:47Z",
+   "expires": "2026-12-24",
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/JoyBright-by-Ulta-Beauty-Lip-Glossary.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Ulta"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 65,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ULTA.comでJoybright Beautyギフトセットが最大65%オフ（本日限り！）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Ulta",
+    "item": "ULTA.comでJoybright Beautyギフトセットが最大65%オフ（本日限り！）",
+    "when": "12/24(木)まで",
+    "cond": ""
+   },
+   "date": "2026-12-24"
   },
   {
    "id": "5c3a42af1255",
@@ -1265,6 +1299,45 @@
     "cond": ""
    },
    "date": null
+  },
+  {
+   "id": "fb50d9860ee3",
+   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
+   "link": "https://hip2save.com/deals/sams-club-bakery/",
+   "source": "Hip2Save",
+   "posted": "2026-12-24T15:25Z",
+   "firstSeen": "2026-12-25T02:47Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Sam's Club"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Sam's Club",
+    "item": "ホリデークッキー",
+    "when": "〜12/24(木)",
+    "cond": "買い物中",
+    "what": "無料クッキー",
+    "where": "Sam's Club"
+   },
+   "ja": "ホリデークッキー",
+   "jaVia": "gemini",
+   "date": "2026-12-24"
   },
   {
    "id": "d9a865db3b78",
@@ -3122,13 +3195,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Lowes.comでMr. Beastビルダーキットが3.72ドルから（通常価格14.98ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Lowes.comでMr. Beastビルダーキットが3.72ドルから（通常価格14.98ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d38bed42060d",
@@ -3154,13 +3229,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "iRobotルンバプラス掃除機＆モップがSamsClub.comでわずか359ドル（通常価格480ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Sam's Club",
-    "item": "",
+    "item": "iRobotルンバプラス掃除機＆モップがSamsClub.comでわずか359ドル（通常価格480ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9706f8bbcbf3",
@@ -3186,13 +3263,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Softsoapリキッドハンドソープ6個セットがAmazonで送料込みわずか$4.84（通常価格$11）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Softsoapリキッドハンドソープ6個セットがAmazonで送料込みわずか$4.84（通常価格$11）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "56ab702d6324"
   },
   {
@@ -3219,13 +3298,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ターゲットでBruMateのタンブラーとボトルが40%オフ（直前のおすすめギフト）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ターゲットでBruMateのタンブラーとボトルが40%オフ（直前のおすすめギフト）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "14be76df3ad1",
@@ -3251,13 +3332,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Eyriphyの本革スエードスリッパがAmazonでたったの$19.xx（通常価格$60）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Eyriphyの本革スエードスリッパがAmazonでたったの$19.xx（通常価格$60）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9dc2c7669b4b",
@@ -3283,13 +3366,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "シック ハイドロシルク タッチアップ ダーマプレーニングツール、3本入りが送料込みでわずか$3.07！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "シック ハイドロシルク タッチアップ ダーマプレーニングツール、3本入りが送料込みでわずか$3.07！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "24f2c1faa6a1"
   },
   {
@@ -3316,49 +3401,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "LISEN 100W 3ポートGaN USB-Cウォールチャージャー + 240Wケーブルが23.99ドル（通常価格60ドル！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "LISEN 100W 3ポートGaN USB-Cウォールチャージャー + 240Wケーブルが23.99ドル（通常価格60ドル！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "d23d991c9a9e",
-   "title": "Attorney General Paxton Secures $75 Million Settlement with Roblox to Protect Children from Online Exploitation by Requiring Sweeping Child Safety Reforms",
-   "link": "https://wtaw.com/attorney-general-paxton-secures-75-million-settlement-with-roblox-to-protect-children-from-online-exploitation-by-requiring-sweeping-child-safety-reforms/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-23T18:00Z",
-   "firstSeen": "2026-12-24T18:47Z",
-   "expires": null,
-   "thumb": "https://wtaw.com/wp-content/uploads/2026/08/KenPaxtonLogo-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Roblox社と和解金7500万ドルの合意",
-   "jaVia": "gemini-ev",
-   "sum": {
-    "store": "テキサス州オースティン",
-    "item": "Roblox社と和解金7500万ドルの合意",
-    "when": "2026-12-23",
-    "cond": "子供の安全保護対策",
-    "what": "Roblox和解",
-    "where": "テキサス州"
-   },
-   "date": null
+   }
   },
   {
    "id": "6ea9ef090e5a",
@@ -3384,13 +3435,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonで充電ケーブルのマルチパックが3.99ドルから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonで充電ケーブルのマルチパックが3.99ドルから",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b0ba28cc93ca",
@@ -3416,13 +3469,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Spindriftスパークリングウォーター24本パックがAmazonで送料込みわずか$9.77",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Spindriftスパークリングウォーター24本パックがAmazonで送料込みわずか$9.77",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "7bfa2e7aab1e",
@@ -3448,13 +3503,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "お気に入りのLunakaiビタミンが、お得な価格で手に入ります！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "お気に入りのLunakaiビタミンが、お得な価格で手に入ります！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2cc48eab6c4e",
@@ -3480,13 +3537,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "USB-C急速充電ケーブル2本セットがわずか$4.99！{クリスマスプレゼントのアイデア}",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "USB-C急速充電ケーブル2本セットがわずか$4.99！{クリスマスプレゼントのアイデア}",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e6952f844596",
@@ -3855,13 +3914,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "TGIフライデーズのお得情報 | 3コースのお食事を11.99ドルから！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "TGI Fridays",
-    "item": "",
+    "item": "TGIフライデーズのお得情報 | 3コースのお食事を11.99ドルから！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9fc1cf5ee20b",
@@ -4442,13 +4503,15 @@
    "gift": {
     "grocery": false
    },
+   "date": null,
+   "ja": "Target.comでギフトカードが割引価格に | ドミノ・ピザ、ファンダンゴ、H&Mなど",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target・Domino's",
-    "item": "",
+    "item": "Target.comでギフトカードが割引価格に | ドミノ・ピザ、ファンダンゴ、H&Mなど",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "1118da938978",
@@ -4474,13 +4537,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreensのカスタムメタルフォトプリントがたったの$24（通常価格 60ドル）| クリスマス直前のギフトに！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreensのカスタムメタルフォトプリントがたったの$24（通常価格 60ドル）| クリスマス直前のギフトに！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "1489e4712444",
@@ -4506,13 +4571,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Cashstar：ベストバイのeギフトカードが5%オフ（ギフトカードの購入上限額は500ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Best Buy",
-    "item": "",
+    "item": "Cashstar：ベストバイのeギフトカードが5%オフ（ギフトカードの購入上限額は500ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "fe2b623ee086",
@@ -4538,13 +4605,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "WalmartでDearfoamsのメンズスリッパがなんと6ドル！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "WalmartでDearfoamsのメンズスリッパがなんと6ドル！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b86ea32b10a9",
@@ -4573,13 +4642,15 @@
    "gift": {
     "grocery": false
    },
+   "date": null,
+   "ja": "レアなUlta Beautyギフトカードのお得情報：75ドルのギフトカードが67.50ドルで手に入ります！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Ulta",
-    "item": "",
+    "item": "レアなUlta Beautyギフトカードのお得情報：75ドルのギフトカードが67.50ドルで手に入ります！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "48df63075d61",
@@ -4605,13 +4676,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマート – クリスマスツリーの大セール、驚きの価格",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマート – クリスマスツリーの大セール、驚きの価格",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "70a71d7c2268",
@@ -4637,13 +4710,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "SamsClub.comのアクリル製ゲームが50%オフ（定番の人気ゲームがクールにアレンジ！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Sam's Club",
-    "item": "",
+    "item": "SamsClub.comのアクリル製ゲームが50%オフ（定番の人気ゲームがクールにアレンジ！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "72a113ec1491",
@@ -9346,6 +9421,39 @@
     "when": "",
     "cond": ""
    },
+   "date": null
+  },
+  {
+   "id": "1bac74e04a7d",
+   "title": "Squirrel Brand Sweet Brown Butter Cashews, 3.5 Ounces Resealable Bag only $2.40 shipped!",
+   "link": "https://moneysavingmom.com/squirrel-brand-sweet-brown-butter-cashews-deal/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-22T13:03Z",
+   "firstSeen": "2026-12-25T02:47Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/01/Squirrel-Brand-Sweet-Brown-Butter-Cashews-3.5-Ounces-Resealable-Bag.jpg",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "dup": "5e713247814a",
    "date": null
   },
   {
@@ -17882,7 +17990,8 @@
     "item": "子供用マグネットブロックセットがAmazonでたったの$9.90（通常価格$23）",
     "when": "",
     "cond": "子ども向け"
-   }
+   },
+   "dup": "80a9ec23712c"
   },
   {
    "id": "d53e33421d6d",
@@ -19325,6 +19434,45 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "13f0f22198f9",
+   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
+   "link": "https://hip2save.com/deals/michaels-kids-classes/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-18T14:20Z",
+   "firstSeen": "2026-12-25T02:47Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Michaels"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": null
+   },
+   "sum": {
+    "store": "Michaels",
+    "item": "クッキーデコ体験",
+    "when": "12/19(土)",
+    "cond": "予約不要",
+    "what": "無料体験",
+    "where": "Michaels"
+   },
+   "ja": "クッキーデコ体験",
+   "jaVia": "gemini",
+   "date": "2026-12-19"
   },
   {
    "id": "9d171173cbba",
@@ -20833,7 +20981,8 @@
     "item": "Amazon Music Unlimitedの3か月無料トライアル！（毎月無料のオーディオブック1冊を含む！）",
     "when": "",
     "cond": ""
-   }
+   },
+   "dup": "3444edb9cc3c"
   },
   {
    "id": "610bd089a496",
@@ -22182,8 +22331,7 @@
     "item": "Amazon Music Unlimited 3か月無料トライアル＋無料オーディオブック（通常月額$13）",
     "when": "",
     "cond": ""
-   },
-   "dup": "316f1d41b955"
+   }
   },
   {
    "id": "4b7f937dafbb",
@@ -23622,44 +23770,6 @@
     "when": "",
     "cond": ""
    },
-   "date": null
-  },
-  {
-   "id": "aa9da84f6eb7",
-   "title": "Cinnabon Deals | Free MiniBon for Microsoft Rewards Members!",
-   "link": "https://thefreebieguy.com/cinnabon-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-16T23:30Z",
-   "firstSeen": "2026-12-17T00:08Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Cinnabon-Free-MiniBon-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Cinnabon"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Cinnabon",
-    "item": "Microsoft Rewards会員はCinnabonのMiniBon無料",
-    "cond": "Microsoft Rewards会員",
-    "what": "ミニボン無料",
-    "where": "Cinnabon"
-   },
-   "ja": "Microsoft Rewards会員はCinnabonのMiniBon無料",
-   "jaVia": "claude",
    "date": null
   },
   {
@@ -29491,8 +29601,7 @@
     "item": "Squirrel Brandのスイートブラウンバターカシューナッツがたったの$2.xx | AmazonでベストセラーNo.1！",
     "when": "",
     "cond": ""
-   },
-   "dup": "c34b1ac1856f"
+   }
   },
   {
    "id": "fac11fceb0ec",
@@ -31206,7 +31315,8 @@
     "item": "24ピースのカトラリーセットがAmazonでたったの$12.98（通常価格$26）",
     "when": "",
     "cond": ""
-   }
+   },
+   "dup": "80a9ec23712c"
   },
   {
    "id": "dd9932e2c55b",
@@ -37039,8 +37149,7 @@
     "item": "LEDレッドライトセラピーマスクがAmazonで送料込みわずか$26.99",
     "when": "",
     "cond": ""
-   },
-   "dup": "dc2a160ad84e"
+   }
   },
   {
    "id": "eb2c4f9f7708",
@@ -37795,8 +37904,7 @@
     "item": "マグネットタイル32ピースセットがAmazonでたったの$10.xx（通常価格$25）",
     "when": "",
     "cond": ""
-   },
-   "dup": "e18440c48f34"
+   }
   },
   {
    "id": "c4a61a0047cf",
@@ -41179,142 +41287,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "43bbc94b0896",
-   "title": "VIZIO 50-inch Smart TV Just $187 Shipped on Walmart.com (Reg. $298)!",
-   "link": "https://hip2save.com/deals/vizio-4k-smart-tv/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T02:35Z",
-   "firstSeen": "2026-12-10T03:09Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/VIZIO-TV-Lifestyle-Image.jpeg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 37,
-   "price": 187.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "VIZIO 50インチスマートテレビがWalmart.comで送料込みわずか187ドル（通常価格298ドル）！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "VIZIO 50インチスマートテレビがWalmart.comで送料込みわずか187ドル（通常価格298ドル）！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "adf7f48478de",
-   "title": "Christmas Dinner Made Easy! Grab Knorr Bouillon at Walmart",
-   "link": "https://hip2save.com/deals/savings-walmart-knorr/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T02:20Z",
-   "firstSeen": "2026-12-10T03:09Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Knorr-products-.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "クリスマスディナーが簡単に！ウォルマートでKnorrブイヨンをゲット",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "クリスマスディナーが簡単に！ウォルマートでKnorrブイヨンをゲット",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "3f01f516753b",
-   "title": "$45 Digital Costco Shop Card w/ New Membership",
-   "link": "https://hip2save.com/deals/costco-membership/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T02:00Z",
-   "firstSeen": "2026-12-10T03:09Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2023/12/costco-card.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Costco"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "新規会員登録で45ドルのデジタルコストコショップカード",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Costco",
-    "item": "新規会員登録で45ドルのデジタルコストコショップカード",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "307f7f4eb677",
-   "title": "Air Wick Essential Mist Oil Air Freshener Diffuser Device Only $2.xx on Amazon (Reg $10)",
-   "link": "https://thefreebieguy.com/air-wick-essential-mist-diffuser-device/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T00:47Z",
-   "firstSeen": "2026-12-10T03:09Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/air-wick-840x630.png",
-   "hot": true,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 80,
-   "price": 2.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Air Wickエッセンシャルミストオイル芳香剤ディフューザー本体がAmazonでわずか$2.xx（通常価格$10）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Air Wickエッセンシャルミストオイル芳香剤ディフューザー本体がAmazonでわずか$2.xx（通常価格$10）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
   },
   {
    "id": "633f472600fc",
