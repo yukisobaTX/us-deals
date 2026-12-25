@@ -232,6 +232,13 @@ def is_pure_free(x):
     return not NEEDS_PURCHASE_RE.search(x["title"]) and "購入" not in cond and "購入" not in (x.get("ja") or "")
 
 
+def since_of(state, now=None):
+    """新着の起点。前回の送信から。長く送れなかったあとも、メールが長くなりすぎないよう3日前までにする。"""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    iso = lambda days: (now - dt.timedelta(days=days)).isoformat(timespec="minutes").replace("+00:00", "Z")  # noqa: E731
+    return max(state["lastSent"], iso(3)) if state.get("lastSent") else iso(1)
+
+
 def build(items, since, site):
     """前日 18 時の1通。基準日(明日)の無料情報、それ以降は短文(詳細はサイト)。
     以下の today / t_iso は「基準日 = 明日」を指す(今日の分は載せない。10/31 本人指定)。"""
@@ -372,7 +379,7 @@ def main():
         print("skip: 今日は送信済み")
         return
     data = json.loads(DEALS.read_text())
-    since = state.get("lastSent") or (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=1)).isoformat(timespec="minutes").replace("+00:00", "Z")
+    since = since_of(state)
     title, body, n = build(data["items"], since, os.environ.get("SITE_URL", ""))
     if data.get("errors"):
         body += "\n\n⚠️ 取得できなかった情報源: " + " / ".join(data["errors"])
