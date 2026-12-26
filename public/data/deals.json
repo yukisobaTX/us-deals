@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26T05:57Z",
- "count": 1103,
+ "updated": "2026-12-26T13:11Z",
+ "count": 1105,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 4
+   "added": 6
   },
   "h2s-free": {
    "read": 100,
-   "added": 18
+   "added": 19
   },
   "doc": {
    "read": 15,
@@ -24,7 +24,7 @@
   },
   "tfg": {
    "read": 40,
-   "added": 2
+   "added": 6
   },
   "mws": {
    "read": 20,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 1
+   "added": 0
   },
   "cstx": {
    "read": 5,
@@ -56,15 +56,188 @@
   },
   "ja": {
    "gemini": 0,
-   "geminiEvent": 0,
+   "geminiEvent": 1,
    "mymemory": 25,
-   "geminiToday": 9,
+   "geminiToday": 2,
    "model": "gemini-flash-latest",
-   "geminiError": "HTTP Error 429: Too Many Requests {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai"
+   "geminiError": "HTTP Error 503: Service Unavailable {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "d2df97a4cd6d",
+   "title": "Arby’s Specials & Coupons | BOGO Free Sandwiches through 12/27!",
+   "link": "https://thefreebieguy.com/arbys-specials-coupons/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-26T13:00Z",
+   "firstSeen": "2026-12-26T13:11Z",
+   "expires": "2026-12-27",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/kendall-arbys-store-and-bag-img-840x630.png",
+   "hot": true,
+   "stores": [
+    "Arby's"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free",
+    "bogo"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": "2026-12-27",
+    "bogo": true
+   },
+   "ja": "アービーズのお得情報とクーポン | 12月27日までサンドイッチが1つ頼むと1つ無料！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Arby's",
+    "item": "アービーズのお得情報とクーポン | 12月27日までサンドイッチが1つ頼むと1つ無料！",
+    "when": "12/27(日)",
+    "cond": ""
+   },
+   "date": "2026-12-27"
+  },
+  {
+   "id": "dd0173294b2e",
+   "title": "Target Weekly Ad Sneak Peek | We’ve Circled Our Faves!",
+   "link": "https://hip2save.com/deals/target-weekly-ad/",
+   "source": "Hip2Save",
+   "posted": "2026-12-26T12:35Z",
+   "firstSeen": "2026-12-26T13:11Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2020/07/Target-carts.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Target"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ターゲットのウィークリー広告をチラ見せ | お気に入りをマークしました！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Target",
+    "item": "ターゲットのウィークリー広告をチラ見せ | お気に入りをマークしました！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "503f65ce9de7",
+   "title": "Jif To Go Peanut Butter & Chocolate 48-Pack Just $9.xx (Reg $20)",
+   "link": "https://thefreebieguy.com/jif-to-go-peanut-butter-chocolate-amazon-deal/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-26T12:22Z",
+   "firstSeen": "2026-12-26T13:11Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/10/Jif-Peanut-Butter-Chocolate-To-Go-840x630.png",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": 55,
+   "price": 9.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Jif To Goピーナッツバター＆チョコレート48個パックがわずか$9.xx（通常価格$20）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Jif To Goピーナッツバター＆チョコレート48個パックがわずか$9.xx（通常価格$20）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "e413c1dd9c2a",
+   "title": "AirScent Coastal Blend Lemon Bergamot Sea Breeze Premium Fragrance Oil Only $3.xx on Amazon (Reg. $10)",
+   "link": "https://thefreebieguy.com/airscent-hotel-diffuser-oil-no-1014/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-26T12:16Z",
+   "firstSeen": "2026-12-26T13:11Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/03/AirScent-Hotel-Diffuser-Oil-No.-1014-840x630.png",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": 70,
+   "price": 3.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "AirScent コースタルブレンド レモンベルガモット シーブリーズ プレミアムフレグランスオイルがAmazonでわずか$3.xx（通常価格$10）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "AirScent コースタルブレンド レモンベルガモット シーブリーズ プレミアムフレグランスオイルがAmazonでわずか$3.xx（通常価格$10）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "6d1ad6612af0",
+   "title": "Krystal Deals | 31 Deals of Krystalmas Continues Through December 31",
+   "link": "https://thefreebieguy.com/krystal-deals/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-26T12:00Z",
+   "firstSeen": "2026-12-26T13:11Z",
+   "expires": "2026-12-31",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Krystal-Restaurant-TFG-840x630.png",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Krystalのお得情報 | Krystalmasの31のお得情報が12月31日まで続きます",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "Krystalのお得情報 | Krystalmasの31のお得情報が12月31日まで続きます",
+    "when": "12/31(木)まで",
+    "cond": ""
+   },
+   "date": "2026-12-31"
+  },
   {
    "id": "3369fc70f5fd",
    "title": "Speed Puzzling Competition at Wonderful Words Bookshoppe",
@@ -1247,6 +1420,43 @@
    "date": null
   },
   {
+   "id": "fb50d9860ee3",
+   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
+   "link": "https://hip2save.com/deals/sams-club-bakery/",
+   "source": "Hip2Save",
+   "posted": "2026-12-24T15:25Z",
+   "firstSeen": "2026-12-26T13:11Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Sam's Club"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "ja": "サムズクラブでお買い物中に無料のホリデー・クッキーをお楽しみいただける最終日です！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Sam's Club",
+    "item": "サムズクラブでお買い物中に無料のホリデー・クッキーをお楽しみいただける最終日です！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "d9a865db3b78",
    "title": "Free 2027 Delallo Recipe Calendar",
    "link": "https://thefreebieguy.com/free-yearly-delallo-recipe-calendar/",
@@ -2379,42 +2589,6 @@
    "date": null
   },
   {
-   "id": "052f46150aeb",
-   "title": "Sheetz Deals | FREE Coffee + Up to 70¢ Off Per Gallon on Fuel on 12/25, & More!",
-   "link": "https://thefreebieguy.com/sheetz-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-23T23:00Z",
-   "firstSeen": "2026-12-24T02:56Z",
-   "expires": "2026-12-25",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Sheetz-Deals-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-25"
-   },
-   "sum": {
-    "store": "Sheetz",
-    "item": "コーヒー無料、ガソリン最大70¢引き",
-    "when": "12/25",
-    "what": "無料コーヒー",
-    "where": "Sheetz"
-   },
-   "ja": "コーヒー無料、ガソリン最大70¢引き",
-   "jaVia": "gemini",
-   "date": "2026-12-25"
-  },
-  {
    "id": "4dc927fcb1ba",
    "title": "Outlet Extender & Surge Protector Only $8.99 on Amazon | 6 Plugs & 3 USB Ports",
    "link": "https://hip2save.com/deals/yishu-outlet-extender/",
@@ -3542,13 +3716,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
-   "ja": "パクストン司法長官、Robloxとの7,500万ドルの和解を成立させ、大規模な児童安全改革を義務付けることで児童をオンライン搾取から保護",
-   "jaVia": "mymemory",
+   "ja": "Roblox社と和解金7,500万ドルの合意",
+   "jaVia": "gemini-ev",
    "sum": {
-    "store": "",
-    "item": "パクストン司法長官、Robloxとの7,500万ドルの和解を成立させ、大規模な児童安全改革を義務付けることで児童をオンライン搾取から保護",
-    "when": "",
-    "cond": ""
+    "store": "テキサス州オースティン",
+    "item": "Roblox社と和解金7,500万ドルの合意",
+    "when": "2026-12-23",
+    "cond": "子供の安全保護対策",
+    "what": "Roblox和解",
+    "where": "テキサス州"
    },
    "date": null
   },
@@ -9843,45 +10019,6 @@
    }
   },
   {
-   "id": "24fbd62f70f5",
-   "title": "FREE Walgreens 8×10 Photo Print w/ Same-Day Pickup December 23rd-25th",
-   "link": "https://hip2save.com/deals/walgreens-free-8x10/",
-   "source": "Hip2Save",
-   "posted": "2026-12-22T12:19Z",
-   "firstSeen": "2026-12-22T16:50Z",
-   "expires": "2026-12-25",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/Walgreens-8x10-Print.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Walgreens"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-23"
-   },
-   "sum": {
-    "store": "Walgreens",
-    "item": "8×10サイズの写真プリントが無料",
-    "when": "12/23〜12/25",
-    "cond": "当日店頭受取",
-    "what": "8×10写真1枚",
-    "where": "Walgreens"
-   },
-   "ja": "8×10サイズの写真プリントが無料",
-   "jaVia": "claude",
-   "date": "2026-12-23"
-  },
-  {
    "id": "9623529a3e50",
    "title": "Physician’s Choice Digestive Enzymes, 60 Count only $9.98 shipped!",
    "link": "https://moneysavingmom.com/physicians-choice-digestive-enzymes-deal/",
@@ -12641,39 +12778,6 @@
     "store": "Amazon",
     "item": "ナーズ グミクラスターキャンディ、3オンス（12個入り）が送料込みでわずか9ドル、その他にも！",
     "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "511aa0086966",
-   "title": "Petco Hosts Free Events Every Month! Score BOGO Deals Through 12/25!",
-   "link": "https://thefreebieguy.com/free-petco-events/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-21T13:04Z",
-   "firstSeen": "2026-12-21T19:01Z",
-   "expires": "2026-12-25",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/PETCO-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free",
-    "bogo"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-25",
-   "ja": "Petcoでは毎月無料イベントを開催しています！12月25日まで1つ買うと1つ無料のセール！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "Petcoでは毎月無料イベントを開催しています！12月25日まで1つ買うと1つ無料のセール！",
-    "when": "12/25(金)まで",
     "cond": ""
    }
   },
@@ -19630,6 +19734,43 @@
    }
   },
   {
+   "id": "13f0f22198f9",
+   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
+   "link": "https://hip2save.com/deals/michaels-kids-classes/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-18T14:20Z",
+   "firstSeen": "2026-12-26T13:11Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Michaels"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": null
+   },
+   "ja": "マイケルズの無料クッキーデコレーションイベントが明日開催 – 事前登録は不要です！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Michaels",
+    "item": "マイケルズの無料クッキーデコレーションイベントが明日開催 – 事前登録は不要です！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "9d171173cbba",
    "title": "As Fairy Women’s Unlined Lace Full Coverage Underwire Minimizer Bra Only $9.xx on Amazon (Reg $27)",
    "link": "https://thefreebieguy.com/as-fairy-minimizer-bra/",
@@ -19935,43 +20076,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "98784d1adc08",
-   "title": "Score 500 Free Dell Rewards Points This Week!",
-   "link": "https://thefreebieguy.com/free-dell-rewards/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-18T12:44Z",
-   "firstSeen": "2026-12-18T16:16Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Dell-Logo-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Dell",
-    "item": "今週、Dell Rewardsの500ポイントが無料",
-    "when": "今週",
-    "cond": "会員限定",
-    "what": "500pt無料",
-    "where": "Dell"
-   },
-   "date": null,
-   "ja": "今週、Dell Rewardsの500ポイントが無料",
-   "jaVia": "claude"
   },
   {
    "id": "a563ee306930",
@@ -23673,45 +23777,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "ba312b872e9b",
-   "title": "Costco.com: $100 inKind Giftcard For $64.99 (Limit 5; Valid 12/16-12/25)",
-   "link": "https://www.doctorofcredit.com/costco-100-inkind-giftcard-for-69-99/",
-   "source": "Doctor of Credit",
-   "posted": "2026-12-16T21:40Z",
-   "firstSeen": "2026-12-17T00:08Z",
-   "expires": "2026-12-25",
-   "thumb": null,
-   "hot": false,
-   "stores": [
-    "Costco"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "gc"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "gift": {
-    "grocery": true
-   },
-   "ja": "inKindギフトカード$100分が$64.99",
-   "jaVia": "claude",
-   "sum": {
-    "store": "Costco",
-    "item": "inKindギフトカード$100分が$64.99",
-    "when": "12/16〜12/25",
-    "cond": "上限5枚",
-    "what": "$100を$64.…",
-    "where": "Costco.com"
-   },
-   "date": "2026-12-16"
   },
   {
    "id": "4a538c335977",
