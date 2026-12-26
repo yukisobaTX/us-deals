@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-25T19:52Z",
- "count": 1122,
+ "updated": "2026-12-26T00:03Z",
+ "count": 1110,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 4
+   "added": 8
   },
   "h2s-free": {
    "read": 100,
-   "added": 18
+   "added": 19
   },
   "doc": {
    "read": 15,
@@ -55,15 +55,96 @@
    "added": 0
   },
   "ja": {
-   "gemini": 15,
-   "geminiEvent": 1,
-   "mymemory": 25,
-   "geminiToday": 6,
-   "model": "gemini-flash-latest"
+   "gemini": 17,
+   "geminiEvent": 0,
+   "mymemory": 0,
+   "geminiToday": 7,
+   "model": "gemini-flash-latest",
+   "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "3369fc70f5fd",
+   "title": "Speed Puzzling Competition at Wonderful Words Bookshoppe",
+   "link": "https://www.destinationbryan.com/events/puzzling-for-a-purpose-speed-puzzling-competition/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-25T23:32Z",
+   "firstSeen": "2026-12-25T23:32Z",
+   "expires": "2027-01-09",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2027-01-09",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Wonderful Words Bookshoppe",
+    "item": "4人1組でジグソーパズルの速さを競うチャリティ大会",
+    "when": "1/9(土) 18:30",
+    "cond": "1チーム$100・先着12組・要予約",
+    "what": "パズル早解き大会",
+    "where": "Wonderful Words"
+   },
+   "ja": "4人1組でジグソーパズルの速さを競うチャリティ大会",
+   "jaVia": "claude-ev",
+   "date": "2027-01-09",
+   "freebie": null
+  },
+  {
+   "id": "eb50085b8051",
+   "title": "Pack Fresh Card Show Vol. 6",
+   "link": "https://www.destinationbryan.com/events/pack-fresh-card-show-vol-6/",
+   "source": "Destination Bryan",
+   "posted": "2026-12-25T23:32Z",
+   "firstSeen": "2026-12-25T23:32Z",
+   "expires": "2027-01-10",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2027-01-10",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Brazos Center",
+    "item": "ポケモン・スポーツなど100卓以上のトレカ売買・交換会",
+    "when": "1/10(日) 11〜17時",
+    "cond": "入場無料(10時からの先行入場は$15)",
+    "what": "トレカ展示即売会",
+    "where": "Brazos Center"
+   },
+   "ja": "ポケモン・スポーツなど100卓以上のトレカ売買・交換会",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2027-01-10",
+   "freebie": null
+  },
   {
    "id": "baf04dd88162",
    "title": "Birthday Freebies 2026: 197 Places for Free Food, Gifts & Deals",
@@ -1166,6 +1247,45 @@
    "date": null
   },
   {
+   "id": "fb50d9860ee3",
+   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
+   "link": "https://hip2save.com/deals/sams-club-bakery/",
+   "source": "Hip2Save",
+   "posted": "2026-12-24T15:25Z",
+   "firstSeen": "2026-12-26T00:03Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Sam's Club"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Sam’s Club",
+    "item": "ホリデークッキー無料",
+    "when": "2026-12-24",
+    "cond": "買い物中",
+    "what": "無料クッキー",
+    "where": "Sam’s Club"
+   },
+   "ja": "ホリデークッキー無料",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
    "id": "d9a865db3b78",
    "title": "Free 2027 Delallo Recipe Calendar",
    "link": "https://thefreebieguy.com/free-yearly-delallo-recipe-calendar/",
@@ -1475,6 +1595,38 @@
     "when": "",
     "cond": ""
    }
+  },
+  {
+   "id": "043d76f87c59",
+   "title": "NEW Snack & Drink Deals on Amazon | Prices Start UNDER $1!",
+   "link": "https://thefreebieguy.com/amazon-snack-drink-deals/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-24T14:21Z",
+   "firstSeen": "2026-12-26T00:03Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Best-Amazon-Snack-Deals-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "6908eddefb48",
@@ -1819,6 +1971,38 @@
    }
   },
   {
+   "id": "5f9652aca614",
+   "title": "Amazon Grocery 32oz Broth JUST $1 Shipped",
+   "link": "https://hip2save.com/deals/amazon-grocery-broth/",
+   "source": "Hip2Save",
+   "posted": "2026-12-24T04:40Z",
+   "firstSeen": "2026-12-26T00:03Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Amazon-Grocery-Chicken-Broth-Display.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "b1576c6cf354",
    "title": "Blackstone Griddle Cover Just $20.99 on Amazon & Walmart",
    "link": "https://hip2save.com/deals/blackstone-griddle-cover/",
@@ -1958,6 +2142,38 @@
    "dup": "53a32a2dfc18"
   },
   {
+   "id": "fc67c4d38b11",
+   "title": "Up to 55% Off Sony Headphones & Earbuds on Amazon | Easy Gifts from $34 Shipped!",
+   "link": "https://hip2save.com/deals/sony-headphones/",
+   "source": "Hip2Save",
+   "posted": "2026-12-24T01:20Z",
+   "firstSeen": "2026-12-26T00:03Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sony-over-ear-headphones-XM4C.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 55,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "f7e39c2a2e30",
    "title": "Walmart Has the Prettiest Bath Gift Sets From $3 + Same-Day Pickup & Delivery!",
    "link": "https://hip2save.com/deals/lulu-bath-body-gift-sets/",
@@ -2093,6 +2309,38 @@
     "when": "1/25(月)まで",
     "cond": ""
    }
+  },
+  {
+   "id": "6cd21a546ddd",
+   "title": "Mini Water Bottle Lip Balm Holder Keychain Only $7.99 on Amazon",
+   "link": "https://hip2save.com/deals/bottle-keychain-lip-balm-holder/",
+   "source": "Hip2Save",
+   "posted": "2026-12-24T00:40Z",
+   "firstSeen": "2026-12-26T00:03Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/amazon-bottle-keychain.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
   },
   {
    "id": "3d2153bea910",
@@ -3301,42 +3549,6 @@
     "item": "LISEN 100W 3ポートGaN USB-Cウォールチャージャー + 240Wケーブルが23.99ドル（通常価格60ドル！）",
     "when": "",
     "cond": ""
-   }
-  },
-  {
-   "id": "d23d991c9a9e",
-   "title": "Attorney General Paxton Secures $75 Million Settlement with Roblox to Protect Children from Online Exploitation by Requiring Sweeping Child Safety Reforms",
-   "link": "https://wtaw.com/attorney-general-paxton-secures-75-million-settlement-with-roblox-to-protect-children-from-online-exploitation-by-requiring-sweeping-child-safety-reforms/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-23T18:00Z",
-   "firstSeen": "2026-12-25T06:07Z",
-   "expires": null,
-   "thumb": "https://wtaw.com/wp-content/uploads/2026/08/KenPaxtonLogo-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "州司法長官とRobloxが$7,500万で和解、子供の安全対策を強化へ",
-   "jaVia": "claude-ev",
-   "sum": {
-    "store": "テキサス州司法長官",
-    "item": "州司法長官とRobloxが$7,500万で和解、子供の安全対策を強化へ",
-    "when": "2026-12-23",
-    "cond": "子供の安全保護対策",
-    "what": "Roblox和解",
-    "where": "テキサス州"
    }
   },
   {
@@ -5658,7 +5870,7 @@
     "子供向け"
    ],
    "family": true,
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "freebie": null
   },
   {
@@ -11739,7 +11951,8 @@
     "item": "ヴァセリン・リップセラピー・ホリデーギフトセット（5個入り）がAmazonでたったの$9.xx（通常価格$18）",
     "when": "",
     "cond": ""
-   }
+   },
+   "dup": "3dce91bee00d"
   },
   {
    "id": "99cad5cf5ef4",
@@ -15728,8 +15941,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "199ed7032471"
+   "date": null
   },
   {
    "id": "c7b4f157952a",
@@ -17357,8 +17569,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "199ed7032471"
+   "date": null
   },
   {
    "id": "6fed9667fe53",
@@ -18729,8 +18940,7 @@
    },
    "date": null,
    "ja": "クリスマスツリー",
-   "jaVia": "gemini",
-   "dup": "6b2ffa5c2f77"
+   "jaVia": "gemini"
   },
   {
    "id": "f91ccaae5cc4",
@@ -19419,6 +19629,45 @@
    }
   },
   {
+   "id": "13f0f22198f9",
+   "title": "Michaels FREE Cookie Decorating Event Tomorrow – No Registration Required!",
+   "link": "https://hip2save.com/deals/michaels-kids-classes/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-18T14:20Z",
+   "firstSeen": "2026-12-26T00:03Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cookie-Decorating.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Michaels"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": null
+   },
+   "sum": {
+    "store": "Michaels",
+    "item": "クッキーデコレーション体験",
+    "when": "2026-12-19",
+    "cond": "予約不要",
+    "what": "無料イベント",
+    "where": "Michaels"
+   },
+   "ja": "クッキーデコレーション体験",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
    "id": "9d171173cbba",
    "title": "As Fairy Women’s Unlined Lace Full Coverage Underwire Minimizer Bra Only $9.xx on Amazon (Reg $27)",
    "link": "https://thefreebieguy.com/as-fairy-minimizer-bra/",
@@ -20072,40 +20321,6 @@
    "date": null
   },
   {
-   "id": "1f44bc201559",
-   "title": "FREE 2-Hour Holiday Cleaning Checklist!",
-   "link": "https://moneysavingmom.com/free-2-hour-holiday-cleaning-checklist/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-17T22:00Z",
-   "firstSeen": "2026-12-17T22:49Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2024/11/FREE-2-Hour-Holiday-Cleaning-Checklist.jpg",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "item": "2時間でできるホリデー大掃除チェックリスト無料",
-    "what": "掃除リスト",
-    "where": "オンライン"
-   },
-   "ja": "2時間でできるホリデー大掃除チェックリスト無料",
-   "jaVia": "claude",
-   "date": null
-  },
-  {
    "id": "b2f1794bbb3c",
    "title": "Cute Animal Magnetic Letters 78-Piece Set Just $6.99 Shipped w/ Amazon Prime",
    "link": "https://hip2save.com/deals/jupitearth-animal-magnetic-letters/",
@@ -20718,44 +20933,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "58340130a2ba",
-   "title": "Dave’s Hot Chicken Deals | FREE Top-Loaded Peppermint Oreo Shake w/ Any Purchase!",
-   "link": "https://thefreebieguy.com/daves-hot-chicken-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-17T20:00Z",
-   "firstSeen": "2026-12-17T22:49Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Daves-Hot-Chicken-Free-Top-Loaded-Peppermint-Oreo-Shake-with-Any-Purchase-thefreebieguy--840x630.png",
-   "hot": true,
-   "stores": [
-    "Dave's Hot Chicken"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Dave's Hot Chicken",
-    "item": "ミントオレオシェイク",
-    "cond": "商品購入",
-    "what": "無料シェイク",
-    "where": "Dave's Hot Chicken"
-   },
-   "ja": "ミントオレオシェイク",
-   "jaVia": "gemini",
-   "date": null
   },
   {
    "id": "29ba23ae0326",
@@ -26763,7 +26940,7 @@
     "スポーツ"
    ],
    "family": true,
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "freebie": null
   },
   {
@@ -32293,8 +32470,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "39cb6906a06f"
+   "date": null
   },
   {
    "id": "4d619f35225b",
@@ -33051,47 +33227,6 @@
     "item": "すごい！Amazon Essentialsのジーンズが送料込みでたったの$5.99",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "2e48f2b93eef",
-   "title": "(12/14) Dollar General: 20% Off Giftcards For DoorDash & More",
-   "link": "https://www.doctorofcredit.com/12-14-dollar-general-20-off-giftcards-for-doordash-more/",
-   "source": "Doctor of Credit",
-   "posted": "2026-12-13T19:51Z",
-   "firstSeen": "2026-12-14T00:58Z",
-   "expires": null,
-   "thumb": null,
-   "hot": false,
-   "stores": [
-    "Dollar General",
-    "DoorDash"
-   ],
-   "cats": [
-    "home",
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 20,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "gift": {
-    "grocery": false
-   },
-   "ja": "DoorDashなどのギフトカードが20%オフ",
-   "jaVia": "claude",
-   "sum": {
-    "store": "Dollar General",
-    "item": "DoorDashなどのギフトカードが20%オフ",
-    "when": "12/14",
-    "cond": "",
-    "what": "2割引",
-    "where": "Dollar General"
    },
    "date": null
   },
@@ -37678,8 +37813,7 @@
     "item": "Targetの抽選に参加して、今後のポケモンカードのドロップのチャンスを手にしましょう",
     "when": "",
     "cond": ""
-   },
-   "dup": "b022a31da48a"
+   }
   },
   {
    "id": "c62d49299bef",
@@ -38022,40 +38156,6 @@
    "date": null
   },
   {
-   "id": "c6a2f2563996",
-   "title": "SweeTARTS Original Candy 10-Pack Only $7.xx on Amazon (Reg. $16)",
-   "link": "https://thefreebieguy.com/sweetarts-original-candy/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T22:45Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/SweeTARTS-Original-Candy-10-Pack-840x630.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 56,
-   "price": 7.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "SweeTARTSオリジナルキャンディ10個パックがAmazonでたったの$7.xx（通常価格$16）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "SweeTARTSオリジナルキャンディ10個パックがAmazonでたったの$7.xx（通常価格$16）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
    "id": "1d9efd8ac8cd",
    "title": "Free Museum Admissions for Bank of America Customers on January 2-3!",
    "link": "https://thefreebieguy.com/free-museum-admission-for-bank-of-america-customers/",
@@ -38091,450 +38191,6 @@
    "ja": "対象美術館・博物館の入場料",
    "jaVia": "gemini",
    "date": "2027-01-02"
-  },
-  {
-   "id": "1675b91a87d8",
-   "title": "Telena Crossbody Bag only $14.99!",
-   "link": "https://moneysavingmom.com/telena-crossbody-bag-cute/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T21:54Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/08/Crossbody-630x480.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "テレナ・クロスボディバッグがたったの$14.99！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "テレナ・クロスボディバッグがたったの$14.99！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "297157c74c3e",
-   "title": "Mini Magnetic Tiles 60-Count Only $10.xx on Amazon (Reg. $30)",
-   "link": "https://thefreebieguy.com/soyee-magnetic-tiles/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T21:11Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/02/magnetic-tile-set-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 67,
-   "price": 10.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ミニマグネットタイル60個入りがAmazonでわずか$10.xx（通常価格$30）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ミニマグネットタイル60個入りがAmazonでわずか$10.xx（通常価格$30）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "229329806762",
-   "title": "Vacplus Toilet Bowl Cleaner Tablets 12-Pack Only $3.82 Shipped on Amazon",
-   "link": "https://hip2save.com/deals/vacplus-toilet-bowl-cleaner/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T21:05Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/06/vacplus-toilet-bowl-cleaner.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Vacplusトイレ用洗浄剤タブレット12個パックがAmazonで送料込みわずか$3.82",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Vacplusトイレ用洗浄剤タブレット12個パックがAmazonで送料込みわずか$3.82",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "84ffefe5a557",
-   "title": "Bluetooth Beanies Only $8.99 on Amazon | Listen to Music, Audiobooks, & More",
-   "link": "https://hip2save.com/deals/amazon-bluetooth-beanie/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T21:00Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Bluetooth-Beanie.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "AmazonでBluetoothビーニーがたったの$8.99 | 音楽、オーディオブックなどを聴こう",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "AmazonでBluetoothビーニーがたったの$8.99 | 音楽、オーディオブックなどを聴こう",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "8a94d850080d",
-   "title": "Grace & Stella Under Eye Patches Variety Pack Only $15.xx on Amazon (Reg. $32)",
-   "link": "https://thefreebieguy.com/grace-stella-under-eye-patches-variety-pack/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T20:46Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/grace-stella-Under-Eye-Patches-Variety-Pack-840x630.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 53,
-   "price": 15.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Grace & StellaのアイパッチバラエティパックがAmazonでたったの$15.xx（通常価格$32）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Grace & StellaのアイパッチバラエティパックがAmazonでたったの$15.xx（通常価格$32）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "2509903346c0",
-   "title": "Trader Joe’s $2.99 Micro Tote Has a Shopping Bag Inside (Fun Stocking Stuffer Idea!)",
-   "link": "https://hip2save.com/deals/trader-joes-micro-totes/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T20:40Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2024/12/trader-joes-micro-totes.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Trader Joe's"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "トレーダー・ジョーズの2.99ドルのマイクロトートバッグには、ショッピングバッグが入っています（楽しいクリスマスプレゼントのアイデア！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Trader Joe's",
-    "item": "トレーダー・ジョーズの2.99ドルのマイクロトートバッグには、ショッピングバッグが入っています（楽しいクリスマスプレゼントのアイデア！）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "631b9faae3fe",
-   "title": "Earmuffs & Gloves Sets from $7.49 on Amazon (Reg. $15)",
-   "link": "https://hip2save.com/deals/amazon-earmuffs/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T20:35Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/TOBEHIGHER-CHUANGLI-earmuffs-and-glove-set-lifestlye-image.jpeg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": 7.49,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Amazonでイヤーマフ＆手袋セットが7.49ドルから（通常価格15ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonでイヤーマフ＆手袋セットが7.49ドルから（通常価格15ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "ceb6956e2f1a",
-   "title": "*HOT* Melissa and Doug 21-Piece Wooden Pretend Food Set just $12.57, plus more!",
-   "link": "https://moneysavingmom.com/huge-savings-on-melissa-and-doug-toys/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T20:30Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/09/Melissa-Doug-Food-Groups-21-Wooden-Pieces-and-4-Crates.jpg",
-   "hot": false,
-   "stores": [
-    "Walmart",
-    "Amazon"
-   ],
-   "cats": [
-    "grocery",
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "*大人気* Melissa & Doug 木製おままごと食品セット21ピースがわずか$12.57、その他も！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart・Amazon",
-    "item": "*大人気* Melissa & Doug 木製おままごと食品セット21ピースがわずか$12.57、その他も！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "738e6088257f",
-   "title": "Kids Toy Storage Organizer with 12 Bins & 6 Shelves Just $64.xx on Amazon (Reg. $120)",
-   "link": "https://thefreebieguy.com/etitlly-kids-toy-storage-organizer/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-10T20:23Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Kids-Toy-Storage-Organizer--840x630.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 47,
-   "price": 64.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "子ども用おもちゃ収納オーガナイザー（ボックス12個＆棚6段）がAmazonでたったの$64.xx（通常価格$120）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "子ども用おもちゃ収納オーガナイザー（ボックス12個＆棚6段）がAmazonでたったの$64.xx（通常価格$120）",
-    "when": "",
-    "cond": "子ども向け"
-   },
-   "date": null
-  },
-  {
-   "id": "3870e94cac39",
-   "title": "TWO L’Oreal Collagen Moisturizers Only $7 at Walgreens (Reg. $24)",
-   "link": "https://hip2save.com/deals/loreal-moisturizer/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T20:05Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/02/Loreal-Collagen-Moisturizers-in-Walgreens-basket.jpeg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Walgreens"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 71,
-   "price": 7.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ロレアルのコラーゲン保湿クリーム2個がウォルグリーンズでたったの$7（通常価格$24）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walgreens",
-    "item": "ロレアルのコラーゲン保湿クリーム2個がウォルグリーンズでたったの$7（通常価格$24）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "4fb154ca9127",
-   "title": "KAHI Wrinkle Bounce Multi Balm Stick only $12.79 shipped!",
-   "link": "https://moneysavingmom.com/kahi-wrinkle-bounce-multi-balm-stick-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T20:01Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/05/Screenshot-2025-06-11-at-6.49.21 AM-630x463.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "KAHIリンクルバウンスマルチバームスティックが送料込みでわずか$12.79！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "KAHIリンクルバウンスマルチバームスティックが送料込みでわずか$12.79！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "73a147c23957",
-   "title": "LISEN Retractable Car Charger only $11.99!",
-   "link": "https://moneysavingmom.com/lisen-retractable-car-charger-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-10T19:57Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/09/Charger-630x629.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "LISEN格納式カーチャージャーがたったの11.99ドル！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "LISEN格納式カーチャージャーがたったの11.99ドル！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "997e9cd18109",
-   "title": "Lowe’s Essentials Clothes Hangers 10-Pack ONLY $1.50 Shipped (Just 15¢ Each!)",
-   "link": "https://hip2save.com/deals/lowes-essentials-clothes-hangers/",
-   "source": "Hip2Save",
-   "posted": "2026-12-10T19:55Z",
-   "firstSeen": "2026-12-11T09:45Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Lowes-Essentials-Black-Plastic-Clothes-Hanger-10-Pack.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Lowe’s Essentialsの衣類ハンガー10本セットが送料込みでわずか1.50ドル（1本あたりわずか15セント！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Lowe's",
-    "item": "Lowe’s Essentialsの衣類ハンガー10本セットが送料込みでわずか1.50ドル（1本あたりわずか15セント！）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
   },
   {
    "id": "633f472600fc",
@@ -38658,84 +38314,6 @@
    "freebie": null,
    "region": "College Station",
    "family": true
-  },
-  {
-   "id": "3369fc70f5fd",
-   "title": "Speed Puzzling Competition at Wonderful Words Bookshoppe",
-   "link": "https://www.destinationbryan.com/events/puzzling-for-a-purpose-speed-puzzling-competition/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-25T23:32Z",
-   "firstSeen": "2026-12-25T23:32Z",
-   "expires": "2027-01-09",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2027-01-09",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Wonderful Words Bookshoppe",
-    "item": "4人1組でジグソーパズルの速さを競うチャリティ大会",
-    "when": "1/9(土) 18:30",
-    "cond": "1チーム$100・先着12組・要予約",
-    "what": "パズル早解き大会",
-    "where": "Wonderful Words"
-   },
-   "ja": "4人1組でジグソーパズルの速さを競うチャリティ大会",
-   "jaVia": "claude-ev",
-   "date": "2027-01-09"
-  },
-  {
-   "id": "eb50085b8051",
-   "title": "Pack Fresh Card Show Vol. 6",
-   "link": "https://www.destinationbryan.com/events/pack-fresh-card-show-vol-6/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-25T23:32Z",
-   "firstSeen": "2026-12-25T23:32Z",
-   "expires": "2027-01-10",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2027-01-10",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Brazos Center",
-    "item": "ポケモン・スポーツなど100卓以上のトレカ売買・交換会",
-    "when": "1/10(日) 11〜17時",
-    "cond": "入場無料(10時からの先行入場は$15)",
-    "what": "トレカ展示即売会",
-    "where": "Brazos Center"
-   },
-   "ja": "ポケモン・スポーツなど100卓以上のトレカ売買・交換会",
-   "jaVia": "claude-ev",
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2027-01-10"
   }
  ]
 }
