@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-27T08:52Z",
- "count": 1058,
+ "updated": "2026-12-27T16:14Z",
+ "count": 1061,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 1
+   "added": 11
   },
   "h2s-free": {
    "read": 100,
-   "added": 19
+   "added": 20
   },
   "doc": {
    "read": 15,
@@ -24,7 +24,7 @@
   },
   "tfg": {
    "read": 40,
-   "added": 0
+   "added": 11
   },
   "mws": {
    "read": 20,
@@ -55,15 +55,771 @@
    "added": 0
   },
   "ja": {
-   "gemini": 15,
+   "gemini": 18,
    "geminiEvent": 0,
-   "mymemory": 14,
-   "geminiToday": 1,
+   "mymemory": 25,
+   "geminiToday": 2,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "e4874954ee3c",
+   "title": "Best Target Sales This Week | Free $15 Gift Card With Household Purchase",
+   "link": "https://hip2save.com/deals/target-sales-this-week/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T16:12Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2021/12/Target-Household-Essentials-Deal.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Target"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free",
+    "gc"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Target",
+    "item": "$15ギフトカード",
+    "when": "今週",
+    "cond": "日用品購入",
+    "what": "無料ギフト券",
+    "where": "Target"
+   },
+   "ja": "$15ギフトカード",
+   "jaVia": "gemini",
+   "date": null
+  },
+  {
+   "id": "7c164ddc5ace",
+   "title": "Up to 50% Off IKEA Home Decor, Bedding & More",
+   "link": "https://hip2save.com/deals/ikea-sale/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T16:04Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2019/12/ikea-bedding.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "IKEA"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 50,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "IKEAのインテリア雑貨、寝具などが最大50%オフ",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "IKEA",
+    "item": "IKEAのインテリア雑貨、寝具などが最大50%オフ",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "d31b1e3f747c",
+   "title": "Cordless Leaf Blower w/ 2 Batteries Only $32.99 Shipped on Amazon (Reg. $90)",
+   "link": "https://hip2save.com/deals/amazon-cordless-leaf-blower/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T15:34Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Leaf-blower.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 63,
+   "price": 32.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "コードレス落ち葉吹き飛ばし機（バッテリー2個付き）がAmazonで送料込み32.99ドル（通常価格90ドル）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "コードレス落ち葉吹き飛ばし機（バッテリー2個付き）がAmazonで送料込み32.99ドル（通常価格90ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "d5f33e7946d7",
+   "title": "Walmart Winter Beauty Box JUST $8.98 Shipped ($27 Value)",
+   "link": "https://hip2save.com/deals/walmart-beauty-boxes/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T14:53Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/walmart-winter-beauty-box-3.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ウォルマートのウィンタービューティーボックスが送料込みでわずか$8.98（$27相当）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walmart",
+    "item": "ウォルマートのウィンタービューティーボックスが送料込みでわずか$8.98（$27相当）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "8e06390d29f3",
+   "title": "31-Piece School Supply Kit Only $10.xx on Amazon – Pencils, Glue, Markers & More!",
+   "link": "https://thefreebieguy.com/school-supply-kit/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T14:53Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/School-Supply-Kit-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "31点セットの学用品キットがAmazonでたったの$10.xx – 鉛筆、のり、マーカーなど！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "31点セットの学用品キットがAmazonでたったの$10.xx – 鉛筆、のり、マーカーなど！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "e55a4f1b80e2",
+   "title": "Care Bears x Wicked Plush from $5.xx on Amazon (Reg. $13)",
+   "link": "https://thefreebieguy.com/care-bears-x-wicked/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T14:44Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/care-bear-wicked-mini-plush-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 62,
+   "price": 5.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ケアベア x ウィキッドのぬいぐるみがAmazonで$5.xxから（通常価格$13）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "ケアベア x ウィキッドのぬいぐるみがAmazonで$5.xxから（通常価格$13）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "0f156d80289f",
+   "title": "GO! Gain Grinch Detergent & Scent Beads Just $3.xx Each on Amazon (Reg. $10)",
+   "link": "https://thefreebieguy.com/gain-grinchmas/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T14:36Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/gain-Christmas1--840x630.png",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": 70,
+   "price": 3.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "今すぐ！AmazonでGainのグリンチ洗剤と香りビーズがそれぞれわずか$3.xx（通常価格$10）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "今すぐ！AmazonでGainのグリンチ洗剤と香りビーズがそれぞれわずか$3.xx（通常価格$10）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "15e6c91e5363",
+   "title": "Up to 75% Off Michaels Christmas Clearance | Crafts, Decor & More from 40¢",
+   "link": "https://hip2save.com/deals/michaels-clearance/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T14:31Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/08/Ashland-christmas-trees.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Michaels"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 75,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Michaelsのクリスマスセール最大75%オフ | クラフト、デコレーションなど40セントから",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Michaels",
+    "item": "Michaelsのクリスマスセール最大75%オフ | クラフト、デコレーションなど40セントから",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "ce95bd4f5c05",
+   "title": "Charmin Forever Roll Starter Kit + 2 Extra Rolls Just $19.xx on Amazon (Reg. $30)",
+   "link": "https://thefreebieguy.com/charmin-forever-roll-starter-kit/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T14:23Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Charmin-Forever-Roll-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 37,
+   "price": 19.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Charmin Foreverロールスターターキット＋予備ロール2個がAmazonでわずか$19.xx（通常価格$30）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Charmin Foreverロールスターターキット＋予備ロール2個がAmazonでわずか$19.xx（通常価格$30）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "8a89f360c0ec",
+   "title": "Ozark Trail Stadium Seats Just $14.97 at Walmart (Reg $25)",
+   "link": "https://thefreebieguy.com/ozark-trail-stadium-seats/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T14:20Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/ozark-trail-stadium-seats-840x630.png",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 40,
+   "price": 14.97,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "オザークトレイルのスタジアムシートがウォルマートでわずか14.97ドル（通常価格25ドル）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walmart",
+    "item": "オザークトレイルのスタジアムシートがウォルマートでわずか14.97ドル（通常価格25ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "098efbf5e0d1",
+   "title": "Swiffer PowerMop Kit Only $16.xx on Amazon (Reg. $30)",
+   "link": "https://thefreebieguy.com/swiffer-powermop-multi-surface-mop-kit-deal-on-amazon/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T14:02Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/Swiffer-PowerMop-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 47,
+   "price": 16.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Swiffer PowerMopキットがAmazonでたったの$16.xx（通常価格$30）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Swiffer PowerMopキットがAmazonでたったの$16.xx（通常価格$30）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "a38c8867fab4",
+   "title": "Over $17 Worth of Personal Care Items Just $4 After Target Offers!",
+   "link": "https://thefreebieguy.com/target-pickup-orders/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T13:50Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Arm-Hammer-Toothpaste-840x630.png",
+   "hot": false,
+   "stores": [
+    "Target"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "17ドル相当のパーソナルケア用品が、ターゲットオファー適用後わずか4ドル！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Target",
+    "item": "17ドル相当のパーソナルケア用品が、ターゲットオファー適用後わずか4ドル！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "cf142f0b0f6a",
+   "title": "OLLY Body Wash from $3 Shipped on Amazon (Reg. $10)",
+   "link": "https://hip2save.com/deals/olly-body-wash/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T13:47Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Olly-Bright-Body-Wash-on-a-Counter.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 70,
+   "price": 3.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "OLLYボディウォッシュがAmazonで3ドルから（通常価格10ドル）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "OLLYボディウォッシュがAmazonで3ドルから（通常価格10ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "d46f96ad1795",
+   "title": "Over $50 Worth of Household Essentials Just $13.xx at Target!",
+   "link": "https://thefreebieguy.com/target-household-essentials/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T13:33Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2022/05/Household-Essentials-840x630.png",
+   "hot": false,
+   "stores": [
+    "Target"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "50ドル以上の家庭用品がターゲットでたったの13.xxドル！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Target",
+    "item": "50ドル以上の家庭用品がターゲットでたったの13.xxドル！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "da624884fe1c",
+   "title": "Cascade Dishwasher Pods 47-Count Only $8.52 Shipped on Amazon (Reg. $20)",
+   "link": "https://hip2save.com/deals/cascade-dishwasher-pods/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T13:00Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/cascade-free-clear-pods.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 57,
+   "price": 8.52,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Cascade食洗機用タブレット47個入りがAmazonで送料込みわずか$8.52（通常価格$20）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Cascade食洗機用タブレット47個入りがAmazonで送料込みわずか$8.52（通常価格$20）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "6666f08a098f",
+   "title": "Stanley Valentine’s Day Collection Just Dropped at Target!",
+   "link": "https://thefreebieguy.com/target-stanley/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T12:53Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/08/Stanley-Valentines-Day-Tumblers-840x630.png",
+   "hot": false,
+   "stores": [
+    "Target"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "スタンリーのバレンタインデーコレクションがターゲットに登場！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Target",
+    "item": "スタンリーのバレンタインデーコレクションがターゲットに登場！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "a3480ec13da5",
+   "title": "Dawn Platinum Powerwash Dish Spray Only $2.xx on Amazon (Reg. $5)",
+   "link": "https://thefreebieguy.com/dawn-powerwash-dish-spray/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T12:48Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/Dawn-Powerwash-Gain-Original-Dish-Spray-16-Fl-Oz-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 60,
+   "price": 2.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Dawn Platinum Powerwash食器用スプレーがAmazonでたったの$2.xx（通常価格$5）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Dawn Platinum Powerwash食器用スプレーがAmazonでたったの$2.xx（通常価格$5）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "2dbdaee0909c",
+   "title": "Compact Cordless Vacuum Sealer w/ Bags Only $17.49 on Amazon (Reg. $35)",
+   "link": "https://hip2save.com/deals/amazon-vacuum-sealer/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T12:40Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/Handheld-Vacuum-Sealer.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 50,
+   "price": 17.49,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "コンパクトなコードレス真空パック機（袋付き）がAmazonでわずか17.49ドル（通常価格35ドル）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "コンパクトなコードレス真空パック機（袋付き）がAmazonでわずか17.49ドル（通常価格35ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "7cb5d6e1ba2b",
+   "title": "Shower Storage Caddy 5-Piece Set Only $9.99 on Amazon (Reg. $26)",
+   "link": "https://hip2save.com/deals/shower-storage-caddy/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T12:30Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/07/EUDELE-Adhesive-Shower-Caddies.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 62,
+   "price": 9.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "シャワー収納キャディ5点セットがAmazonでたったの$9.99（通常価格$26）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "シャワー収納キャディ5点セットがAmazonでたったの$9.99（通常価格$26）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "b8b479d1a2d0",
+   "title": "Over-the-Door Organizer Just $11.99 on Amazon",
+   "link": "https://hip2save.com/deals/over-the-door-organizer/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T12:15Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/01/over-the-door-organizer-baby-room.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ドア掛け収納ラックがAmazonでたったの11.99ドル",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "ドア掛け収納ラックがAmazonでたったの11.99ドル",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "9f6471a81afc",
+   "title": "Free Godiva Mint Dark Chocolate Bars at Macy’s Today!",
+   "link": "https://thefreebieguy.com/macys-events/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T12:14Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": "2026-12-27",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Macys-Magical-Weekend-Events-in-December-840x630.png",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "store",
+    "when": "2026-12-27"
+   },
+   "sum": {
+    "store": "Macy's",
+    "item": "ゴディバのチョコバー",
+    "when": "12/27(日)",
+    "what": "無料チョコ",
+    "where": "Macy's"
+   },
+   "ja": "ゴディバのチョコバー",
+   "jaVia": "gemini",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "06f54e98bd97",
+   "title": "Laundry Hamper 2-Pack Just $12.99 on Amazon ($6.49 Each)",
+   "link": "https://hip2save.com/deals/collapsible-laundry-basket/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T12:07Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/HomeHacks-Laundry-Hampers.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ランドリーバスケット2個セットがAmazonでたったの12.99ドル（1個あたり6.49ドル）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "ランドリーバスケット2個セットがAmazonでたったの12.99ドル（1個あたり6.49ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "2b71078ae688",
    "title": "GO! Apple Airpods 5 Just $89 Shipped on Walmart.com (Reg. $129)",
@@ -2890,6 +3646,45 @@
     "cond": ""
    },
    "date": null
+  },
+  {
+   "id": "fb50d9860ee3",
+   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
+   "link": "https://hip2save.com/deals/sams-club-bakery/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-24T15:25Z",
+   "firstSeen": "2026-12-27T16:14Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Sam's Club"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Sam's Club",
+    "item": "ホリデークッキー",
+    "when": "〜12/24(木)",
+    "cond": "買い物中の人",
+    "what": "無料クッキー",
+    "where": "Sam's Club"
+   },
+   "ja": "ホリデークッキー",
+   "jaVia": "gemini",
+   "date": "2026-12-24"
   },
   {
    "id": "d9a865db3b78",
@@ -18227,42 +19022,6 @@
    }
   },
   {
-   "id": "f33622589fbd",
-   "title": "*HOT* Factor Meal Discount: 50% off Your First Box + Free Greens!",
-   "link": "https://moneysavingmom.com/hot-factor-meal-discount-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-19T14:11Z",
-   "firstSeen": "2026-12-19T17:39Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/08/2.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Factor",
-    "item": "初回50%オフ+青汁無料",
-    "cond": "初回限定",
-    "what": "食事キット半額",
-    "where": "Factor"
-   },
-   "ja": "初回50%オフ+青汁無料",
-   "jaVia": "gemini",
-   "date": null
-  },
-  {
    "id": "5b725132e70c",
    "title": "Bella 7-Quart Programmable Slow Cooker w/ Searing Function Only $29.99 (Reg. $70)",
    "link": "https://thefreebieguy.com/bella-slow-cooker/",
@@ -18466,75 +19225,6 @@
    "sum": {
     "store": "Lowe's",
     "item": "Kobaltスチール製ツールチェストがLowesで159ドルから（通常価格249ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "479de77cb76b",
-   "title": "Murphy USA 30 Days of Deals | Free Proper Wild",
-   "link": "https://thefreebieguy.com/murphy-usa-days-of-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-19T12:00Z",
-   "firstSeen": "2026-12-19T12:30Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Murphy-USA-30-Days-of-Deals-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Murphy USA",
-    "item": "30日間の特典企画で Proper Wild が無料",
-    "what": "無料エナジー飲料",
-    "where": "Murphy USA"
-   },
-   "ja": "30日間の特典企画で Proper Wild が無料",
-   "jaVia": "claude",
-   "date": null
-  },
-  {
-   "id": "b51c17749f44",
-   "title": "Burger King 7 days of Deals | 12-Piece Chicken Fries Only $3 for Day 2",
-   "link": "https://thefreebieguy.com/burger-king-deals-coupons/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-19T11:54Z",
-   "firstSeen": "2026-12-19T12:30Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Burger-King-BOGO-Whopper-Jr-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Burger King"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "バーガーキング 7 日間のお得情報 | 2 日目はチキンフライ 12 ピースがたったの 3 ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Burger King",
-    "item": "バーガーキング 7 日間のお得情報 | 2 日目はチキンフライ 12 ピースがたったの 3 ドル",
     "when": "",
     "cond": ""
    },
@@ -35744,483 +36434,6 @@
    "date": null
   },
   {
-   "id": "9f6c4d90c674",
-   "title": "Cuddl Duds Cozy Throw Blanket only $14.39!",
-   "link": "https://moneysavingmom.com/cuddl-duds-cozy-soft-printed-throw-blanket-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-12T16:14Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/11/Screenshot-2025-11-08-at-7.13.00 AM-630x632.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Cuddl Dudsの心地よいスローブランケットがたったの$14.39！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "Cuddl Dudsの心地よいスローブランケットがたったの$14.39！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "dd4e8155cc6c",
-   "title": "Kohl’s Super Weekend Sale: Extra 40% off + Earn $10 Kohl’s Cash on $50 Purchase!",
-   "link": "https://moneysavingmom.com/kohls-super-saturday-sale/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-12T16:01Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/12/Kohls-and-Crystal.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "コールズのスーパーウィークエンドセール：さらに40%オフ＋50ドルのお買い物で10ドルのコールズキャッシュを獲得！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "コールズのスーパーウィークエンドセール：さらに40%オフ＋50ドルのお買い物で10ドルのコールズキャッシュを獲得！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "3a391a568bd5",
-   "title": "Disney Toy Story OR Frozen Color-Changing Hot Chocolate Gift Sets Only $14.99 on Amazon!",
-   "link": "https://hip2save.com/deals/color-changing-hot-chocolate/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T15:47Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Toy-Story-Color-Changing-Hot-Chocolate-Set.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ディズニーのトイ・ストーリーまたはアナと雪の女王の色が変わるホットチョコレートギフトセットがAmazonでたったの$14.99！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ディズニーのトイ・ストーリーまたはアナと雪の女王の色が変わるホットチョコレートギフトセットがAmazonでたったの$14.99！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "b440764f8b04",
-   "title": "🏈 NFL Mini Toolboxes Just $24.98 at Lowe’s | Awesome Gift Idea!",
-   "link": "https://thefreebieguy.com/lowes-nfl-mini-toolbox/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T15:37Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/04/Kobalt-NFL-toolbox-840x630.png",
-   "hot": false,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "🏈 NFLミニツールボックスがLowe'sでたったの$24.98 | 素晴らしいギフトのアイデア！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Lowe's",
-    "item": "🏈 NFLミニツールボックスがLowe'sでたったの$24.98 | 素晴らしいギフトのアイデア！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "1ec49cb4aeae",
-   "title": "Nike Socks 6-Packs Just 15.60 on Kohls.com",
-   "link": "https://hip2save.com/deals/kohls-nike-socks/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T15:31Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/nike-socks-in-ashopping-basket.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ナイキのソックス6足セットがKohls.comでたったの15.60ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "ナイキのソックス6足セットがKohls.comでたったの15.60ドル",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "4f261863fe8e",
-   "title": "Ekouaer Pajamas Sleeveless Lounge Set Only $9.xx on Amazon (Reg. $30)",
-   "link": "https://thefreebieguy.com/ekouaer-womens-lounge-sets/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T15:20Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/lounge-pajama-sets-840x630.png",
-   "hot": true,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 70,
-   "price": 9.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Ekouaerのノースリーブパジャマ・ラウンジセットがAmazonでわずか$9.xx（通常価格$30）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Ekouaerのノースリーブパジャマ・ラウンジセットがAmazonでわずか$9.xx（通常価格$30）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "05f32e4abebd",
-   "title": "Ecoeve 150ft Permanent Outdoor Christmas Lights Only $59.xx on Amazon (Reg $217)",
-   "link": "https://thefreebieguy.com/ecoeve-permanent-outdoor-christmas-lights/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T15:08Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Ecoeve-Permanent-Outdoor-Christmas-Lights-840x630.png",
-   "hot": true,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 73,
-   "price": 59.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Ecoeve 150フィートの屋外用常設クリスマスライトがAmazonでたったの$59.xx（通常価格$217）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Ecoeve 150フィートの屋外用常設クリスマスライトがAmazonでたったの$59.xx（通常価格$217）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "de40eb2daa15",
-   "title": "Ekouaer Women’s 2-Piece Button-Up Long Sleeve Pajama Set Only $14.xx on Amazon (Reg $40)",
-   "link": "https://thefreebieguy.com/long-sleeve-pj-set-ekouaer/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T14:50Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Ekouaer-Womens-Pajama-Sets-Button-Up-Soft-Pjs-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 65,
-   "price": 14.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Ekouaerレディース2ピースボタンアップ長袖パジャマセットがAmazonでわずか$14.xx（通常価格$40）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Ekouaerレディース2ピースボタンアップ長袖パジャマセットがAmazonでわずか$14.xx（通常価格$40）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "b9243b863213",
-   "title": "Women’s Cowboy Boots from $24.59 Shipped on Amazon (Reg. $40)",
-   "link": "https://hip2save.com/deals/amazon-dream-pairs-cowboy-boots/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T14:42Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/DREAM-PAIRS-Knee-High-Cowgirl-Boots.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 39,
-   "price": 24.59,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "レディースカウボーイブーツがAmazonで24.59ドルから（通常価格40ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "レディースカウボーイブーツがAmazonで24.59ドルから（通常価格40ドル）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "1af0f0392ebc",
-   "title": "McCormick Finishing Salts From $1.91 Shipped on Amazon (Reg. $6)",
-   "link": "https://hip2save.com/deals/mccormick-finishing-salt/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T14:38Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/06/McCormick-Finishing-Salts.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 68,
-   "price": 1.91,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "McCormick仕上げ用塩がAmazonで1.91ドルから（通常価格6ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "McCormick仕上げ用塩がAmazonで1.91ドルから（通常価格6ドル）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "18b27cab281d",
-   "title": "Kohl’s Super Saturday Sale | Extra 40% Off + $15 Kohl’s Cash!",
-   "link": "https://thefreebieguy.com/kohls-sale/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T14:00Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/kendall-with-a-kohls-box-840x630.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "コールズのスーパーサタデーセール | さらに40%オフ＋コールズキャッシュ15ドル！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "コールズのスーパーサタデーセール | さらに40%オフ＋コールズキャッシュ15ドル！",
-    "when": "",
-    "cond": ""
-   },
-   "dup": "dd4e8155cc6c"
-  },
-  {
-   "id": "4e1c6c1f7679",
-   "title": "GO! Viral Kobalt Mini Tool Box is On Sale at Lowe’s for Just $14.98 (Reg. $22)",
-   "link": "https://thefreebieguy.com/kobalt-mini-tool-box/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T13:53Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/04/kobalt-tool-boxes-840x630.png",
-   "hot": false,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 32,
-   "price": 14.98,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "急いで！話題のKobaltミニツールボックスがLowe'sでわずか$14.98（通常価格$22）でセール中",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Lowe's",
-    "item": "急いで！話題のKobaltミニツールボックスがLowe'sでわずか$14.98（通常価格$22）でセール中",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "27add30d65ee",
-   "title": "Best Walmart Cash Offers Available Now | Hot New Deals on Snacks, Home Essentials & MORE!",
-   "link": "https://thefreebieguy.com/best-walmart-cash-offers/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T13:39Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Walmart-Cash-Back-offers-giving-shoppers-rewards-and-freebies-840x630.png",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "今すぐ利用できる最高のWalmartキャッシュ特典 | お菓子、生活必需品などのお得な新セール！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "今すぐ利用できる最高のWalmartキャッシュ特典 | お菓子、生活必需品などのお得な新セール！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "c36645fc926b",
-   "title": "Joyroom Portable Apple Watch Charger Only $17.xx on Amazon (Reg. $35)",
-   "link": "https://thefreebieguy.com/joyroom-portable-charger-amazon/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T13:01Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/JOYROOM-Portable-Charger-for-Apple-Watch-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 51,
-   "price": 17.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "JoyroomのポータブルApple Watch充電器がAmazonでわずか$17.xx（通常価格$35）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "JoyroomのポータブルApple Watch充電器がAmazonでわずか$17.xx（通常価格$35）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
    "id": "6197127ac880",
    "title": "Home Depot Workshops For Kids: Claw Machine Bank on January 2nd!",
    "link": "https://moneysavingmom.com/free-home-depot-kids-workshop/",
@@ -36254,108 +36467,6 @@
     "cond": "子ども向け"
    },
    "dup": "633f472600fc"
-  },
-  {
-   "id": "10c4da5fdd5e",
-   "title": "Huge Sale on Press-On Nails at Target!",
-   "link": "https://moneysavingmom.com/huge-savings-on-press-on-nails-and-lashes-at-target/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-12T12:55Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/06/Screenshot-2026-06-24-at-1.48.48-PM-630x695.jpg",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ターゲットでつけ爪が大セール中！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "ターゲットでつけ爪が大セール中！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "10d1161cbde1",
-   "title": "Vibration Plate Exercise Machine Only $39.99 Shipped on Amazon (Reg. $100)",
-   "link": "https://hip2save.com/deals/vibration-plate-exercise-machine/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T12:22Z",
-   "firstSeen": "2026-12-12T12:30Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/GMCXAX-Vibration-Plate-Exercise-Machine.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 60,
-   "price": 39.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "振動プレートエクササイズマシンがAmazonで送料込みわずか$39.99（通常価格$100）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "振動プレートエクササイズマシンがAmazonで送料込みわずか$39.99（通常価格$100）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "ec29b43a9843",
-   "title": "Christmas Sticky Hands 42-Count Assortment Just $4.49 on Amazon (Only 10¢ Each!)",
-   "link": "https://hip2save.com/deals/sticky-hands/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T12:12Z",
-   "firstSeen": "2026-12-12T12:30Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Genuvi-Christmas-Sticky-Hands.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "クリスマススティッキーハンド42個セットがAmazonでわずか4.49ドル（1個あたりわずか10セント！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "クリスマススティッキーハンド42個セットがAmazonでわずか4.49ドル（1個あたりわずか10セント！）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
   },
   {
    "id": "1d9efd8ac8cd",
