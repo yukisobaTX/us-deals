@@ -1,11 +1,11 @@
 name: Evening digest
 # 前日の 18 時ごろ(CT)に、翌日分のまとめを1通だけ Gmail で送る(2026-10-31 本人指定。以前は朝 7:15)。
-# 夏時間(22:53 UTC = 17:53 CDT)と冬時間(23:53 UTC = 17:53 CST)の2つで起動し、
 # スクリプトが CT の 17〜18 時台のときだけ送る(1日1通。2回目は「送信済み」で止まる)。
 on:
   schedule:
-    - cron: "53 22 * * *"
-    - cron: "53 23 * * *"
+    # GitHub の定時起動は2〜4時間以上遅れる(2026-12 の実績)ため、早い時刻から多めに起動する(2026-12-27〜)。
+    # 17〜18時台(CT)でない回と送信済みの回は、最初の gate ですぐ終わる(取得も送信もしない)
+    - cron: "17,47 18-23 * * *"
   # 定刻の起動はこちら(2026-12-25〜):my-portal の Cron が毎日 17:55 CT に送る。上の schedule は数時間遅れることが多く、予備
   repository_dispatch:
     types: [evening-digest]
@@ -46,13 +46,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Gate (17〜18時台・未送信のときだけ進む)
+        id: gate
+        run: python3 scripts/daily_digest.py --gate ${{ (inputs.test || inputs.force) && '--force' || '' }} >> "$GITHUB_OUTPUT"
+      # Gemini の混雑で取得が長引いても、送信は必ず行う(12/25・12/26 は取得だけで15分を使い切り、送信の前に止まった)
       - name: Fetch RSS (latest before digest)
+        if: steps.gate.outputs.go == 'true'
+        timeout-minutes: 6
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/fetch_deals.py || true
+      - name: Restore data if fetch was cut off
+        if: steps.gate.outputs.go == 'true'
+        run: python3 -c "import json;json.load(open('public/data/deals.json'))" || git checkout -- public/data/
       - name: Send digest
+        if: steps.gate.outputs.go == 'true'
         run: python3 scripts/daily_digest.py ${{ inputs.test && '--test' || (inputs.force && '--force' || '') }}
       - name: Commit
+        if: steps.gate.outputs.go == 'true'
         run: |
           git config user.name "deals-bot"
           git config user.email "deals-bot@users.noreply.github.com"

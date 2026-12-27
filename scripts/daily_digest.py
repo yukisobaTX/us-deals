@@ -359,8 +359,14 @@ def push_text(items, today):
     return f"🎁 明日の無料 {md(today.isoformat())}({len(items)}件)", "\n".join(rows)
 
 
+def should_send(now_ct, state):
+    """送る時間帯(17〜18時台)で、今日まだ送っていないか。"""
+    return now_ct.hour in SEND_HOURS and state.get("lastDate") != now_ct.date().isoformat()
+
+
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--gate", action="store_true", help="進むかどうかだけを go=true/false で出す(GITHUB_OUTPUT 用)")
     ap.add_argument("--force", action="store_true", help="時刻の判定をしない")
     ap.add_argument("--dry-run", action="store_true", help="Issue を作らず本文を表示")
     ap.add_argument("--test", action="store_true",
@@ -371,6 +377,10 @@ def main():
         os.environ["MAIL_TO"] = ""   # 追加の宛先には送らない
 
     now_ct = dt.datetime.now(CT)
+    if a.gate:
+        st = json.loads(STATE.read_text()) if STATE.exists() else {}
+        print("go=" + ("true" if a.force or should_send(now_ct, st) else "false"))
+        return
     if not a.force and now_ct.hour not in SEND_HOURS:
         print(f"skip: CT {now_ct:%H:%M}(17〜18時台だけ送る)")
         return
