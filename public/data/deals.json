@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T02:53Z",
- "count": 1064,
+ "updated": "2026-12-27T08:52Z",
+ "count": 1058,
  "stats": {
   "h2s": {
    "read": 100,
@@ -8,7 +8,7 @@
   },
   "h2s-free": {
    "read": 100,
-   "added": 20
+   "added": 19
   },
   "doc": {
    "read": 15,
@@ -28,7 +28,7 @@
   },
   "mws": {
    "read": 20,
-   "added": 3
+   "added": 2
   },
   "wtaw": {
    "read": 20,
@@ -55,10 +55,10 @@
    "added": 0
   },
   "ja": {
-   "gemini": 16,
+   "gemini": 15,
    "geminiEvent": 0,
-   "mymemory": 19,
-   "geminiToday": 8,
+   "mymemory": 14,
+   "geminiToday": 1,
    "model": "gemini-flash-latest"
   }
  },
@@ -1429,42 +1429,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "9f6471a81afc",
-   "title": "Free Godiva Mint Dark Chocolate Bars at Macy’s on December 26 & 27",
-   "link": "https://thefreebieguy.com/macys-events/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-26T13:14Z",
-   "firstSeen": "2026-12-26T18:07Z",
-   "expires": "2026-12-26",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Macys-Magical-Weekend-Events-in-December-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-26"
-   },
-   "sum": {
-    "store": "Macy's",
-    "item": "Godivaミントチョコバー",
-    "when": "12/26〜12/27",
-    "what": "無料チョコバー",
-    "where": "Macy's"
-   },
-   "ja": "Godivaミントチョコバー",
-   "jaVia": "gemini",
-   "date": "2026-12-26"
   },
   {
    "id": "d2df97a4cd6d",
@@ -2926,45 +2890,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "fb50d9860ee3",
-   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
-   "link": "https://hip2save.com/deals/sams-club-bakery/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-24T15:25Z",
-   "firstSeen": "2026-12-27T02:53Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Sam's Club"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Sam's Club",
-    "item": "ホリデークッキー",
-    "when": "〜12/24(木)",
-    "cond": "買い物客限定",
-    "what": "無料クッキー",
-    "where": "Sam's Club"
-   },
-   "ja": "ホリデークッキー",
-   "jaVia": "gemini",
-   "date": "2026-12-24"
   },
   {
    "id": "d9a865db3b78",
@@ -7627,92 +7552,6 @@
    ],
    "family": true,
    "date": "2027-01-01",
-   "freebie": null
-  },
-  {
-   "id": "74f8cf90347a",
-   "title": "The Farmers' Market in Brazos County",
-   "link": "https://www.destinationbryan.com/events/the-farmers-market-in-brazos-county/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-22T23:32Z",
-   "firstSeen": "2026-12-22T23:32Z",
-   "expires": "2026-12-26",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-26",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Midtown Park",
-    "item": "地元農家が集まるファーマーズマーケット(毎週土曜)",
-    "when": "12/26(土) 8〜12時",
-    "cond": "入場無料",
-    "what": "農産物の朝市",
-    "where": "Midtown Park"
-   },
-   "ja": "地元農家が集まるファーマーズマーケット(毎週土曜)",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "エンタメ"
-   ],
-   "family": true,
-   "date": "2026-12-26",
-   "freebie": null
-  },
-  {
-   "id": "32d4aceeb0f9",
-   "title": "Community Yoga at Lake Walk",
-   "link": "https://www.destinationbryan.com/events/yoga-at-lake-walk/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-22T23:32Z",
-   "firstSeen": "2026-12-22T23:32Z",
-   "expires": "2026-12-26",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-26",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Lake Walk",
-    "item": "芝生の上で行う初心者歓迎の無料ヨガ(毎週土曜)",
-    "when": "12/26(土) 8〜9時",
-    "cond": "無料・マット持参・約7℃未満は中止",
-    "what": "屋外ヨガ",
-    "where": "Lake Walk"
-   },
-   "ja": "芝生の上で行う初心者歓迎の無料ヨガ(毎週土曜)",
-   "jaVia": "claude-ev",
-   "outing": [
-    "公園・屋外",
-    "スポーツ"
-   ],
-   "family": true,
-   "date": "2026-12-26",
    "freebie": null
   },
   {
@@ -20136,40 +19975,6 @@
     "store": "Walmart",
     "item": "ウォルマートのクリスマスアイテムが最大75%オフ！",
     "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "e66dc6013496",
-   "title": "CVS Weekly Ad Preview (12/20/26 – 12/26/26) | We’ve Circled Our Faves!",
-   "link": "https://hip2save.com/deals/cvs-weekly-ad/",
-   "source": "Hip2Save",
-   "posted": "2026-12-18T15:44Z",
-   "firstSeen": "2026-12-18T16:16Z",
-   "expires": "2026-12-26",
-   "thumb": "https://hip2save.com/wp-content/uploads/2020/07/CVS-Basket-Grocery.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "CVS"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-26",
-   "ja": "CVS週間広告プレビュー（2026年12月20日～2026年12月26日）| お気に入りに印をつけました！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "CVS",
-    "item": "CVS週間広告プレビュー（2026年12月20日～2026年12月26日）| お気に入りに印をつけました！",
-    "when": "12/26(土)まで",
     "cond": ""
    }
   },
@@ -36547,40 +36352,6 @@
    "sum": {
     "store": "Amazon",
     "item": "クリスマススティッキーハンド42個セットがAmazonでわずか4.49ドル（1個あたりわずか10セント！）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "2e8b70550116",
-   "title": "Digital Meat Thermometer Just $6.99 on Amazon (Reg. $20)",
-   "link": "https://hip2save.com/deals/thermomaven-meat-thermometer/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T04:50Z",
-   "firstSeen": "2026-12-12T11:59Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/03/thermomaven-thermometer.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 65,
-   "price": 6.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "デジタル肉用温度計がAmazonでわずか6.99ドル（通常価格20ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "デジタル肉用温度計がAmazonでわずか6.99ドル（通常価格20ドル）",
     "when": "",
     "cond": ""
    },
