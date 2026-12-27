@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-27T16:14Z",
- "count": 1061,
+ "updated": "2026-12-27T20:44Z",
+ "count": 1052,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 11
+   "added": 8
   },
   "h2s-free": {
    "read": 100,
-   "added": 20
+   "added": 17
   },
   "doc": {
    "read": 15,
-   "added": 0
+   "added": 1
   },
   "ffp": {
    "read": 20,
@@ -24,7 +24,7 @@
   },
   "tfg": {
    "read": 40,
-   "added": 11
+   "added": 5
   },
   "mws": {
    "read": 20,
@@ -55,15 +55,493 @@
    "added": 0
   },
   "ja": {
-   "gemini": 18,
+   "gemini": 0,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 2,
-   "model": "gemini-flash-latest"
+   "geminiToday": 3,
+   "model": "gemini-flash-latest",
+   "geminiError": "Expecting property name enclosed in double quotes: line 34 column 3 (char 654)"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "36067e79321b",
+   "title": "Swiss Miss Milk Chocolate Flavor Hot Cocoa Mix 50-Count Only $5.xx on Amazon",
+   "link": "https://thefreebieguy.com/swiss-miss-hot-cocoa/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T20:40Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Swiss-Miss-cocoa-788x630.jpg",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "スイスミス ミルクチョコレートフレーバー ホットココアミックス 50個入り Amazonでわずか$5.xx",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "スイスミス ミルクチョコレートフレーバー ホットココアミックス 50個入り Amazonでわずか$5.xx",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "8f2a6668e750",
+   "title": "Kroger / Harris Teeter: 4x Fuel Points On Third Party Giftcards (12/26-12/27)",
+   "link": "https://www.doctorofcredit.com/kroger-harris-teeter-stores-4x-fuel-points-on-select-gift-cards-includes-fixed-visa-mc-10-7-10-20/",
+   "source": "Doctor of Credit",
+   "posted": "2026-12-27T19:50Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": "2026-12-27",
+   "thumb": null,
+   "hot": false,
+   "stores": [
+    "Kroger"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "gift": {
+    "grocery": true
+   },
+   "ja": "Kroger/Harris Teeter：サードパーティのギフトカードで燃料ポイントが4倍（12月26日～12月27日）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Kroger",
+    "item": "Kroger/Harris Teeter：サードパーティのギフトカードで燃料ポイントが4倍（12月26日～12月27日）",
+    "when": "12/27(日)まで",
+    "cond": ""
+   },
+   "date": "2026-12-27"
+  },
+  {
+   "id": "d0a5305d12f8",
+   "title": "Frost Buddy Water Bottles from $17.99 Shipped on Lowes.com (Reg. $28)",
+   "link": "https://hip2save.com/deals/frost-buddy/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T19:37Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/06/FrostBuddy-Chug-Straw-Lid-3.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Lowe's"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 36,
+   "price": 17.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Frost Buddyの水筒がLowes.comで17.99ドルから送料無料（通常価格28ドル）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Lowe's",
+    "item": "Frost Buddyの水筒がLowes.comで17.99ドルから送料無料（通常価格28ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "0216226e9b16",
+   "title": "EXTRA $20 Off the Membership That Gets You Into Local Attractions for FREE",
+   "link": "https://hip2save.com/deals/get-out-pass/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T19:00Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Get-Out-Pass-1.jpg?resize=306,182",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "地元の観光スポットに無料で入場できるメンバーシップがさらに20ドル割引",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "地元の観光スポットに無料で入場できるメンバーシップがさらに20ドル割引",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "a0d9ecf08aec",
+   "title": "THREE Ways to Save on Nature’s Bounty Vitamins – From $1.24 per Bottle!",
+   "link": "https://hip2save.com/deals/natures-bounty-vitamins/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T17:43Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/01/Natures-Bounty-Calcium-Magnesium-and-Zinc.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Nature's Bountyのビタミンを節約する3つの方法 – 1本1.24ドルから！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Nature's Bountyのビタミンを節約する3つの方法 – 1本1.24ドルから！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "a63930a064e8",
+   "title": "Dawn Powerwash Limited Edition Scents Just $1.29 on Walgreens.com (Reg. $6)",
+   "link": "https://hip2save.com/deals/dawn-powerwash-seasonal-scents/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T17:35Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/Dawn-powerwash-fall-scents.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Walgreens"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 78,
+   "price": 1.29,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Dawn Powerwashの限定エディションの香り、Walgreens.comでたったの1.29ドル（通常価格6ドル）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walgreens",
+    "item": "Dawn Powerwashの限定エディションの香り、Walgreens.comでたったの1.29ドル（通常価格6ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "72ff265853fa",
+   "title": "BIC Soleil Razors 9-Pack Only $5.xx on Amazon (Reg. $15)",
+   "link": "https://thefreebieguy.com/bic-soleil-razors/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T17:35Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/08/BIC-Soleil-Razors-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 67,
+   "price": 5.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "BIC Soleilカミソリ9本セットがAmazonでたったの$5.xx（通常価格$15）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "BIC Soleilカミソリ9本セットがAmazonでたったの$5.xx（通常価格$15）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "77ea5e6b2873",
+   "title": "Tide Free & Gentle Pods 102-Count Only $13.xx on Amazon (Reg. $25)",
+   "link": "https://thefreebieguy.com/tide-free-gentle-amazon-deal/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T17:19Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Tide-Free-Gentle-840x630.png",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": 48,
+   "price": 13.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "ja": "タイド フリー＆ジェントル ポッド 102個入りがAmazonでわずか$13.xx（通常価格$25）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "タイド フリー＆ジェントル ポッド 102個入りがAmazonでわずか$13.xx（通常価格$25）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "67d6f6ea8702",
+   "title": "OLLY Body Wash Only $3.xx on Amazon (Reg $10)",
+   "link": "https://thefreebieguy.com/olly-body-wash/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T17:10Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/OLLY-Bright-Body-Wash-1-840x630.jpg",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 70,
+   "price": 3.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "OLLYボディウォッシュがAmazonでたったの$3.xx（通常価格$10）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "OLLYボディウォッシュがAmazonでたったの$3.xx（通常価格$10）",
+    "when": "",
+    "cond": ""
+   },
+   "dup": "71ff563693fe",
+   "date": null
+  },
+  {
+   "id": "401def44186d",
+   "title": "Hurry! Hard-to-Find Teenie NeeDoh 4-Packs Are BACK & $11.99 on Amazon",
+   "link": "https://hip2save.com/deals/teenie-needoh-color-change/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T17:08Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Teenie-Needoh-Color-Change-Squish-Toy.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "お急ぎください！入手困難なTeenie NeeDoh 4個セットがAmazonで11.99ドルで再入荷しました",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "お急ぎください！入手困難なTeenie NeeDoh 4個セットがAmazonで11.99ドルで再入荷しました",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "68016a5f093c",
+   "title": "$48 Worth of P&G Household Essentials Just $13.97 After CVS Rewards",
+   "link": "https://hip2save.com/deals/cvs-household-essentials/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T16:48Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/CVS-Sale.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "CVS"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "CVSリワード適用後、48ドル相当のP&G家庭用品がわずか13.97ドルに",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "CVS",
+    "item": "CVSリワード適用後、48ドル相当のP&G家庭用品がわずか13.97ドルに",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "dbec1d4c14ac",
+   "title": "HOT PRICE! Tide PODS 42-Count From $3.xx Each on Amazon (Reg. $13)",
+   "link": "https://thefreebieguy.com/tide-pods-amazon-deal/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T16:48Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/Tide-Pods-840x630.png",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": 77,
+   "price": 3.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "お得な価格！AmazonでTide PODS 42個入りが1個あたり$3.xxから（通常価格$13）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "お得な価格！AmazonでTide PODS 42個入りが1個あたり$3.xxから（通常価格$13）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "d0e0e4ed8bde",
+   "title": "Magnetic Stanley Cup Holder 4-Pack Only $9.99 on Amazon (Reg. $17)",
+   "link": "https://hip2save.com/deals/magnetic-shelves/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T16:37Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/stanley-cup-organizers.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 41,
+   "price": 9.99,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "31a621a622eb",
+   "title": "Sam’s Club Clearance | Up to 65% Off Snacks, Toys, Clothing & More",
+   "link": "https://hip2save.com/deals/sams-club-clearance/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T16:30Z",
+   "firstSeen": "2026-12-27T20:44Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/Disney-2-in-1-Zoom-Ride-On.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Sam's Club"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 65,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Sam's Club",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "e4874954ee3c",
    "title": "Best Target Sales This Week | Free $15 Gift Card With Household Purchase",
@@ -3646,45 +4124,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "fb50d9860ee3",
-   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
-   "link": "https://hip2save.com/deals/sams-club-bakery/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-24T15:25Z",
-   "firstSeen": "2026-12-27T16:14Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Sam's Club"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Sam's Club",
-    "item": "ホリデークッキー",
-    "when": "〜12/24(木)",
-    "cond": "買い物中の人",
-    "what": "無料クッキー",
-    "where": "Sam's Club"
-   },
-   "ja": "ホリデークッキー",
-   "jaVia": "gemini",
-   "date": "2026-12-24"
   },
   {
    "id": "d9a865db3b78",
@@ -17726,72 +18165,6 @@
    "date": null
   },
   {
-   "id": "f127cd453859",
-   "title": "Wow! Up to $840 Off Apple MacBooks & iPads + FREE Prime Shipping",
-   "link": "https://hip2save.com/deals/woot-apple-sale/",
-   "source": "Hip2Save",
-   "posted": "2026-12-19T19:20Z",
-   "firstSeen": "2026-12-19T21:22Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2023/04/Macbook-Christmas-Sara.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "なんと！AppleのMacBookとiPadが最大840ドルオフ＋プライム会員なら送料無料",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "なんと！AppleのMacBookとiPadが最大840ドルオフ＋プライム会員なら送料無料",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "a61cf0a7672b",
-   "title": "Host the Ultimate White Elephant Game: Rules, Gifts & Fun Ideas for 2026",
-   "link": "https://hip2save.com/tips/white-elephant-game/",
-   "source": "Hip2Save",
-   "posted": "2026-12-19T19:00Z",
-   "firstSeen": "2026-12-19T21:22Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2022/12/White-Elephant-Present-e1700154033713.jpg?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "究極のホワイトエレファントゲームを開催：2026年のルール、ギフト、楽しいアイデア",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "究極のホワイトエレファントゲームを開催：2026年のルール、ギフト、楽しいアイデア",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
    "id": "804d98445227",
    "title": "Method All-Purpose Cleaner 4-Pack Only $8.82 Shipped on Amazon ($2.20 Each)",
    "link": "https://hip2save.com/deals/method-all-purpose-cleaner/",
@@ -23330,7 +23703,7 @@
     "cond": ""
    },
    "date": null,
-   "dup": "c36645fc926b"
+   "dup": "bf79bd1aa6f6"
   },
   {
    "id": "0d6193e7a3b9",
@@ -35748,688 +36121,6 @@
     "item": "プライム会員なら、ちょうちょうのソーラーランタンが送料込みでわずか$9.99（通常価格$27）",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
-  },
-  {
-   "id": "6777010ac6b5",
-   "title": "Glow-In-The-Dark Blanket Only $7.99 on Amazon (Reg. $25)",
-   "link": "https://hip2save.com/deals/glow-in-the-dark-blanket/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T20:30Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2024/05/QSTEHEML-Glow-In-The-Dark-Blanket.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 68,
-   "price": 7.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "蓄光ブランケットがAmazonでたったの$7.99（通常価格$25）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "蓄光ブランケットがAmazonでたったの$7.99（通常価格$25）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "bdd19e7feffe",
-   "title": "Professional Ionic Fast Drying Blow Dryer Only $19.xx On Amazon (Reg. $70)",
-   "link": "https://thefreebieguy.com/professional-ionic-fast-dryingblow-dryer-on-amazon/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T20:18Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/06/Ionic-Hair-dryer--840x630.png",
-   "hot": true,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 73,
-   "price": 19.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "プロ仕様のイオン式速乾ヘアドライヤーがAmazonでたったの$19.xx（通常価格$70）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "プロ仕様のイオン式速乾ヘアドライヤーがAmazonでたったの$19.xx（通常価格$70）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "996eab159c54",
-   "title": "Up to 60% Off Cuisinart Appliances on Kohls.com | Waffle Maker Just $17.99!",
-   "link": "https://hip2save.com/deals/kohls-cuisinart-appliances/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T20:15Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Cuisinart-Waffle-Maker.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 60,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Kohls.comでCuisinart（クイジナート）の家電が最大60%オフ | ワッフルメーカーがたったの$17.99！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "Kohls.comでCuisinart（クイジナート）の家電が最大60%オフ | ワッフルメーカーがたったの$17.99！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "aeca3a8e09e6",
-   "title": "Amazon: Get $15 Credit With $75 Purchase of Baby Care Items (Diapers, Wipes, Etc.)",
-   "link": "https://www.doctorofcredit.com/amazon-get-30-credit-with-100-purchase-of-baby-care-items-diapers-wipes-etc/",
-   "source": "Doctor of Credit",
-   "posted": "2026-12-12T20:02Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": null,
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Amazon：ベビーケア用品（おむつ、ウェットティッシュなど）を75ドル分ご購入いただくと、15ドルのクレジットを進呈",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazon：ベビーケア用品（おむつ、ウェットティッシュなど）を75ドル分ご購入いただくと、15ドルのクレジットを進呈",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "9815e630bd6e",
-   "title": "HUGE Food Warming Mat Under $20 on Amazon | Perfect for Holiday Gatherings!",
-   "link": "https://hip2save.com/deals/food-warming-tray/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T20:00Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/food-warmer.png?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Amazonで20ドル未満の特大フードウォーミングマット | ホリデーシーズンの集まりに最適！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonで20ドル未満の特大フードウォーミングマット | ホリデーシーズンの集まりに最適！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "b834ae8a8521",
-   "title": "Pink Kobalt Hand Tools UNDER $5 Shipped on Lowes.com",
-   "link": "https://hip2save.com/deals/lowes-kobalt-tool-set/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T19:45Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Kobalt-Pink-Claw-Hammer.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Lowes.comで5ドル未満のピンクのKobaltハンドツールが送料無料",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Lowe's",
-    "item": "Lowes.comで5ドル未満のピンクのKobaltハンドツールが送料無料",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "80ec64544043",
-   "title": "The BEST Simply Vera Wang Towels Are $8.99 on Kohls.com",
-   "link": "https://hip2save.com/deals/simply-vera-wang-towels/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T19:30Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2023/05/vera-wang-towels-grey.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Simply Vera Wangの最高級タオルがKohls.comで8.99ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "Simply Vera Wangの最高級タオルがKohls.comで8.99ドル",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "236f03725aae",
-   "title": "Here’s How to Watch The 25 Best Christmas Movies!",
-   "link": "https://hip2save.com/tips/best-christmas-movies/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T19:15Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2020/11/christmas-movies-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart",
-    "Amazon"
-   ],
-   "cats": [
-    "grocery",
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "最高のクリスマス映画25作品を観る方法はこちら！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart・Amazon",
-    "item": "最高のクリスマス映画25作品を観る方法はこちら！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "5ec08f3520ab",
-   "title": "Hurry! Kohl’s Boots from $5.99 (Regularly $20)",
-   "link": "https://hip2save.com/deals/kohls-boots/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T19:05Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Kohls-Boots-2.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "急いで！Kohl'sのブーツが5.99ドルから（通常価格20ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "急いで！Kohl'sのブーツが5.99ドルから（通常価格20ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "824830e27052",
-   "title": "Christmas Tree Storage Bag Only $7.99 on Amazon (Reg. $16)",
-   "link": "https://hip2save.com/deals/christmas-tree-storage/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T18:48Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/01/christmas-tree-storage-bag-amazon.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": 7.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "クリスマスツリー収納バッグがAmazonでたったの$7.99（通常価格$16）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "クリスマスツリー収納バッグがAmazonでたったの$7.99（通常価格$16）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "c7db47285ccf",
-   "title": "Up to 75% Off Kohl’s Women’s Pajamas | Sets from $10.79",
-   "link": "https://hip2save.com/deals/kohls-womens-pajamas/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T18:40Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/07/Kohls-Pajamas-On-Sale.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 75,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Kohl'sのレディースパジャマが最大75%オフ | セットが$10.79から",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "Kohl'sのレディースパジャマが最大75%オフ | セットが$10.79から",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "0ad424e7eb14",
-   "title": "Dot’s Snack Mix Only $4.39 Shipped on Amazon",
-   "link": "https://hip2save.com/deals/amazon-dots-snack-mix/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T18:29Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Dots-Snack-Mix.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Dot'sスナックミックスがAmazonで送料込み4.39ドルのみ",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Dot'sスナックミックスがAmazonで送料込み4.39ドルのみ",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "0565abc6c94d",
-   "title": "10 Kohl’s Stocking Stuffers Under $9",
-   "link": "https://hip2save.com/deals/kohls-christmas-stocking-stuffers/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T18:27Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/kohls-shine-slipper-socks.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "コールズの9ドル未満のクリスマスプレゼント10選",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "コールズの9ドル未満のクリスマスプレゼント10選",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "d0c2a2c463e2",
-   "title": "Kohl’s Women’s Jackets from $28.80 (Reg. $80)",
-   "link": "https://hip2save.com/deals/kohls-womens-jacket/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T17:40Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/01/kohls-womens-coats2.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 64,
-   "price": 28.8,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "コールズのレディースジャケットが28.80ドルから（通常価格80ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "コールズのレディースジャケットが28.80ドルから（通常価格80ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "22648ac31476",
-   "title": "Waterproof Queen Mattress Protector Just $17.99 Shipped on Amazon (Reg. $36)",
-   "link": "https://hip2save.com/deals/waterproof-mattress-protector/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T17:30Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/05/Waterproof-mattress-cover.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": 17.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "クイーンサイズ用防水マットレスプロテクターがAmazonで送料込み17.99ドル（通常価格36ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "クイーンサイズ用防水マットレスプロテクターがAmazonで送料込み17.99ドル（通常価格36ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "5a320cfb2b0c",
-   "title": "Amazon Basics 48-Pack AA Alkaline Batteries Only $10.xx on Amazon (Reg $16)",
-   "link": "https://thefreebieguy.com/amazon-basics-batteries/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T17:28Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/Amazon-Basics-48-Pack-AA-Alkaline-Batteries-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 38,
-   "price": 10.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Amazonベーシック単3形アルカリ乾電池48本パックがAmazonでわずか10.xxドル（通常価格16ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonベーシック単3形アルカリ乾電池48本パックがAmazonでわずか10.xxドル（通常価格16ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "f22e4ae3ca29",
-   "title": "GO! Nike Socks 6-Packs From $15.xx + Get $15 Kohl’s Cash w/ Every $50 Spent",
-   "link": "https://thefreebieguy.com/nike-sock-sale-at-kohls/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T16:50Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/03/Nike-Socks--840x630.png",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "さあ、始めましょう！ナイキのソックス6足セットが$15.xxから。さらに、$50お買い上げごとに$15のKohl'sキャッシュをプレゼント",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "さあ、始めましょう！ナイキのソックス6足セットが$15.xxから。さらに、$50お買い上げごとに$15のKohl'sキャッシュをプレゼント",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "291aa61bc9a5",
-   "title": "*HOT* TWO Cuddl Dud Heated Throws only $21.99 each, shipped after Kohl’s Cash!",
-   "link": "https://moneysavingmom.com/electric-heated-throw-blanket-deals-at-kohls/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-12T16:25Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/02/Cuddl-Dud-Heated-Throws.jpg",
-   "hot": false,
-   "stores": [
-    "Kohl's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "*お得* Cuddl Dudのブランケット2枚が、Kohl’s Cash適用後、各21.99ドルで送料無料！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Kohl's",
-    "item": "*お得* Cuddl Dudのブランケット2枚が、Kohl’s Cash適用後、各21.99ドルで送料無料！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "2f5bec02cd94",
-   "title": "Targus Backpacks Only $9.99 at Best Buy (Reg. $40)",
-   "link": "https://thefreebieguy.com/targus-backpacks-best-buy/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T16:23Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/08/targus-backpacks-840x630.png",
-   "hot": true,
-   "stores": [
-    "Best Buy"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 75,
-   "price": 9.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Targusのバックパックがベストバイでたったの$9.99（通常価格$40）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Best Buy",
-    "item": "Targusのバックパックがベストバイでたったの$9.99（通常価格$40）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "5b69f6507901",
-   "title": "40% Off Target Women’s Dresses | Festive Styles from $12",
-   "link": "https://hip2save.com/deals/target-dresses/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T16:17Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/3-women-wearing-cute-party-dresses.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Target"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Targetのレディースドレスが40%オフ | ホリデーシーズン向けスタイルが12ドルから",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Target",
-    "item": "Targetのレディースドレスが40%オフ | ホリデーシーズン向けスタイルが12ドルから",
-    "when": "",
-    "cond": ""
    },
    "date": null
   },
