@@ -6,6 +6,9 @@ on:
   schedule:
     - cron: "53 22 * * *"
     - cron: "53 23 * * *"
+  # 定刻の起動はこちら(2026-12-25〜):my-portal の Cron が毎日 17:55 CT に送る。上の schedule は数時間遅れることが多く、予備
+  repository_dispatch:
+    types: [evening-digest]
   workflow_dispatch:
     inputs:
       force:
@@ -38,6 +41,8 @@ jobs:
       MAIL_TO: pinkpokepoke@gmail.com
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 待たされた実行も最新の digest-state.json を読む(二重送信を防ぐ)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

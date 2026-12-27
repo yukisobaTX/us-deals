@@ -21,7 +21,7 @@ DONE = ("claude", "claude-ev")
 def main():
     data = json.loads(dd.DEALS.read_text())
     state = json.loads(dd.STATE.read_text()) if dd.STATE.exists() else {}
-    since = state.get("lastSent") or (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=1)).isoformat(timespec="minutes").replace("+00:00", "Z")
+    since = dd.since_of(state)
     picked = {}
     orig = dd.line
 
