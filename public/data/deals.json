@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-27T02:00Z",
+ "updated": "2026-12-27T02:53Z",
  "count": 1064,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 2
+   "added": 1
   },
   "h2s-free": {
    "read": 100,
-   "added": 19
+   "added": 20
   },
   "doc": {
    "read": 15,
@@ -20,7 +20,7 @@
   },
   "msm": {
    "read": 75,
-   "added": 4
+   "added": 3
   },
   "tfg": {
    "read": 40,
@@ -55,12 +55,11 @@
    "added": 0
   },
   "ja": {
-   "gemini": 15,
+   "gemini": 16,
    "geminiEvent": 0,
-   "mymemory": 0,
-   "geminiToday": 7,
-   "model": "gemini-flash-latest",
-   "mymemoryError": "HTTP Error 429: Too Many Requests"
+   "mymemory": 19,
+   "geminiToday": 8,
+   "model": "gemini-flash-latest"
   }
  },
  "errors": [],
@@ -89,13 +88,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "急いで！Apple AirPods第5世代がWalmart.comで送料込みわずか89ドル（通常価格129ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "急いで！Apple AirPods第5世代がWalmart.comで送料込みわずか89ドル（通常価格129ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b93e46976eaf",
@@ -2927,6 +2928,45 @@
    "date": null
   },
   {
+   "id": "fb50d9860ee3",
+   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
+   "link": "https://hip2save.com/deals/sams-club-bakery/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-24T15:25Z",
+   "firstSeen": "2026-12-27T02:53Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Sam's Club"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Sam's Club",
+    "item": "ホリデークッキー",
+    "when": "〜12/24(木)",
+    "cond": "買い物客限定",
+    "what": "無料クッキー",
+    "where": "Sam's Club"
+   },
+   "ja": "ホリデークッキー",
+   "jaVia": "gemini",
+   "date": "2026-12-24"
+  },
+  {
    "id": "d9a865db3b78",
    "title": "Free 2027 Delallo Recipe Calendar",
    "link": "https://thefreebieguy.com/free-yearly-delallo-recipe-calendar/",
@@ -4361,13 +4401,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "コンパクトなBluetoothラベルメーカーがたったの$7.19！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "コンパクトなBluetoothラベルメーカーがたったの$7.19！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4409c823bbc1",
@@ -14444,13 +14486,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "新登場5ガロンのホリデーバケットがTarget.comでたったの$3.99",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "新登場5ガロンのホリデーバケットがTarget.comでたったの$3.99",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "c46a550fa5b5",
@@ -14514,13 +14558,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "NIIMBOT D110ラベルメーカー（テープ付き）がAmazonでわずか$7.xx（通常価格$16）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "NIIMBOT D110ラベルメーカー（テープ付き）がAmazonでわずか$7.xx（通常価格$16）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e6afb02d4425",
@@ -36535,40 +36581,6 @@
    "sum": {
     "store": "Amazon",
     "item": "デジタル肉用温度計がAmazonでわずか6.99ドル（通常価格20ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "6a525a9b6aa3",
-   "title": "GO! McCormick Finishing Sugars Only $2 Shipped on Amazon",
-   "link": "https://hip2save.com/deals/mccormick-finishing-sugars/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T02:40Z",
-   "firstSeen": "2026-12-12T03:25Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/10/mccormick-chocolate-hazelnut-sugar.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "急いで！AmazonでMcCormickの仕上げ用砂糖が送料込みでたったの2ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "急いで！AmazonでMcCormickの仕上げ用砂糖が送料込みでたったの2ドル",
     "when": "",
     "cond": ""
    },
