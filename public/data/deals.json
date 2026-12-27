@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26T21:54Z",
+ "updated": "2026-12-27T01:32Z",
  "count": 1063,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 7
+   "added": 5
   },
   "h2s-free": {
    "read": 100,
-   "added": 18
+   "added": 19
   },
   "doc": {
    "read": 15,
@@ -20,11 +20,11 @@
   },
   "msm": {
    "read": 75,
-   "added": 5
+   "added": 4
   },
   "tfg": {
    "read": 40,
-   "added": 7
+   "added": 3
   },
   "mws": {
    "read": 20,
@@ -32,7 +32,7 @@
   },
   "wtaw": {
    "read": 20,
-   "added": 1
+   "added": 0
   },
   "cstx": {
    "read": 5,
@@ -56,15 +56,151 @@
   },
   "ja": {
    "gemini": 16,
-   "geminiEvent": 1,
-   "mymemory": 0,
-   "geminiToday": 5,
-   "model": "gemini-flash-latest",
-   "mymemoryError": "HTTP Error 429: Too Many Requests"
+   "geminiEvent": 0,
+   "mymemory": 25,
+   "geminiToday": 6,
+   "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "b93e46976eaf",
+   "title": "Women’s Fleece-Lined Tights Just $6.49 on Amazon",
+   "link": "https://hip2save.com/deals/fleece-lined-tights/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T00:30Z",
+   "firstSeen": "2026-12-27T01:32Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/02/pair-of-fleece-lined-tights.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "レディースの裏起毛タイツがAmazonでたったの6.49ドル",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "レディースの裏起毛タイツがAmazonでたったの6.49ドル",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "0a7116d9257a",
+   "title": "Triple Savings! Presto! Paper Towels 16-Pack Family Rolls for $16.xx on Amazon (Reg $37)",
+   "link": "https://thefreebieguy.com/presto-paper-towels/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-27T00:09Z",
+   "firstSeen": "2026-12-27T01:32Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Presto-Paper-Towels-16-pack-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 57,
+   "price": 16.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "3倍お得！AmazonでPresto!のペーパータオル16ロール入りファミリーパックが16.xxドル（通常価格37ドル）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "3倍お得！AmazonでPresto!のペーパータオル16ロール入りファミリーパックが16.xxドル（通常価格37ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "cdd86b75f3ba",
+   "title": "Blink Outdoor 4 Floodlight Camera Only $29.xx at Lowe’s (Reg. $100)",
+   "link": "https://thefreebieguy.com/blink-floodlight-camera/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-26T23:38Z",
+   "firstSeen": "2026-12-27T01:32Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/07/Blink-Outdoor-4-Floodlight-Camera-840x630.jpg",
+   "hot": true,
+   "stores": [
+    "Lowe's"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": 71,
+   "price": 29.0,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Blink Outdoor 4フラッドライトカメラがLowe'sでわずか$29.xx（通常価格$100）",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Lowe's",
+    "item": "Blink Outdoor 4フラッドライトカメラがLowe'sでわずか$29.xx（通常価格$100）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "8df80526f3e9",
+   "title": "Brawny Tear-A-Square 6 Double Rolls 3-Ply Paper Towels Only $10.xx on Amazon",
+   "link": "https://thefreebieguy.com/brawny-paper-towels/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-26T23:30Z",
+   "firstSeen": "2026-12-27T01:32Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/10/6-rolls-Brawny-double-rolls-840x630.png",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Brawny Tear-A-Square 6ダブルロール 3枚重ねペーパータオルがAmazonでたったの$10.xx",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "Brawny Tear-A-Square 6ダブルロール 3枚重ねペーパータオルがAmazonでたったの$10.xx",
+    "when": "",
+    "cond": ""
+   },
+   "dup": "b406734ead27",
+   "date": null
+  },
   {
    "id": "bd370f000fc6",
    "title": "Whole Wheat Lemon Blueberry Scones (Refined Sugar Free!)",
@@ -123,13 +259,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマートの自転車セールが最大73%オフ | 価格は送料込みで$48から！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマートの自転車セールが最大73%オフ | 価格は送料込みで$48から！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5b5b9ea5f346",
@@ -155,13 +293,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "話題のゼリーブラがAmazonで$25.xxから（通常価格$25）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "話題のゼリーブラがAmazonで$25.xxから（通常価格$25）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "0633325af170",
@@ -187,13 +327,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "大型ランドリーバスケット2個セットがAmazonでたったの$9.xx（通常価格$20）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "大型ランドリーバスケット2個セットがAmazonでたったの$9.xx（通常価格$20）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "de20237ea3c5",
@@ -219,13 +361,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Fanttik D2ポケットグリーンレーザーレベルがAmazonでわずか$27.xx（通常価格$50）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Fanttik D2ポケットグリーンレーザーレベルがAmazonでわずか$27.xx（通常価格$50）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "48cdc4d468e4",
@@ -251,13 +395,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "GO！Amazonでゼラチンミックスのゼリーやプリンが送料込みでたったの1ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "GO！Amazonでゼラチンミックスのゼリーやプリンが送料込みでたったの1ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b36b8984a759",
@@ -283,13 +429,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "MAC Energy Proper Punchクリーンエナジードリンク12缶パックがAmazonでわずか$7.xx（通常価格$30）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "MAC Energy Proper Punchクリーンエナジードリンク12缶パックがAmazonでわずか$7.xx（通常価格$30）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e73f3f591839",
@@ -315,13 +463,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kleenexティッシュ8箱パックがAmazonで送料込みわずか$10.49（1箱あたり$1.31！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Kleenexティッシュ8箱パックがAmazonで送料込みわずか$10.49（1箱あたり$1.31！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "0dea7ce48f33",
@@ -347,13 +497,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Cursor折りたたみ式ウォーキングパッド・トレッドミルがAmazonでたったの$84.xx（通常価格$167）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Cursor折りたたみ式ウォーキングパッド・トレッドミルがAmazonでたったの$84.xx（通常価格$167）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "9dcf207d2d92",
@@ -379,14 +531,16 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kohl'sのSephoraセールが最大80%オフ | 価格は$2.80から",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Kohl'sのSephoraセールが最大80%オフ | 価格は$2.80から",
     "when": "",
     "cond": ""
    },
-   "dup": "f6ee3c12d454",
-   "date": null
+   "dup": "f6ee3c12d454"
   },
   {
    "id": "313249008b46",
@@ -412,13 +566,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walmart.comで巨大な光るくるみ割り人形が50%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Walmart.comで巨大な光るくるみ割り人形が50%オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e909f89963d4",
@@ -444,13 +600,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walgreens.comでオールドスパイスとジレットのギフトセットが最大60%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walgreens",
-    "item": "",
+    "item": "Walgreens.comでオールドスパイスとジレットのギフトセットが最大60%オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "1e2231c3d9ef",
@@ -717,6 +875,41 @@
    "sum": {
     "store": "Kohl's",
     "item": "コールズのクリスマスセールが最大65%オフ | クリスマスソックス、デコレーション、オーナメントなどが5ドル未満",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "87dc9f428586",
+   "title": "Best Cheap Eats of the Week | Shake Shack, Cracker Barrel & More",
+   "link": "https://hip2save.com/deals/cheap-eats/",
+   "source": "Hip2Save",
+   "posted": "2026-12-26T16:50Z",
+   "firstSeen": "2026-12-27T01:32Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Shake-Shack-Shackburger.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Cracker Barrel",
+    "Shake Shack"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "今週のおすすめ格安グルメ | シェイクシャック、クラッカーバレルなど",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Cracker Barrel・Shake Shack",
+    "item": "今週のおすすめ格安グルメ | シェイクシャック、クラッカーバレルなど",
     "when": "",
     "cond": ""
    },
@@ -1309,6 +1502,40 @@
    "sum": {
     "store": "Firehouse Subs",
     "item": "Firehouse Subsのお得情報 | ホリデーマッチアップで毎日プレイして無料の食事を獲得しましょう！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "2830c60823d7",
+   "title": "Upcoming CVS Ad Sneak Peek: 50¢ Colgate Toothpaste, $1.56 Cereal + More!",
+   "link": "https://hip2save.com/deals/upcoming-cvs-ad/",
+   "source": "Hip2Save",
+   "posted": "2026-12-26T12:55Z",
+   "firstSeen": "2026-12-27T01:32Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2021/10/Colgate-Total-Toothpastes-1-1.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "CVS"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "CVSの今後の広告チラ見せ：コルゲート歯磨き粉50セント、シリアル1.56ドルなど！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "CVS",
+    "item": "CVSの今後の広告チラ見せ：コルゲート歯磨き粉50セント、シリアル1.56ドルなど！",
     "when": "",
     "cond": ""
    },
@@ -2665,6 +2892,45 @@
     "cond": ""
    },
    "date": null
+  },
+  {
+   "id": "fb50d9860ee3",
+   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
+   "link": "https://hip2save.com/deals/sams-club-bakery/",
+   "source": "Hip2Save",
+   "posted": "2026-12-24T15:25Z",
+   "firstSeen": "2026-12-27T01:32Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Sam's Club"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Sam's Club",
+    "item": "ホリデークッキー",
+    "when": "〜12/24",
+    "cond": "買い物中の来店者",
+    "what": "無料クッキー",
+    "where": "Sam's Club"
+   },
+   "ja": "ホリデークッキー",
+   "jaVia": "gemini",
+   "date": "2026-12-24"
   },
   {
    "id": "d9a865db3b78",
@@ -5474,14 +5740,16 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*超お買い得* Mrs. Meyer’s Clean Day リキッドハンドソープ3本セットが、送料込みでわずか$6.12！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "*超お買い得* Mrs. Meyer’s Clean Day リキッドハンドソープ3本セットが、送料込みでわずか$6.12！",
     "when": "",
     "cond": ""
    },
-   "dup": "c1b3dee0c3ee",
-   "date": null
+   "dup": "c1b3dee0c3ee"
   },
   {
    "id": "9fc1cf5ee20b",
@@ -11126,6 +11394,40 @@
    "dup": "f0a58457aeda"
   },
   {
+   "id": "18a9927c3d19",
+   "title": "Travel Duffle Bag just $15.99!",
+   "link": "https://moneysavingmom.com/dakimoe-travel-duffle-bag-deal/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-22T12:55Z",
+   "firstSeen": "2026-12-27T01:32Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/12/DAKIMOE-Travel-Duffle-Bag.jpg",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "トラベルダッフルバッグがたったの$15.99！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walmart",
+    "item": "トラベルダッフルバッグがたったの$15.99！",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "17d6d35e6e9a",
    "title": "K-Pop Demon Hunter Squish Toy Only $4.97 on Walmart.com",
    "link": "https://hip2save.com/deals/k-pop-demon-hunter-squish-toy/",
@@ -14048,13 +14350,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "急いで！Target.comでSkylightデジタルフォトフレームが送料込みでわずか$99.99（通常価格$140）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "急いで！Target.comでSkylightデジタルフォトフレームが送料込みでわずか$99.99（通常価格$140）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "55f53443980a",
@@ -14080,13 +14384,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "キッズキャラクターユニオンスーツがWalmart.comでわずか$7.98（通常価格$17）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "キッズキャラクターユニオンスーツがWalmart.comでわずか$7.98（通常価格$17）",
     "when": "",
     "cond": "子ども向け"
-   },
-   "date": null
+   }
   },
   {
    "id": "7caa71b4b734",
@@ -18424,78 +18730,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "b16486263143",
-   "title": "Stacking Discounts on Carolina Herrera + Free 7-Piece Gift",
-   "link": "https://thefreebieguy.com/carolina-herrera-ulta/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-19T00:30Z",
-   "firstSeen": "2026-12-19T00:32Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/08/Carolina-Herrera-Fragrances-840x630.png",
-   "hot": true,
-   "stores": [
-    "Ulta"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Carolina Herrera",
-    "item": "7点ギフトと割引",
-    "what": "無料7点ギフト",
-    "where": "Carolina Herrera"
-   },
-   "ja": "7点ギフトと割引",
-   "jaVia": "gemini",
-   "date": null
-  },
-  {
-   "id": "c69ef081ff27",
-   "title": "Free Call from Santa, Santa Letters, Trackers, & More Holiday Freebies!",
-   "link": "https://thefreebieguy.com/free-call-from-santa-santa-letters-trackers-and-more-christmas-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-19T00:26Z",
-   "firstSeen": "2026-12-19T00:32Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Santa-with-Reindeer-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "item": "サンタからの電話・手紙・追跡など無料の企画まとめ",
-    "what": "サンタの電話・手紙",
-    "where": "オンライン",
-    "cond": "子供向け"
-   },
-   "ja": "サンタからの電話・手紙・追跡など無料の企画まとめ",
-   "jaVia": "claude",
-   "date": null
   },
   {
    "id": "7a6cc6e0e2c0",
@@ -24861,8 +25095,7 @@
     "item": "Shokzオープンイヤーヘッドホンが送料込みでわずか$54.99（通常価格$80） | チームのお気に入り！",
     "when": "",
     "cond": ""
-   },
-   "dup": "cc477f98151f"
+   }
   },
   {
    "id": "b8aef9aa2096",
@@ -34777,8 +35010,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "33b0c5746786"
+   "date": null
   },
   {
    "id": "94deba426e34",
@@ -36311,212 +36543,6 @@
    "sum": {
     "store": "Amazon",
     "item": "急いで！AmazonでMcCormickの仕上げ用砂糖が送料込みでたったの2ドル",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "3c7cc33c3d5c",
-   "title": "Apple AirPods 4 w/ Charging Case Only $84 Shipped on Walmart.com (Reg. $129)",
-   "link": "https://hip2save.com/deals/apple-airpods-4/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T01:00Z",
-   "firstSeen": "2026-12-12T03:25Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Apple-AirPods-4.jpeg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 35,
-   "price": 84.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Apple AirPods 4（充電ケース付き）がWalmart.comで送料込みわずか84ドル（通常価格129ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "Apple AirPods 4（充電ケース付き）がWalmart.comで送料込みわずか84ドル（通常価格129ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "733087ad4ad8",
-   "title": "Your New Favorite Bra Is Only $8 on Amazon (Includes Plus Sizes)",
-   "link": "https://hip2save.com/deals/oeak-jelly-bra/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T00:50Z",
-   "firstSeen": "2026-12-12T19:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/08/Oeak-Jelly-Bra-in-pink.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Amazonでたったの8ドルのお気に入り新ブラ（プラスサイズを含む）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Amazonでたったの8ドルのお気に入り新ブラ（プラスサイズを含む）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "4d213c116b37",
-   "title": "Attorney General Ken Paxton Secures Landmark Legal Victory Requiring TikTok to Implement New Age Ratings to Protect Children from Harmful Content",
-   "link": "https://wtaw.com/attorney-general-ken-paxton-secures-landmark-legal-victory-requiring-tiktok-to-implement-new-age-ratings-to-protect-children-from-harmful-content/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-11T22:52Z",
-   "firstSeen": "2026-12-12T03:25Z",
-   "expires": null,
-   "thumb": "https://wtaw.com/wp-content/uploads/2026/08/KenPaxtonLogo-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "州司法長官がTikTokに年齢区分の導入を求め勝訴",
-   "jaVia": "claude-ev",
-   "sum": {
-    "store": "",
-    "item": "州司法長官がTikTokに年齢区分の導入を求め勝訴",
-    "when": "",
-    "cond": "",
-    "what": "TikTok規制",
-    "where": "テキサス州"
-   },
-   "date": null
-  },
-  {
-   "id": "8d2519eac4b5",
-   "title": "This $19 Walmart Tote is Water-Resistant, Carries a Ton & Has Serious Hulken Vibes!",
-   "link": "https://hip2save.com/deals/walmart-folding-rolling-tote/",
-   "source": "Hip2Save",
-   "posted": "2026-12-11T22:20Z",
-   "firstSeen": "2026-12-12T03:25Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Walmart-Rolling-Tote-Bag.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Walmart"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "この19ドルのウォルマートのトートバッグは防水性があり、たくさんの荷物を運べ、Hulkenのような雰囲気を醸し出しています！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart",
-    "item": "この19ドルのウォルマートのトートバッグは防水性があり、たくさんの荷物を運べ、Hulkenのような雰囲気を醸し出しています！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "e7d98c0fb589",
-   "title": "Compact Bluetooth Label Maker just $7.19!",
-   "link": "https://moneysavingmom.com/wireless-label-maker-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-11T22:00Z",
-   "firstSeen": "2026-12-12T03:25Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2025/03/Niimbot-D110-Label-Maker-630x689.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "コンパクトなBluetoothラベルメーカーがわずか$7.19！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "コンパクトなBluetoothラベルメーカーがわずか$7.19！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "7a606e57dec1",
-   "title": "*HOT* Hey Dude Women’s Austin Lift Platform Mules just $35 shipped (Reg. $80!)",
-   "link": "https://moneysavingmom.com/hey-dude-womens-platform-mules-deal/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-11T21:55Z",
-   "firstSeen": "2026-12-12T03:25Z",
-   "expires": null,
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/HEYDUDE-Womens-Austin-Lift-Platform-Mules.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 56,
-   "price": 35.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "*大人気* Hey DudeのレディースAustin Liftプラットフォームミュールが送料込みでわずか$35（通常価格$80！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "*大人気* Hey DudeのレディースAustin Liftプラットフォームミュールが送料込みでわずか$35（通常価格$80！）",
     "when": "",
     "cond": ""
    },
