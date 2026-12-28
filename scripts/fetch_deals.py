@@ -690,6 +690,11 @@ def sum_expiry(when, posted):
     return _ymd(last.group(1), int(last.group(2)), int(last.group(3)), posted)
 
 
+def last_day_expiry(title, posted):
+    """「Last Day to …」=掲載日が最終日(12/28)"""
+    return posted.astimezone(CT).date().isoformat() if re.match(r"\W*(?:hurry\W+)?last day (?:to|for)\b", title, re.I) else None
+
+
 def weekday_expiry(title, posted):
     """見出しの曜日 → 掲載日以降で最初のその曜日(当日を含む)"""
     m = WEEKDAY_RE.search(title)
@@ -850,7 +855,7 @@ def main():
         if not x.get("expires") and not x.get("calendar") and not x.get("collab"):
             # 見出しに日付がなくても、日本語要約の日時や曜日(For Tuesday 等)から期限を補う(2026-10-28)
             p_ = parse_date_iso(x["posted"])
-            x["expires"] = sum_expiry((x.get("sum") or {}).get("when"), p_) \
+            x["expires"] = sum_expiry((x.get("sum") or {}).get("when"), p_) or last_day_expiry(x["title"], p_) \
                 or (weekday_expiry(x["title"], p_) if (x["freebie"] or "bogo" in x.get("types", [])) else None)
 
     # 日本語化:
@@ -925,6 +930,11 @@ def main():
                         "cond": ""}
         else:
             x["sum"] = fallback_sum(x)
+
+    # 今回付いた要約の日時からも期限を読む(12/28:期限の計算が要約より先のため、次の収集まで期限切れが残っていた)
+    for x in by_id.values():
+        if not x.get("expires") and not x.get("calendar") and not x.get("collab") and x.get("jaVia") in SUMMARIZED:
+            x["expires"] = sum_expiry((x.get("sum") or {}).get("when"), parse_date_iso(x["posted"]))
 
     # 🧸 コラボ予定(public/data/collabs.json):飲食店のコラボで見出しに日付があれば自動で予定に入れる(本人指定 10/27)
     if not a.from_dir:

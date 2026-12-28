@@ -219,6 +219,11 @@ f.update_collab_calendar([], _now, _cp)
 if [e["id"] for e in _json.loads(_cp.read_text())["collabs"]] != ["m"]:
     bad += 1
     print("NG collab no-end")
+_pd = _dt.datetime(2026, 12, 24, 15, 25, tzinfo=_dt.timezone.utc)
+if f.last_day_expiry("Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!", _pd) != "2026-12-24" \
+        or f.last_day_expiry("FREE Cookie on the Last Day of School", _pd) or f.sum_expiry("〜12/24(木)", _pd) != "2026-12-24":
+    bad += 1
+    print("NG last day")
 _atom = f.parse_rss('<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Pokémon x Krispy Kreme Donuts</title>'
                     '<link rel="alternate" href="https://example.com/a"/><published>2026-10-27T10:00:00-05:00</published></entry></feed>')
 if not (_atom and _atom[0]["link"] == "https://example.com/a" and f.parse_date(_atom[0]["date"])):
