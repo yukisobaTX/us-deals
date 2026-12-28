@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-27T20:44Z",
- "count": 1052,
+ "updated": "2026-12-27T23:55Z",
+ "count": 1048,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 8
+   "added": 1
   },
   "h2s-free": {
    "read": 100,
-   "added": 17
+   "added": 19
   },
   "doc": {
    "read": 15,
-   "added": 1
+   "added": 0
   },
   "ffp": {
    "read": 20,
@@ -24,7 +24,7 @@
   },
   "tfg": {
    "read": 40,
-   "added": 5
+   "added": 0
   },
   "mws": {
    "read": 20,
@@ -55,16 +55,50 @@
    "added": 0
   },
   "ja": {
-   "gemini": 0,
+   "gemini": 15,
    "geminiEvent": 0,
-   "mymemory": 25,
-   "geminiToday": 3,
-   "model": "gemini-flash-latest",
-   "geminiError": "Expecting property name enclosed in double quotes: line 34 column 3 (char 654)"
+   "mymemory": 17,
+   "geminiToday": 4,
+   "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "a400c7bef00a",
+   "title": "Muk Luks Women’s Beanie & Gloves Sets Just $7 on Walmart.com",
+   "link": "https://hip2save.com/deals/muk-luks-beanie-gloves-set/",
+   "source": "Hip2Save",
+   "posted": "2026-12-27T22:45Z",
+   "firstSeen": "2026-12-27T23:55Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/muk-luks-beanie-and-gloves-set-2.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "Muk Luksのレディースビーニー＆グローブセットがWalmart.comでたったの7ドル",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Walmart",
+    "item": "Muk Luksのレディースビーニー＆グローブセットがWalmart.comでたったの7ドル",
+    "when": "",
+    "cond": ""
+   },
+   "dup": "68934a7f9c9d",
+   "date": null
+  },
   {
    "id": "36067e79321b",
    "title": "Swiss Miss Milk Chocolate Flavor Hot Cocoa Mix 50-Count Only $5.xx on Amazon",
@@ -331,13 +365,15 @@
     "kind": "coupon",
     "when": null
    },
-   "ja": "タイド フリー＆ジェントル ポッド 102個入りがAmazonでわずか$13.xx（通常価格$25）",
-   "jaVia": "mymemory",
+   "ja": "タイド 洗濯洗剤ポッド102個",
+   "jaVia": "gemini",
    "sum": {
     "store": "Amazon",
-    "item": "タイド フリー＆ジェントル ポッド 102個入りがAmazonでわずか$13.xx（通常価格$25）",
+    "item": "タイド 洗濯洗剤ポッド102個",
     "when": "",
-    "cond": ""
+    "cond": "",
+    "what": "洗濯洗剤特価",
+    "where": "Amazon"
    },
    "date": null
   },
@@ -373,8 +409,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "71ff563693fe",
-   "date": null
+   "date": null,
+   "dup": "71ff563693fe"
   },
   {
    "id": "401def44186d",
@@ -502,13 +538,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "マグネット式スタンレーカップホルダー4個セットがAmazonでわずか$9.99（通常価格$17）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "マグネット式スタンレーカップホルダー4個セットがAmazonでわずか$9.99（通常価格$17）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "31a621a622eb",
@@ -534,13 +572,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "サムズクラブのクリアランスセール | お菓子、おもちゃ、衣類などが最大65%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Sam's Club",
-    "item": "",
+    "item": "サムズクラブのクリアランスセール | お菓子、おもちゃ、衣類などが最大65%オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e4874954ee3c",
@@ -4124,6 +4164,45 @@
     "cond": ""
    },
    "date": null
+  },
+  {
+   "id": "fb50d9860ee3",
+   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
+   "link": "https://hip2save.com/deals/sams-club-bakery/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-24T15:25Z",
+   "firstSeen": "2026-12-27T23:55Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Sam's Club"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Sam's Club",
+    "item": "ホリデークッキー",
+    "when": "〜12/24(木)",
+    "cond": "買い物客限定",
+    "what": "無料クッキー",
+    "where": "Sam's Club"
+   },
+   "ja": "ホリデークッキー",
+   "jaVia": "gemini",
+   "date": "2026-12-24"
   },
   {
    "id": "d9a865db3b78",
@@ -17620,6 +17699,38 @@
    "date": null
   },
   {
+   "id": "a61cf0a7672b",
+   "title": "Host the Ultimate White Elephant Game: Rules, Gifts & Fun Ideas for 2026",
+   "link": "https://hip2save.com/tips/white-elephant-game/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-20T03:45Z",
+   "firstSeen": "2026-12-27T23:55Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2022/12/White-Elephant-Present-e1700154033713.jpg?resize=306,182",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "究極のホワイトエレファントゲームを開催しよう：2026年のルール、プレゼント、楽しいアイデア",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "",
+    "item": "究極のホワイトエレファントゲームを開催しよう：2026年のルール、プレゼント、楽しいアイデア",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "3ea857da2127",
    "title": "Up to 60% Off The North Face Bags on Amazon",
    "link": "https://thefreebieguy.com/the-north-face-backpacks-amazon-deals/",
@@ -17786,38 +17897,6 @@
     "item": "今すぐチェック！AmazonでNational Tree Companyの商品が最大81%オフ | クリスマスツリー、屋外用デコレーション、ガーランドなど",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "7b352dc8ab90",
-   "title": "Tin Can Screen-Free Phones for Kids – Order by December 20th for Christmas Delivery!",
-   "link": "https://hip2save.com/deals/tin-can-phone/",
-   "source": "Hip2Save",
-   "posted": "2026-12-19T23:16Z",
-   "firstSeen": "2026-12-20T01:00Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Tin-Can-Phone.jpg?resize=306,182",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "お子様用のスクリーンなしの電話「Tin Can」– 12月20日までにご注文いただくと、クリスマスまでに配送されます！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "お子様用のスクリーンなしの電話「Tin Can」– 12月20日までにご注文いただくと、クリスマスまでに配送されます！",
-    "when": "",
-    "cond": "子ども向け"
    },
    "date": null
   },
@@ -35915,212 +35994,6 @@
     "item": "ターゲットのおもちゃクーポン | おもちゃ＆工作用品のご購入で最大25ドルお得に！",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "15e391ecdfa1",
-   "title": "Over 50% Off Stanley Sale on Amazon | Tumblers from $12.xx!",
-   "link": "https://thefreebieguy.com/stanley-sale-amazon/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T22:52Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/STANLEY-Tumblers-Coolers-more-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "AmazonでStanleyセールが50%以上オフ | タンブラーが$12.xxから！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "AmazonでStanleyセールが50%以上オフ | タンブラーが$12.xxから！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "94deba426e34",
-   "title": "Starbucks Who? Grab These Adorable Glass Animal Tumblers for Under $10 at Walmart!",
-   "link": "https://thefreebieguy.com/glass-animal-tumbler/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T22:17Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Animal-Tumblers-840x630.png",
-   "hot": false,
-   "stores": [
-    "Walmart",
-    "Starbucks"
-   ],
-   "cats": [
-    "grocery",
-    "food"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "スターバックス？そんなの忘れましょう。ウォルマートで10ドル未満で買える、この可愛い動物のグラスタンブラーをゲットしましょう！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Walmart・Starbucks",
-    "item": "スターバックス？そんなの忘れましょう。ウォルマートで10ドル未満で買える、この可愛い動物のグラスタンブラーをゲットしましょう！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "093a3b3542be",
-   "title": "Get the High-End Vuori Wide-Leg Look on Amazon for $29!",
-   "link": "https://hip2save.com/deals/amazon-womens-wide-leg-pants/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T21:30Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/close-up-of-high-rise-pants-.png?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "高級感のあるVuoriのワイドレッグパンツをAmazonで29ドルでゲット！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "高級感のあるVuoriのワイドレッグパンツをAmazonで29ドルでゲット！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "4dde709c9161",
-   "title": "YSL Libre L’Eau Nue Parfum Only $50 at Ulta (Reg. $120)",
-   "link": "https://thefreebieguy.com/ysl-libre-leau-nue-parfum/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T21:27Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/08/YSL-Libre-LEau-Nue-Parfum--840x630.png",
-   "hot": false,
-   "stores": [
-    "Ulta"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 58,
-   "price": 50.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "YSLリブレ ロ― ニュ パルファムがUltaでたったの$50（通常価格$120）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Ulta",
-    "item": "YSLリブレ ロ― ニュ パルファムがUltaでたったの$50（通常価格$120）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "26ffbe1e59cd",
-   "title": "RARE ULTA $10 or $20 Off Coupon – Includes Prestige Fragrances!",
-   "link": "https://thefreebieguy.com/ulta-coupon/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-12T21:10Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/05/ulta-beauty-store-840x630.png",
-   "hot": false,
-   "stores": [
-    "Ulta"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "coupon"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "レアなULTAの10ドルまたは20ドル割引クーポン – プレステージフレグランスを含む！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Ulta",
-    "item": "レアなULTAの10ドルまたは20ドル割引クーポン – プレステージフレグランスを含む！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "6e6d8b3fcf04",
-   "title": "Butterfly Solar Lantern Just $9.99 Shipped for Prime Members (Reg. $27)",
-   "link": "https://hip2save.com/deals/solar-outdoor-lantern/",
-   "source": "Hip2Save",
-   "posted": "2026-12-12T20:45Z",
-   "firstSeen": "2026-12-13T08:36Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/butterfl-solar-lantern.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 63,
-   "price": 9.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "プライム会員なら、ちょうちょうのソーラーランタンが送料込みでわずか$9.99（通常価格$27）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "プライム会員なら、ちょうちょうのソーラーランタンが送料込みでわずか$9.99（通常価格$27）",
-    "when": "",
-    "cond": "会員限定"
    },
    "date": null
   },
