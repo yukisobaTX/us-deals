@@ -483,7 +483,7 @@ COLLAB_GOODS_RE = re.compile(
     r"tumblers?|bottles?|\bcups?\b|\bmugs?\b|drinkware|stanley|owala|yeti|hydro ?flask|simple modern|"
     r"plush|backpacks?|crocs|sneakers|shoes|makeup|cosmetics|lip|nail|apparel|pajamas|merch", re.I)
 # 拾わないもの:LEGO などのライセンス玩具の値下げ、カードの箱、抽選・懸賞、ソニック(ドライブイン)
-COLLAB_NG_RE = re.compile(r"\blego\b|sweepstakes|\bdrawing\b|enter to win|\bwin\b|giveaway", re.I)
+COLLAB_NG_RE = re.compile(r"\blego\b|\breplac(?:e|es|ed|ing)\b|sweepstakes|\bdrawing\b|enter to win|\bwin\b|giveaway", re.I)
 # カード商品(ポケカの箱など)の値下げは拾わない。ただし飲食店のコラボ(ハッピーセットのカードなど)は拾う
 CARD_RE = re.compile(r"trainer box|booster|\btcg\b|trading cards?|\bcards?\b|\bpacks?\b|\bbinder|\bsleeves", re.I)
 
@@ -524,7 +524,8 @@ US_RE = re.compile(r"\bU\.?S\.?\b|\bUSA\b|America|North America|United States", 
 def update_collab_calendar(items, now, path=None):
     """キャラコラボ(飲食店)の記事で、見出しに開始日があるものを collabs.json の予定に足す。
     手で入れた予定(auto なし)と同じ店・キャラ・開始日±21日なら、新しい日付で上書きせず「報道」として出典だけ足す。
-    終わった予定(終了日 or 開始日 + 14日 を過ぎたもの)は自動で消す(手入力は終了日 + 3日)。"""
+    終わった予定は自動で消す:終了日 + 3日。終了日が不明なら、自動は開始日 + 14日、手入力は開始日 + 42日
+    (12/28:手入力の「開催中・終了日未定」が2週間で消えていたため)。"""
     path = Path(path or COLLABS)
     cal = json.loads(path.read_text()) if path.exists() else {"collabs": []}
     today = now.astimezone(CT).date()
@@ -555,7 +556,7 @@ def update_collab_calendar(items, now, path=None):
 
     def alive(e):
         last = dt.date.fromisoformat(e.get("end") or e["start"])
-        return last + dt.timedelta(days=(3 if e.get("end") else 14)) >= today
+        return last + dt.timedelta(days=(3 if e.get("end") else 14 if e.get("auto") else 42)) >= today
     cal["collabs"] = sorted([e for e in rows if alive(e)], key=lambda e: e["start"])
     cal["updated"] = now.isoformat(timespec="minutes").replace("+00:00", "Z")
     path.write_text(json.dumps(cal, ensure_ascii=False, indent=1) + "\n")

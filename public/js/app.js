@@ -29,6 +29,7 @@
     'amazon-spring': 'Amazon 春セール', 'target-circle': 'Target Circle Week', 'walmart-event': 'Walmart セール',
     'holiday-sale': '祝日セール', 'tax-free': '免税週末' };
   let calendar = [];
+  let collabChecked = '';   // コラボ予定を最後に調べた日
   let collabs = [];   // コラボ予定(collabs.json)
   const state = { cat: 'free', types: new Set(), store: '', sort: 'date', q: '' };
   let items = [];
@@ -215,8 +216,13 @@
   // 🧸 コラボ予定:開始日・終了日・公式かどうか・出典(本人指定 10/27)
   function renderCollabPlan(box) {
     const rows = collabs.filter((e) => daysLeft(e.end || e.start) >= 0);
-    if (!rows.length) { box.hidden = true; return; }
+    const checked = collabChecked ? el('p', { className: 'note', textContent: `${md(collabChecked)} 確認。毎週日曜に更新` }) : null;
+    if (!rows.length && !checked) { box.hidden = true; return; }
     box.hidden = false;
+    if (!rows.length) {
+      box.replaceChildren(el('h2', { textContent: 'コラボ予定(ポケモン・サンリオ)' }), el('p', { textContent: '今後8週間に米国で始まる予定は、確認できていません。' }), checked);
+      return;
+    }
     box.replaceChildren(el('h2', { textContent: 'コラボ予定(ポケモン・サンリオ)' }), el('ul', {}, rows.map((e) => {
       const s = daysLeft(e.start);
       const head = s > 0 ? `${md(e.start)}〜${e.end ? md(e.end) : ''}(あと${s}日)` : `開催中${e.end ? '・〜' + md(e.end) : ''}`;
@@ -274,7 +280,7 @@
       fetch('data/links.json' + v).then((r) => r.json()).catch(() => ({ groups: [] })),
       fetch('data/events.json' + v).then((r) => r.json()).catch(() => ({ events: [] })),
       fetch('data/collabs.json' + v).then((r) => r.json()).catch(() => ({ collabs: [] }))
-    ]).then((r) => { calendar = (r[2].events || []); collabs = (r[3].collabs || []); return r; });
+    ]).then((r) => { calendar = (r[2].events || []); collabs = (r[3].collabs || []); collabChecked = r[3].checked || ''; return r; });
     items = d.items || [];
     links = l;
     const up = new Date(Date.parse(d.updated)).toLocaleString('ja-JP', { timeZone: 'America/Chicago', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' });

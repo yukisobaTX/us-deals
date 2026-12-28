@@ -99,6 +99,7 @@
   - kind:飲食店の店名がある、または飲食の語だけ → food(🍔)、それ以外 → goods(🎁)。
 - 店名・値引きの語がなくてもコラボなら載せる(classify が None のとき既定の分類を付ける)。
 - 情報源:既存の RSS に加え、collabOnly(コラボの見出しだけ拾う)の Sporked(robots.txt で /feed/atom/ だけ許可 → Atom)・The Impulsive Buy・My Nintendo News(usOnly=米国の店名か US/America の語がある見出しだけ。日本だけのコラボが多いため)。試して外したもの:PokeBeach(Actions から HTTP 500)、Essential Japan(RSS が出ない)。parse_rss は Atom にも、parse_date は ISO 形式にも対応。
+- **コラボ予定の点検(2026-12-28)**:予定が0件でも `checked`(調べた日・CT)を書き、サイトに「確認できていません(M/D 確認)」と出す。終了日が不明な手入力の予定は開始から42日で消える(自動は14日)。日本・香港だけの企画、LEGO、米国の発売日が未定のもの(UNIQLO など)は入れない。
 - **コラボ予定 public/data/collabs.json**(RSS の記事は21日で消えるので、予定は別に持つ):
   - 手入力の予定(store・chars・title・what・start・end・status=公式/報道(未公式)/開催中・note・sources)。**毎週日曜 17:31 CT の Claude の夕方の要約(scheduled task「お得ノート 夕方の要約・コラボ確認(翌日分)」trig_01NUWo6n92nDHWtur93gdWfg)の (C) で検索して更新**(2026-11-01 本人指定で1つのタスクに統合。旧「コラボ週次チェック」trig_01Xy7SyDPKdZ43voDfBaew5o は停止)。チャットで頼まれたときも Claude が調べて入れる(ダブルチェック:2つ以上の報道、日付が食い違えば新しい方+note に旧日程)。
   - 自動:update_collab_calendar() が、飲食店のコラボ記事で見出しに開始日があれば auto: true で追加。手入力の予定と同じ店・キャラで開始日±21日なら、日付は変えず sources に出典だけ足す。終了日+3日(自動は開始日+14日)を過ぎたら消える。

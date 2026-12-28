@@ -192,7 +192,8 @@ for title, want in [("McDonald's Pokémon Happy Meal Returns Nov 4", ("food", "�
                     ("Score Domino’s x Minecraft Dungeons Exclusives", None),
                     ("McDonald’s Unveils New Disney Villains Boo Buckets", None),
                     ("Score 50¢ Sonic Corndogs on October 31st", None), ("Pokémon Elite Trainer Box $59.99", None),
-                    ("Walmart Drawing TODAY at 5PM ET — Pokémon Cards Up For Grabs!", None)]:
+                    ("Walmart Drawing TODAY at 5PM ET — Pokémon Cards Up For Grabs!", None),
+                    ("McDonald’s Is Replacing The Pokémon Happy Meal With Even More Anime", None)]:
     r = f.collab_info(title)
     if (r and (r["kind"], r["chars"][0])) != want:
         bad += 1
@@ -211,6 +212,13 @@ if not (len(_cal) == 2 and _cal[0]["start"] == "2099-11-10" and _cal[0]["sources
         and _cal[1]["auto"] and _cal[1]["start"] == "2099-11-20"):
     bad += 1
     print("NG collab calendar", _cal)
+# 終了日が不明な予定:手入力は開始から42日、自動は14日で消える(12/28)
+_cp.write_text(_json.dumps({"collabs": [{"id": "m", "store": "A", "chars": ["サンリオ"], "start": "2099-10-07", "end": None},
+                                        {"id": "a", "store": "B", "chars": ["サンリオ"], "start": "2099-10-07", "end": None, "auto": True}]}))
+f.update_collab_calendar([], _now, _cp)
+if [e["id"] for e in _json.loads(_cp.read_text())["collabs"]] != ["m"]:
+    bad += 1
+    print("NG collab no-end")
 _atom = f.parse_rss('<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Pokémon x Krispy Kreme Donuts</title>'
                     '<link rel="alternate" href="https://example.com/a"/><published>2026-10-27T10:00:00-05:00</published></entry></feed>')
 if not (_atom and _atom[0]["link"] == "https://example.com/a" and f.parse_date(_atom[0]["date"])):
