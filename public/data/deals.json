@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-27T23:55Z",
- "count": 1048,
+ "updated": "2026-12-28T00:35Z",
+ "count": 1049,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 1
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
-   "added": 19
+   "added": 17
   },
   "doc": {
    "read": 15,
@@ -24,7 +24,7 @@
   },
   "tfg": {
    "read": 40,
-   "added": 0
+   "added": 1
   },
   "mws": {
    "read": 20,
@@ -55,10 +55,10 @@
    "added": 0
   },
   "ja": {
-   "gemini": 15,
+   "gemini": 13,
    "geminiEvent": 0,
-   "mymemory": 17,
-   "geminiToday": 4,
+   "mymemory": 14,
+   "geminiToday": 5,
    "model": "gemini-flash-latest"
   }
  },
@@ -96,8 +96,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "68934a7f9c9d",
-   "date": null
+   "date": null,
+   "dup": "68934a7f9c9d"
   },
   {
    "id": "36067e79321b",
@@ -1435,6 +1435,40 @@
    "sum": {
     "store": "Amazon",
     "item": "3倍お得！AmazonでPresto!のペーパータオル16ロール入りファミリーパックが16.xxドル（通常価格37ドル）",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "15e391ecdfa1",
+   "title": "Over 50% Off Stanley Sale on Amazon | Tumblers from $12.xx!",
+   "link": "https://thefreebieguy.com/stanley-sale-amazon/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-26T23:42Z",
+   "firstSeen": "2026-12-28T00:35Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/STANLEY-Tumblers-Coolers-more-840x630.png",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": 50,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "AmazonでStanleyセールが50%以上オフ | タンブラーが$12.xxから！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Amazon",
+    "item": "AmazonでStanleyセールが50%以上オフ | タンブラーが$12.xxから！",
     "when": "",
     "cond": ""
    },
@@ -4164,45 +4198,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "fb50d9860ee3",
-   "title": "Last Day to Enjoy a FREE Holiday Cookie at Sam’s Club While You Shop!",
-   "link": "https://hip2save.com/deals/sams-club-bakery/",
-   "source": "Hip2Save(無料)",
-   "posted": "2026-12-24T15:25Z",
-   "firstSeen": "2026-12-27T23:55Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sams-club-cookie.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Sam's Club"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Sam's Club",
-    "item": "ホリデークッキー",
-    "when": "〜12/24(木)",
-    "cond": "買い物客限定",
-    "what": "無料クッキー",
-    "where": "Sam's Club"
-   },
-   "ja": "ホリデークッキー",
-   "jaVia": "gemini",
-   "date": "2026-12-24"
   },
   {
    "id": "d9a865db3b78",
@@ -34787,12 +34782,6 @@
    "price": null,
    "event": null,
    "eventNews": false,
-   "collab": {
-    "chars": [
-     "ポケモン"
-    ],
-    "kind": "food"
-   },
    "freebie": null,
    "ja": "マックのハッピーセット、ポケモンの次はUNO×アニメ",
    "jaVia": "claude",
@@ -36107,6 +36096,43 @@
    "ja": "クレーンゲーム型貯金箱ワークショップ",
    "jaVia": "gemini",
    "date": "2027-01-02"
+  },
+  {
+   "id": "6d2ad8969e9c",
+   "title": "Save Your Robux & Get These December Roblox Freebies!",
+   "link": "https://hip2save.com/deals/roblox-codes/",
+   "source": "Hip2Save(無料)",
+   "posted": "2026-12-07T14:00Z",
+   "firstSeen": "2026-12-28T00:35Z",
+   "expires": "2026-12-31",
+   "thumb": "https://hip2save.com/wp-content/uploads/2024/04/Roblox-Codes-2024-VICTORYLAP.jpg?resize=306,182",
+   "hot": true,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null,
+    "roundup": true
+   },
+   "sum": {
+    "store": "Roblox",
+    "item": "12月のゲーム内アイテム",
+    "when": "〜12/31",
+    "what": "無料アイテム",
+    "where": "Roblox"
+   },
+   "ja": "12月のゲーム内アイテム",
+   "jaVia": "gemini",
+   "date": "2026-12-31"
   },
   {
    "id": "84995c4651df",
