@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T23:41Z",
- "count": 1121,
+ "updated": "2026-12-30T00:42Z",
+ "count": 1120,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 21
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
@@ -12,19 +12,19 @@
   },
   "doc": {
    "read": 15,
-   "added": 2
+   "added": 0
   },
   "ffp": {
    "read": 20,
-   "added": 3
+   "added": 4
   },
   "msm": {
    "read": 75,
-   "added": 5
+   "added": 2
   },
   "tfg": {
    "read": 40,
-   "added": 10
+   "added": 1
   },
   "mws": {
    "read": 20,
@@ -55,15 +55,49 @@
    "added": 0
   },
   "ja": {
-   "gemini": 16,
+   "gemini": 14,
    "geminiEvent": 0,
    "mymemory": 25,
-   "geminiToday": 3,
+   "geminiToday": 4,
    "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "06ecd1b4cea8",
+   "title": "Wendy’s Deals | 1¢ Jr. Bacon Cheeseburgers on December 30!",
+   "link": "https://thefreebieguy.com/wendys-deals-specials/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-29T23:50Z",
+   "firstSeen": "2026-12-30T00:42Z",
+   "expires": "2026-12-30",
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Wendys-1-Cent-Jr-Bacon-Cheeseburger-thefreebieguy-840x630.png",
+   "hot": true,
+   "stores": [
+    "Wendy's"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "ja": "ウェンディーズのお得情報 | 12月30日にジュニア 12月30日はベーコンチーズバーガーが1セント！",
+   "jaVia": "mymemory",
+   "sum": {
+    "store": "Wendy's",
+    "item": "ウェンディーズのお得情報 | 12月30日にジュニア 12月30日はベーコンチーズバーガーが1セント！",
+    "when": "12/30(水)まで",
+    "cond": ""
+   },
+   "date": "2026-12-30"
+  },
   {
    "id": "74f8cf90347a",
    "title": "The Farmers' Market in Brazos County",
@@ -139,8 +173,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "9dd1933ee822",
-   "date": null
+   "date": null,
+   "dup": "9dd1933ee822"
   },
   {
    "id": "49c5f5033af4",
@@ -208,8 +242,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "71ff563693fe",
-   "date": null
+   "date": null,
+   "dup": "71ff563693fe"
   },
   {
    "id": "77a42fa4101c",
@@ -309,8 +343,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "a563ee306930",
-   "date": null
+   "date": null,
+   "dup": "a563ee306930"
   },
   {
    "id": "dd7832e876ad",
@@ -344,8 +378,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "b75e1d063a7a",
-   "date": null
+   "date": null,
+   "dup": "b75e1d063a7a"
   },
   {
    "id": "cf392601acbb",
@@ -855,8 +889,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "1388fd234bc3",
-   "date": null
+   "date": null,
+   "dup": "1388fd234bc3"
   },
   {
    "id": "154ade08e78c",
@@ -890,7 +924,6 @@
     "when": "",
     "cond": ""
    },
-   "dup": "80c007c7f24e",
    "date": null
   },
   {
@@ -1019,13 +1052,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Kohl'sのSephoraビューティーギフトセットが最大45%オフ | Sol de Janeiro、LANEIGEなどがお得に",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Kohl's",
-    "item": "",
+    "item": "Kohl'sのSephoraビューティーギフトセットが最大45%オフ | Sol de Janeiro、LANEIGEなどがお得に",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "76541ecf848a",
@@ -1086,14 +1121,16 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "急いで！メイベリンのスカイハイマスカラがAmazonでたったの2ドル（通常価格14ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "急いで！メイベリンのスカイハイマスカラがAmazonでたったの2ドル（通常価格14ドル）",
     "when": "",
     "cond": ""
    },
-   "dup": "82eba83745de",
-   "date": null
+   "dup": "82eba83745de"
   },
   {
    "id": "0ef2bd8edc0e",
@@ -1119,13 +1156,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazon Echo Dot Maxバンドルがわずか$83.xx（通常価格$160）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazon Echo Dot Maxバンドルがわずか$83.xx（通常価格$160）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2d9385ee3acc",
@@ -1151,13 +1190,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースデニムジャケットがAmazonで送料込みわずか$22.49（通常価格$45）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "レディースデニムジャケットがAmazonで送料込みわずか$22.49（通常価格$45）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "80c007c7f24e",
@@ -1183,13 +1224,16 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマートのAviaレディースウェアが最大80%オフ | クリアランスアイテムが3ドルから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマートのAviaレディースウェアが最大80%オフ | クリアランスアイテムが3ドルから",
     "when": "",
     "cond": ""
    },
-   "date": null
+   "dup": "154ade08e78c"
   },
   {
    "id": "feb538fe860b",
@@ -1215,13 +1259,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ダウニー ブティック ボタニカルズ 洗濯用香りブースタービーズがAmazonでたったの$2.xx！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ダウニー ブティック ボタニカルズ 洗濯用香りブースタービーズがAmazonでたったの$2.xx！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "0bd0df6a6a00",
@@ -1247,13 +1293,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Bravoファンのみなさま、この新しいTargetのアイテムはみなさまのためにあります！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "Bravoファンのみなさま、この新しいTargetのアイテムはみなさまのためにあります！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "82eba83745de",
@@ -2283,13 +2331,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "デュアルチャンネルTENSユニット筋肉刺激器がたったの$22.06！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "デュアルチャンネルTENSユニット筋肉刺激器がたったの$22.06！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "20920239a783",
@@ -2315,13 +2365,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonプライム会員特典 + 30日間無料トライアル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonプライム会員特典 + 30日間無料トライアル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "0d6f682b68d8",
@@ -2347,13 +2399,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walmart.comで、快適なJoyspunパジャマが3.75ドルから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Walmart.comで、快適なJoyspunパジャマが3.75ドルから",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6172fecb83ad",
@@ -2379,13 +2433,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマートの新しい6フィート（約183cm）のくるみ割り人形のクマがバレンタインデーに向けて登場（売り切れ必至！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマートの新しい6フィート（約183cm）のくるみ割り人形のクマがバレンタインデーに向けて登場（売り切れ必至！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "8465d167024f",
@@ -2411,13 +2467,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Walmart.comでSteriliteの収納ボックスが最大55%オフ（新年に向けて整理整頓！）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "Walmart.comでSteriliteの収納ボックスが最大55%オフ（新年に向けて整理整頓！）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "28b048d9a3cf",
@@ -2441,13 +2499,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "1月のレゴ店内ビルドイベント | トロピカルなオウムとミニフェラーリ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "",
-    "item": "",
+    "item": "1月のレゴ店内ビルドイベント | トロピカルなオウムとミニフェラーリ！",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "957b4eb98e42"
   },
   {
@@ -2512,13 +2572,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "BoeanアクティブノイズキャンセリングヘッドホンがAmazonでわずか$39.xx（通常価格$180）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "BoeanアクティブノイズキャンセリングヘッドホンがAmazonでわずか$39.xx（通常価格$180）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "6227789f6a6e",
@@ -2544,13 +2606,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Laneige グレイズクレイズ ティンテッド リップセラム ミニトリオがAmazonで送料込み15.73ドル（通常価格26ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Laneige グレイズクレイズ ティンテッド リップセラム ミニトリオがAmazonで送料込み15.73ドル（通常価格26ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "04757b03bbe5",
@@ -2576,13 +2640,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*新登場* Brickcraft パーフェクトマッチ・ビルディングキットがWalmart.comで10ドル未満",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "*新登場* Brickcraft パーフェクトマッチ・ビルディングキットがWalmart.comで10ドル未満",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a2ea9695115a",
@@ -2608,13 +2674,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ウォルマートのテレビセール、価格は送料込みで68ドルから！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "ウォルマートのテレビセール、価格は送料込みで68ドルから！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "674104da000a",
@@ -2638,13 +2706,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": "2027-01-04",
+   "ja": "1月4日まで、Petcoで開催される楽しいMeowtini Mixerイベントで愛猫を喜ばせましょう",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Petco Through",
-    "item": "",
+    "item": "1月4日まで、Petcoで開催される楽しいMeowtini Mixerイベントで愛猫を喜ばせましょう",
     "when": "1/4(月)まで",
     "cond": ""
-   },
-   "date": "2027-01-04"
+   }
   },
   {
    "id": "a46dbcf6ef93",
@@ -2670,13 +2740,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "*急いで* 30インチのガラス製スノーマンがウォルマートでたったの$22（通常価格 89ドル）– すぐに売り切れます！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "*急いで* 30インチのガラス製スノーマンがウォルマートでたったの$22（通常価格 89ドル）– すぐに売り切れます！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ff503dbea466",
@@ -2702,13 +2774,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "急いで！Walmart.comでクリスマスツリーが最大80%オフ",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "急いで！Walmart.comでクリスマスツリーが最大80%オフ",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "a61afc58448f",
@@ -2771,13 +2845,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "急いで！Bose QuietComfort EarbudsがAmazonで送料込みわずか$79（通常価格$179）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "急いで！Bose QuietComfort EarbudsがAmazonで送料込みわずか$79（通常価格$179）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "3bcb8292e53e",
@@ -2803,13 +2879,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ローウェズの9フィートのイルミネーション付きホリデーガーランドがたったの5ドル（通常価格20ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "ローウェズの9フィートのイルミネーション付きホリデーガーランドがたったの5ドル（通常価格20ドル）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "78fb5bca0087",
@@ -2835,13 +2913,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ダイソンのヘアスタイリングギフトセットがAmazonでたったの$65.xx（通常価格$110）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ダイソンのヘアスタイリングギフトセットがAmazonでたったの$65.xx（通常価格$110）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "e5386d06f559",
@@ -2867,13 +2947,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonで19.99ドルから購入できるシャルキュトリーボード – 大晦日のパーティーに最適！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonで19.99ドルから購入できるシャルキュトリーボード – 大晦日のパーティーに最適！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b27fa7479710",
@@ -9995,8 +10077,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "194dc532c844",
-   "date": null
+   "date": null,
+   "dup": "500f1d13ea0c"
   },
   {
    "id": "6d9c3bd562a9",
@@ -37485,8 +37567,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "d494deb26359"
+   "date": null
   },
   {
    "id": "5f62fe0ee45b",
@@ -37588,8 +37669,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "c85f7e744331"
+   "date": null
   },
   {
    "id": "7eeacad1614a",
@@ -37963,8 +38043,7 @@
     "item": "REESE'S スナックサイズ ピーナッツバターカップ 大容量パックがAmazonでたったの$5.xx | クリスマスソックスに入れるのにぴったり！",
     "when": "",
     "cond": ""
-   },
-   "dup": "c85f7e744331"
+   }
   },
   {
    "id": "15b77ab7b7b5",
@@ -38307,74 +38386,6 @@
    }
   },
   {
-   "id": "e8da8df1fe19",
-   "title": "Men’s RFID-Blocking Leather Wallet Only $4.99 on Amazon (Reg. $15)",
-   "link": "https://hip2save.com/deals/rfid-wallets/",
-   "source": "Hip2Save",
-   "posted": "2026-12-15T00:20Z",
-   "firstSeen": "2026-12-15T12:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/RUNBOX-Mens-RFID-Blocking-Leather-Wallet.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 67,
-   "price": 4.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "メンズRFIDブロックレザーウォレットがAmazonでたったの$4.99（通常価格$15）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "メンズRFIDブロックレザーウォレットがAmazonでたったの$4.99（通常価格$15）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "e9e49d56b41c",
-   "title": "Initial Tote Bag 3-Piece Set Just $12.99 on Amazon (Regularly $36)",
-   "link": "https://hip2save.com/deals/initial-canvas-tote/",
-   "source": "Hip2Save",
-   "posted": "2026-12-15T00:00Z",
-   "firstSeen": "2026-12-15T12:42Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/08/yoolife-totebag-set.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "イニシャル入りトートバッグ3点セットがAmazonでわずか$12.99（通常価格$36）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "イニシャル入りトートバッグ3点セットがAmazonでわずか$12.99（通常価格$36）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
    "id": "6197127ac880",
    "title": "Home Depot Workshops For Kids: Claw Machine Bank on January 2nd!",
    "link": "https://moneysavingmom.com/free-home-depot-kids-workshop/",
@@ -38406,8 +38417,7 @@
     "item": "ホームデポのキッズ向けワークショップ：1月2日にUFOキャッチャー貯金箱を作ろう！",
     "when": "1/2(土)まで",
     "cond": "子ども向け"
-   },
-   "dup": "633f472600fc"
+   }
   },
   {
    "id": "1d9efd8ac8cd",
