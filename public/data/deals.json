@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-30T22:08Z",
- "count": 1095,
+ "updated": "2026-12-30T23:40Z",
+ "count": 1096,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 28
+   "added": 2
   },
   "h2s-free": {
    "read": 100,
-   "added": 19
+   "added": 20
   },
   "doc": {
    "read": 15,
-   "added": 1
+   "added": 0
   },
   "ffp": {
-   "read": 20,
-   "added": 4
+   "read": 0,
+   "added": 0
   },
   "msm": {
    "read": 75,
-   "added": 2
+   "added": 1
   },
   "tfg": {
    "read": 40,
-   "added": 8
+   "added": 1
   },
   "mws": {
    "read": 20,
@@ -55,15 +55,115 @@
    "added": 0
   },
   "ja": {
-   "gemini": 21,
+   "gemini": 13,
    "geminiEvent": 0,
-   "mymemory": 25,
-   "geminiToday": 3,
-   "model": "gemini-flash-latest"
+   "mymemory": 0,
+   "geminiToday": 4,
+   "model": "gemini-flash-latest",
+   "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
- "errors": [],
+ "errors": [
+  "Fast Food Post: https://www.fastfoodpost.com/feed/: HTTP Error 403: Forbidden"
+ ],
  "items": [
+  {
+   "id": "ea7d8f236496",
+   "title": "Knorr Pasta Sides Just 73¢ Shipped on Amazon",
+   "link": "https://hip2save.com/deals/knorr-pasta-sides/",
+   "source": "Hip2Save",
+   "posted": "2026-12-30T23:00Z",
+   "firstSeen": "2026-12-30T23:40Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2026/01/knorr-chicken-fettuccine-pasta-sides.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "1485c41becb2",
+   "title": "Cheap Food Deals for Thursday – Cinnabon, Texas Roadhouse, & More!",
+   "link": "https://thefreebieguy.com/cheap-thursday-food-deals/",
+   "source": "The Freebie Guy",
+   "posted": "2026-12-30T23:00Z",
+   "firstSeen": "2026-12-30T23:40Z",
+   "expires": null,
+   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Thursday-Food-Deals-840x630.png",
+   "hot": true,
+   "stores": [
+    "Texas Roadhouse",
+    "Cinnabon"
+   ],
+   "cats": [
+    "food"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Texas Roadhouse・Cinnabon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
+   "id": "1bba3c56d51e",
+   "title": "Hard Boiled Egg Slicer Only $4.99 on Amazon | Slices More Than Eggs!",
+   "link": "https://hip2save.com/deals/egg-slicer/",
+   "source": "Hip2Save",
+   "posted": "2026-12-30T22:30Z",
+   "firstSeen": "2026-12-30T23:40Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2025/05/egg-slicer-1-1.jpg?resize=306,182",
+   "hot": false,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
   {
    "id": "930fdee72d6e",
    "title": "Highly Rated Hair Cutting Scissors Just $6.74 Shipped w/ Amazon Prime (Reg. $15)",
@@ -472,8 +572,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "de5945308b9f",
-   "date": null
+   "date": null,
+   "dup": "de5945308b9f"
   },
   {
    "id": "0da5cbe93116",
@@ -507,8 +607,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "355a3c3795a5",
-   "date": null
+   "date": null,
+   "dup": "355a3c3795a5"
   },
   {
    "id": "1f293c636c9b",
@@ -678,8 +778,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "5195cd9c0de9",
-   "date": null
+   "date": null,
+   "dup": "5195cd9c0de9"
   },
   {
    "id": "36cad662f49f",
@@ -1090,8 +1190,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "cd94e1b42363",
-   "date": null
+   "date": null,
+   "dup": "cd94e1b42363"
   },
   {
    "id": "8f2a6668e750",
@@ -1190,8 +1290,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "71cce4ebea33",
-   "date": null
+   "date": null,
+   "dup": "71cce4ebea33"
   },
   {
    "id": "6c7542101b90",
@@ -12327,6 +12427,38 @@
    "date": null
   },
   {
+   "id": "fb48df95ceaf",
+   "title": "Flavored Lip Balms 8-Count only $5! {Stocking Stuffer Idea}",
+   "link": "https://moneysavingmom.com/flavored-lip-balms-deal/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-26T16:30Z",
+   "firstSeen": "2026-12-30T23:40Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/06/Flavored-Lip-Balm-8-Count.jpg",
+   "hot": false,
+   "stores": [
+    "Walmart"
+   ],
+   "cats": [
+    "grocery"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Walmart",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "fc1354bfbb30",
    "title": "Walgreens Custom Bottle Labels Just $2 w/ Same-Day Pickup",
    "link": "https://hip2save.com/deals/walgreens-custom-bottle-label/",
@@ -18964,44 +19096,6 @@
     "when": "",
     "cond": ""
    },
-   "date": null
-  },
-  {
-   "id": "4daa39b858ce",
-   "title": "HOT! Get a FREE $20 Lowe’s eGift Card When You Spend $100!",
-   "link": "https://hip2save.com/deals/lowes-gift-card/",
-   "source": "Hip2Save",
-   "posted": "2026-12-22T22:20Z",
-   "firstSeen": "2026-12-23T17:22Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2023/09/Lowes-Gift-Cards.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Lowe's"
-   ],
-   "cats": [
-    "home"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Lowe's",
-    "item": "$20分eギフトカード",
-    "cond": "$100以上購入",
-    "what": "無料ギフト券",
-    "where": "Lowe's"
-   },
-   "ja": "$20分eギフトカード",
-   "jaVia": "gemini",
    "date": null
   },
   {
@@ -31315,7 +31409,7 @@
     "cond": ""
    },
    "date": null,
-   "dup": "81cf4ced15ee"
+   "dup": "8858e0ed9293"
   },
   {
    "id": "86f1419ce0dc",
@@ -32273,8 +32367,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "81cf4ced15ee"
+   "date": null
   },
   {
    "id": "243239d7efca",
@@ -35942,8 +36035,7 @@
     "item": "Burt's BeesギフトセットがAmazonで8.47ドルから送料無料",
     "when": "",
     "cond": ""
-   },
-   "dup": "9d4d04c379a4"
+   }
   },
   {
    "id": "2274718a4903",
@@ -37421,74 +37513,6 @@
    "family": true,
    "date": "2027-01-01",
    "freebie": null
-  },
-  {
-   "id": "f8cd2b25ebf5",
-   "title": "Up to 70% Off Macy’s Toys & Games (UNO, SpongeBob, Sonic, & More)",
-   "link": "https://hip2save.com/deals/macys-toys/",
-   "source": "Hip2Save",
-   "posted": "2026-12-15T23:10Z",
-   "firstSeen": "2026-12-16T06:35Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/Mattel-UNO-Artiste-Collection-Gray-Malin-Card-Game.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Sonic"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 70,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "メイシーズのおもちゃ＆ゲーム（UNO、スポンジ・ボブ、ソニックなど）が最大70%オフ",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Sonic",
-    "item": "メイシーズのおもちゃ＆ゲーム（UNO、スポンジ・ボブ、ソニックなど）が最大70%オフ",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "634b5f92fbb8",
-   "title": "Family Dates Scratch-Off Cards Set Just $9.99 on Amazon",
-   "link": "https://hip2save.com/deals/family-dates/",
-   "source": "Hip2Save",
-   "posted": "2026-12-15T22:20Z",
-   "firstSeen": "2026-12-16T06:35Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/12/Happy-Duo-Family-Dates.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ファミリーデート用スクラッチカードセットがAmazonでたったの9.99ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ファミリーデート用スクラッチカードセットがAmazonでたったの9.99ドル",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
   },
   {
    "id": "6197127ac880",
