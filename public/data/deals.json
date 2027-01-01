@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-01T17:28Z",
- "count": 1063,
+ "count": 1064,
  "stats": {
   "h2s": {
    "read": 100,
@@ -1074,13 +1074,13 @@
    },
    "sum": {
     "store": "Vida Glow",
-    "item": "Vida Glow製品",
-    "cond": "要申込",
-    "what": "無料コスメ",
+    "item": "Vida Glow 製品を無料で試せるモニター募集",
+    "cond": "要応募",
+    "what": "美容品モニター",
     "where": "オンライン"
    },
-   "ja": "Vida Glow製品",
-   "jaVia": "gemini",
+   "ja": "Vida Glow 製品を無料で試せるモニター募集",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -1271,13 +1271,13 @@
    },
    "sum": {
     "store": "Natural Grocers",
-    "item": "エコバッグ、賞品など",
-    "when": "1/12〜1/16",
-    "what": "エコバッグ等",
+    "item": "新年の健康週間でエコバッグ無料配布や賞品抽選など",
+    "when": "1/12(火)〜1/16(土)",
+    "what": "エコバッグ無料",
     "where": "Natural Grocers"
    },
-   "ja": "エコバッグ、賞品など",
-   "jaVia": "gemini",
+   "ja": "新年の健康週間でエコバッグ無料配布や賞品抽選など",
+   "jaVia": "claude",
    "date": "2027-01-12"
   },
   {
@@ -1760,13 +1760,14 @@
    },
    "sum": {
     "store": "Dell",
-    "item": "Dellリワード200ポイント",
+    "item": "Dell Rewards の200ポイントを毎週無料でもらえる",
     "when": "毎週",
-    "what": "無料ポイント",
-    "where": "Dell"
+    "what": "200ポイント",
+    "where": "Dell",
+    "cond": "Dell Rewards"
    },
-   "ja": "Dellリワード200ポイント",
-   "jaVia": "gemini",
+   "ja": "Dell Rewards の200ポイントを毎週無料でもらえる",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -1861,13 +1862,14 @@
    },
    "sum": {
     "store": "Hallmark",
-    "item": "グリーティングカード",
+    "item": "会員登録でグリーティングカードが毎月1枚無料",
     "when": "毎月",
-    "what": "無料カード",
-    "where": "Hallmark"
+    "what": "カード毎月1枚",
+    "where": "Hallmark",
+    "cond": "Crown Rewards 会員"
    },
-   "ja": "グリーティングカード",
-   "jaVia": "gemini",
+   "ja": "会員登録でグリーティングカードが毎月1枚無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2090,13 +2092,13 @@
    },
    "sum": {
     "store": "Shutterfly",
-    "item": "写真プリント101枚",
+    "item": "写真プリント101枚無料(送料のみ負担)・まもなく終了",
     "cond": "送料別",
-    "what": "無料写真印刷",
+    "what": "写真101枚無料",
     "where": "Shutterfly"
    },
-   "ja": "写真プリント101枚",
-   "jaVia": "gemini",
+   "ja": "写真プリント101枚無料(送料のみ負担)・まもなく終了",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2128,13 +2130,13 @@
    },
    "sum": {
     "store": "Target",
-    "item": "日焼け止めなど選べるギフト",
+    "item": "Supergoop! の日焼け止めやスクラバーなどの無料ギフト",
     "cond": "Circle 360会員限定",
-    "what": "無料ギフト",
+    "what": "日焼け止め等無料",
     "where": "Target"
    },
-   "ja": "日焼け止めなど選べるギフト",
-   "jaVia": "gemini",
+   "ja": "Supergoop! の日焼け止めやスクラバーなどの無料ギフト",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2167,13 +2169,14 @@
    },
    "sum": {
     "store": "Target",
-    "item": "1月の無料ギフト",
+    "item": "Target Circle 360 会員向け1月の無料ギフト",
     "cond": "Circle 360会員限定",
-    "what": "無料ギフト",
-    "where": "Target"
+    "what": "会員の無料ギフト",
+    "where": "Target",
+    "when": "1月"
    },
-   "ja": "1月の無料ギフト",
-   "jaVia": "gemini",
+   "ja": "Target Circle 360 会員向け1月の無料ギフト",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2273,12 +2276,12 @@
    },
    "sum": {
     "store": "Sheetz",
-    "item": "コーヒー、給油最大50¢/gal引",
+    "item": "無料コーヒーと給油最大50¢/ガロン引きなどのまとめ",
     "what": "無料コーヒー等",
     "where": "Sheetz"
    },
-   "ja": "コーヒー、給油最大50¢/gal引",
-   "jaVia": "gemini",
+   "ja": "無料コーヒーと給油最大50¢/ガロン引きなどのまとめ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2371,14 +2374,14 @@
     "when": null
    },
    "sum": {
-    "store": "Dunkin' Donuts",
-    "item": "ホット/アイスコーヒー",
-    "cond": "プロモコード",
+    "store": "Dunkin'",
+    "item": "ホットまたはアイスコーヒー1杯無料",
+    "cond": "コード FIRSTCUPOF2027",
     "what": "無料コーヒー",
-    "where": "Dunkin' Donuts"
+    "where": "Dunkin'"
    },
-   "ja": "ホット/アイスコーヒー",
-   "jaVia": "gemini",
+   "ja": "ホットまたはアイスコーヒー1杯無料",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -2544,14 +2547,14 @@
    },
    "sum": {
     "store": "Scooter's Coffee",
-    "item": "チャーム（1/4はキーホルダー）",
-    "when": "1月の毎週月曜、1/4",
+    "item": "1月の毎週月曜にチャーム無料(1/4はキーホルダーも)",
+    "when": "1/4(月)、1月の毎週月曜",
     "cond": "ドリンク購入",
     "what": "無料チャーム",
-    "where": "Scooter's Coffee"
+    "where": "Scooter's"
    },
-   "ja": "チャーム（1/4はキーホルダー）",
-   "jaVia": "gemini",
+   "ja": "1月の毎週月曜にチャーム無料(1/4はキーホルダーも)",
+   "jaVia": "claude",
    "date": "2027-01-04"
   },
   {
@@ -2892,12 +2895,12 @@
    },
    "sum": {
     "store": "Breathe Right",
-    "item": "鼻腔拡張テープのサンプル",
-    "what": "無料サンプル",
+    "item": "Breathe Right 鼻腔拡張テープ(強力・肌色)の無料サンプル",
+    "what": "鼻腔テープ試供品",
     "where": "オンライン"
    },
-   "ja": "鼻腔拡張テープのサンプル",
-   "jaVia": "gemini",
+   "ja": "Breathe Right 鼻腔拡張テープ(強力・肌色)の無料サンプル",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -4822,12 +4825,12 @@
    },
    "sum": {
     "store": "Walgreens",
-    "item": "8×10インチ写真プリント",
-    "what": "無料写真印刷",
+    "item": "8×10写真プリント1枚無料と写真クーポンのまとめ",
+    "what": "写真プリント無料",
     "where": "Walgreens"
    },
-   "ja": "8×10インチ写真プリント",
-   "jaVia": "gemini",
+   "ja": "8×10写真プリント1枚無料と写真クーポンのまとめ",
+   "jaVia": "claude",
    "date": null
   },
   {
@@ -8190,14 +8193,14 @@
    },
    "sum": {
     "store": "Dunkin'",
-    "item": "マンチキンドーナツ",
-    "when": "1/8",
-    "cond": "会員限定",
+    "item": "会員にひと口ドーナツ Munchkins を無料配布",
+    "when": "1/8(金)",
+    "cond": "Dunkin' Rewards 会員",
     "what": "無料ドーナツ",
     "where": "Dunkin'"
    },
-   "ja": "マンチキンドーナツ",
-   "jaVia": "gemini",
+   "ja": "会員にひと口ドーナツ Munchkins を無料配布",
+   "jaVia": "claude",
    "date": "2027-01-08"
   },
   {
@@ -18107,13 +18110,13 @@
    "eventNews": false,
    "sum": {
     "store": "Wonderful Words Bookshoppe",
-    "item": "4人1組でジグソーパズルの速さを競うチャリティ大会",
+    "item": "最大4人1組でジグソーパズルの速さを競うチャリティ大会",
     "when": "1/9(土) 18:30",
     "cond": "1チーム$100・先着12組・要予約",
     "what": "パズル早解き大会",
     "where": "Wonderful Words"
    },
-   "ja": "4人1組でジグソーパズルの速さを競うチャリティ大会",
+   "ja": "最大4人1組でジグソーパズルの速さを競うチャリティ大会",
    "jaVia": "claude-ev",
    "date": "2027-01-09",
    "freebie": null
@@ -23001,11 +23004,11 @@
    "source": "Destination Bryan",
    "posted": "2026-12-22T23:32Z",
    "firstSeen": "2026-12-22T23:32Z",
-   "expires": "2027-01-01",
+   "expires": "2027-01-08",
    "thumb": null,
    "noAlert": true,
    "region": "College Station",
-   "localDate": "2027-01-01",
+   "localDate": "2027-01-08",
    "calendar": true,
    "hot": false,
    "stores": [],
@@ -23022,8 +23025,8 @@
    "sum": {
     "store": "St. Andrew's Episcopal Church",
     "item": "歌・リズム・スカーフ遊びの親子音楽クラス(毎週金曜)",
-    "when": "1/1(金) 9:30",
-    "cond": "無料・0〜5歳・初回要予約・祝日は要確認",
+    "when": "1/8(金) 9:30",
+    "cond": "無料・0〜5歳・初回要予約",
     "what": "乳幼児の音楽遊び",
     "where": "St. Andrew's教会"
    },
@@ -36342,11 +36345,11 @@
    "source": "Destination Bryan",
    "posted": "2026-12-15T23:32Z",
    "firstSeen": "2026-12-15T23:32Z",
-   "expires": "2027-01-01",
+   "expires": "2027-01-08",
    "thumb": null,
    "noAlert": true,
    "region": "College Station",
-   "localDate": "2027-01-01",
+   "localDate": "2027-01-08",
    "calendar": true,
    "hot": false,
    "stores": [],
@@ -36363,10 +36366,10 @@
    "sum": {
     "store": "Lake Walk",
     "item": "Lake Walk のランニングクラブ",
-    "when": "1/1(金)",
+    "when": "1/8(金)",
     "what": "ランニング会",
     "where": "Lake Walk",
-    "cond": "屋外・祝日は要確認"
+    "cond": "屋外"
    },
    "ja": "Lake Walk のランニングクラブ",
    "jaVia": "claude-ev",
@@ -36459,7 +36462,7 @@
    "expires": "2027-05-16",
    "thumb": null,
    "noAlert": true,
-   "localDate": "2026-12-30",
+   "localDate": "2027-01-02",
    "calendar": true,
    "hot": false,
    "stores": [],
@@ -36490,6 +36493,47 @@
    "freebie": null,
    "region": "College Station",
    "family": true
+  },
+  {
+   "id": "a59902fc45c2",
+   "title": "First Friday",
+   "link": "https://events.bryantx.gov/default/Detail/2027-01-08-1700-First-Friday",
+   "source": "City of Bryan",
+   "posted": "2027-01-01T23:32Z",
+   "firstSeen": "2027-01-01T23:32Z",
+   "expires": "2027-01-08",
+   "thumb": null,
+   "noAlert": true,
+   "region": "College Station",
+   "localDate": "2027-01-08",
+   "calendar": true,
+   "hot": false,
+   "stores": [],
+   "cats": [
+    "other"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "sum": {
+    "store": "Historic Downtown Bryan",
+    "item": "生演奏やアート実演で旧市街がにぎわう月例イベント",
+    "when": "1/8(金) 17時",
+    "cond": "屋外",
+    "what": "街なか祭り",
+    "where": "ブライアン旧市街"
+   },
+   "ja": "生演奏やアート実演で旧市街がにぎわう月例イベント",
+   "jaVia": "claude-ev",
+   "outing": [
+    "エンタメ"
+   ],
+   "family": true,
+   "date": "2027-01-08"
   }
  ]
 }
