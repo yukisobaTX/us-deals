@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T00:41Z",
- "count": 1063,
+ "updated": "2027-01-01T08:25Z",
+ "count": 1041,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 14
+   "added": 0
   },
   "h2s-free": {
    "read": 100,
@@ -16,7 +16,7 @@
   },
   "ffp": {
    "read": 20,
-   "added": 3
+   "added": 4
   },
   "msm": {
    "read": 75,
@@ -24,11 +24,11 @@
   },
   "tfg": {
    "read": 40,
-   "added": 10
+   "added": 0
   },
   "mws": {
    "read": 20,
-   "added": 2
+   "added": 1
   },
   "wtaw": {
    "read": 20,
@@ -55,11 +55,12 @@
    "added": 0
   },
   "ja": {
-   "gemini": 18,
+   "gemini": 15,
    "geminiEvent": 0,
-   "mymemory": 25,
-   "geminiToday": 3,
-   "model": "gemini-flash-latest"
+   "mymemory": 0,
+   "geminiToday": 1,
+   "model": "gemini-flash-latest",
+   "mymemoryError": "HTTP Error 429: Too Many Requests"
   }
  },
  "errors": [],
@@ -269,8 +270,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "675e966990c3",
-   "date": null
+   "date": null,
+   "dup": "675e966990c3"
   },
   {
    "id": "9dab71eef13c",
@@ -511,8 +512,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "b93e46976eaf",
-   "date": null
+   "date": null,
+   "dup": "b93e46976eaf"
   },
   {
    "id": "9b9bf0250e58",
@@ -615,8 +616,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "154ade08e78c",
-   "date": null
+   "date": null,
+   "dup": "154ade08e78c"
   },
   {
    "id": "344a795c7577",
@@ -752,8 +753,8 @@
     "when": "",
     "cond": ""
    },
-   "dup": "b3923940898a",
-   "date": null
+   "date": null,
+   "dup": "b3923940898a"
   },
   {
    "id": "d0ce1153eec1",
@@ -820,40 +821,6 @@
     "cond": "会員限定"
    },
    "date": null
-  },
-  {
-   "id": "1761f6195f7c",
-   "title": "Potbelly Deals | Half-Price Shakes w/ $5 Purchase After 3PM – Today Only!",
-   "link": "https://thefreebieguy.com/potbelly-deals-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-31T18:58Z",
-   "firstSeen": "2027-01-01T00:41Z",
-   "expires": "2026-12-31",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Kendall-with-potbelly-sandwiches-840x630.png",
-   "hot": true,
-   "stores": [
-    "Potbelly"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Potbelly のお得情報 | 午後 3 時以降、5 ドル以上のご購入でシェイクが半額に。本日限り！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Potbelly",
-    "item": "Potbelly のお得情報 | 午後 3 時以降、5 ドル以上のご購入でシェイクが半額に。本日限り！",
-    "when": "12/31(木)まで 3PM",
-    "cond": ""
-   },
-   "date": "2026-12-31"
   },
   {
    "id": "04bbf79800cf",
@@ -1338,41 +1305,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "62ff2a69207f",
-   "title": "Ends Tonight! Audible Just 99¢/Month for 4 Months + $20 Bonus Credit",
-   "link": "https://thefreebieguy.com/amazon-audible-deal/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-31T16:30Z",
-   "firstSeen": "2026-12-31T18:49Z",
-   "expires": "2026-12-31",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Audible-Free-Trial-840x630.png",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "今夜終了！Audibleが4か月間月額わずか99セント＋20ドルのボーナスクレジット",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "今夜終了！Audibleが4か月間月額わずか99セント＋20ドルのボーナスクレジット",
-    "when": "12/31(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-31",
-   "dup": "722bcb471c8f"
   },
   {
    "id": "415fa9353c50",
@@ -2242,7 +2174,8 @@
     "when": "",
     "cond": ""
    },
-   "date": null
+   "date": null,
+   "dup": "a4daabafc846"
   },
   {
    "id": "9ba150cfe859",
@@ -2513,46 +2446,6 @@
    "date": null
   },
   {
-   "id": "74de8b4d9c50",
-   "title": "FREE Subway Footlong w/ Gift Card Purchase (Today Only)",
-   "link": "https://hip2save.com/deals/subway-coupons/",
-   "source": "Hip2Save",
-   "posted": "2026-12-31T13:05Z",
-   "firstSeen": "2026-12-31T18:49Z",
-   "expires": "2026-12-31",
-   "thumb": "https://hip2save.com/wp-content/uploads/2019/04/Subway-Gift-Card-e1607227653400.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Subway"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free",
-    "gc"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": "2026-12-31"
-   },
-   "sum": {
-    "store": "Subway",
-    "item": "フットロング無料",
-    "when": "2026-12-31",
-    "cond": "要ギフトカード購入",
-    "what": "無料サブ",
-    "where": "Subway"
-   },
-   "ja": "フットロング無料",
-   "jaVia": "gemini",
-   "date": "2026-12-31"
-  },
-  {
    "id": "209806116feb",
    "title": "Cleaning Essentials at Seriously Good Prices.. Tide, Cascade, Dawn, & MORE!",
    "link": "https://thefreebieguy.com/cleaning-essentials-on-amazon/",
@@ -2650,37 +2543,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "52293036b00f",
-   "title": "White Castle Deals & Coupons | BOGO Cheese Sliders Today!",
-   "link": "https://thefreebieguy.com/white-castle-food-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-31T12:30Z",
-   "firstSeen": "2026-12-31T18:49Z",
-   "expires": "2026-12-31",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/White-Castle-TheFreebieGuy-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free",
-    "bogo"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "",
-    "item": "",
-    "when": "12/31(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-31"
   },
   {
    "id": "b3923940898a",
@@ -4112,8 +3974,7 @@
     "item": "Cottonelleトイレットペーパー メガロール48個入りがAmazonで送料込みわずか$33（通常価格$55）",
     "when": "",
     "cond": ""
-   },
-   "dup": "cd94e1b42363"
+   }
   },
   {
    "id": "8f2a6668e750",
@@ -4386,40 +4247,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "298427e142f6",
-   "title": "Last Chance to Win FREE Starbucks for a Year (Ends 12/31)",
-   "link": "https://hip2save.com/deals/starbucks-game/",
-   "source": "Hip2Save",
-   "posted": "2026-12-30T16:08Z",
-   "firstSeen": "2026-12-30T16:10Z",
-   "expires": "2026-12-31",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/11/Starbucks-Holiday-Drinks-2.jpg?resize=306,182",
-   "hot": true,
-   "stores": [
-    "Starbucks"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "1年間無料のスターバックスを獲得する最後のチャンス（12月31日まで）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Starbucks",
-    "item": "1年間無料のスターバックスを獲得する最後のチャンス（12月31日まで）",
-    "when": "12/31(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-31"
   },
   {
    "id": "823dd87bdf4a",
@@ -9260,42 +9087,6 @@
    "date": null
   },
   {
-   "id": "1e8a29820e63",
-   "title": "New Year’s Freebies & Deals You Can Score on Dec. 31st & Jan. 1st!",
-   "link": "https://thefreebieguy.com/new-years-freebies-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-28T23:30Z",
-   "firstSeen": "2026-12-28T23:55Z",
-   "expires": "2026-12-31",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2025/12/Happy-New-Year-Freebies-Deals-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-31",
-    "roundup": true
-   },
-   "sum": {
-    "item": "12/31と1/1に使える無料特典・お得情報まとめ",
-    "when": "12/31〜1/1",
-    "what": "年末年始の特典",
-    "where": "各店"
-   },
-   "ja": "12/31と1/1に使える無料特典・お得情報まとめ",
-   "jaVia": "claude",
-   "date": "2026-12-31"
-  },
-  {
    "id": "2bd1e2e21483",
    "title": "Give the Gift of Memories: Remento Hardcover Books Buy One, Get One FREE!",
    "link": "https://hip2save.com/deals/remento-memory-book/",
@@ -11992,6 +11783,38 @@
    }
   },
   {
+   "id": "1209ac0db861",
+   "title": "Love to Read? Three Months of Kindle+ for just $0.99!",
+   "link": "https://moneysavingmom.com/hot-kindle-unlimited-trial-deal/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-28T14:23Z",
+   "firstSeen": "2027-01-01T08:25Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/10/Screenshot-2026-12-23-at-1.02.55-PM-1-630x251.png",
+   "hot": true,
+   "stores": [
+    "Amazon"
+   ],
+   "cats": [
+    "online"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Amazon",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "date": null
+  },
+  {
    "id": "796c783cbf89",
    "title": "C4 Zero Sugar Energy Drink 12-Pack Just $13 Shipped on Amazon (Reg. $23)",
    "link": "https://hip2save.com/deals/c4-energy-drink/",
@@ -13140,8 +12963,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "68934a7f9c9d"
+   "date": null
   },
   {
    "id": "e299b49ee647",
@@ -15980,38 +15802,6 @@
    "date": null
   },
   {
-   "id": "6d1ad6612af0",
-   "title": "Krystal Deals | 31 Deals of Krystalmas Continues Through December 31",
-   "link": "https://thefreebieguy.com/krystal-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-26T12:00Z",
-   "firstSeen": "2026-12-26T13:11Z",
-   "expires": "2026-12-31",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Krystal-Restaurant-TFG-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Krystalのお得情報 | Krystalmasの31のお得情報が12月31日まで続きます",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "Krystalのお得情報 | Krystalmasの31のお得情報が12月31日まで続きます",
-    "when": "12/31(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-31"
-  },
-  {
    "id": "3369fc70f5fd",
    "title": "Speed Puzzling Competition at Wonderful Words Bookshoppe",
    "link": "https://www.destinationbryan.com/events/puzzling-for-a-purpose-speed-puzzling-competition/",
@@ -17885,38 +17675,6 @@
    }
   },
   {
-   "id": "74f3f4eff910",
-   "title": "Here’s How to Follow Santa’s Sleigh on Christmas Eve",
-   "link": "https://momswhosave.com/christmas-eve-santa-tracker-follow-santas-sleigh/",
-   "source": "Moms Who Save",
-   "posted": "2026-12-24T05:02Z",
-   "firstSeen": "2026-12-24T18:47Z",
-   "expires": null,
-   "thumb": "https://momswhosave.com/wp-content/uploads/2015/12/santa-sleigh.jpg",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "クリスマスイブにサンタのそりを追跡する方法をご紹介します",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "クリスマスイブにサンタのそりを追跡する方法をご紹介します",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
    "id": "5f9652aca614",
    "title": "Amazon Grocery 32oz Broth JUST $1 Shipped",
    "link": "https://hip2save.com/deals/amazon-grocery-broth/",
@@ -18153,41 +17911,6 @@
    "sum": {
     "store": "Walmart",
     "item": "ウォルマートでは、最も素敵なバスギフトセットが3ドルから。当日受け取り＆配達も可能です！",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "fe790d4ba5e4",
-   "title": "Best Subway Coupons | BOGO 50% Subway Footlongs",
-   "link": "https://thefreebieguy.com/best-subway-coupons-promo-codes/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-24T01:00Z",
-   "firstSeen": "2026-12-24T02:56Z",
-   "expires": null,
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/Subway-Twenty-Two-Dollar-Bundle-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Subway"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free",
-    "bogo"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "サブウェイのお得なクーポン | サブウェイのフットロングが2つめで50%オフ",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Subway",
-    "item": "サブウェイのお得なクーポン | サブウェイのフットロングが2つめで50%オフ",
     "when": "",
     "cond": ""
    }
@@ -20590,39 +20313,6 @@
    }
   },
   {
-   "id": "0fe1c5803764",
-   "title": "Smashburger Deals | BOGO 50% Off on Weekdays through 12/31!",
-   "link": "https://thefreebieguy.com/smashburger-coupons/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-23T14:00Z",
-   "firstSeen": "2026-12-24T02:56Z",
-   "expires": "2026-12-31",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/01/Burgers-and-Big-Dogs-at-Smashburger-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free",
-    "bogo"
-   ],
-   "pct": 50,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-31",
-   "ja": "スマッシュバーガーのお得情報 | 12 月 31 日までの平日は 1 つ頼むと 2 つ目が 50% オフ！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "",
-    "item": "スマッシュバーガーのお得情報 | 12 月 31 日までの平日は 1 つ頼むと 2 つ目が 50% オフ！",
-    "when": "12/31(木)まで",
-    "cond": ""
-   }
-  },
-  {
    "id": "9233b57ef185",
    "title": "Campbell’s Soup Sale on Amazon! | Prices from 95¢ Each!",
    "link": "https://thefreebieguy.com/campbells-soup-sale-on-amazon/",
@@ -21245,48 +20935,6 @@
    "freebie": null
   },
   {
-   "id": "add101be409d",
-   "title": "Roll Into 2027 at Happy Feet Skating Rink",
-   "link": "https://www.destinationbryan.com/events/new-years-eve-party-on-wheels-at-happy-feet-skating-rink/",
-   "source": "Destination Bryan",
-   "posted": "2026-12-22T23:32Z",
-   "firstSeen": "2026-12-22T23:32Z",
-   "expires": "2026-12-31",
-   "thumb": null,
-   "noAlert": true,
-   "region": "College Station",
-   "localDate": "2026-12-31",
-   "calendar": true,
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "Family-Friendly"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "sum": {
-    "store": "Happy Feet Skating Rink",
-    "item": "家族で滑る年越しローラースケート。21時と0時に乾杯",
-    "when": "12/31(木) 18時〜翌2時",
-    "cond": "$15・4〜12歳$7・靴レンタル$5",
-    "what": "年越しスケート",
-    "where": "Happy Feet"
-   },
-   "ja": "家族で滑る年越しローラースケート。21時と0時に乾杯",
-   "jaVia": "claude-ev",
-   "outing": [
-    "子供向け"
-   ],
-   "family": true,
-   "date": "2026-12-31",
-   "freebie": null
-  },
-  {
    "id": "77d52499ef1f",
    "title": "LAURA GELLER The Delectables 14-Well Baked Eyeshadow Palette Only $14.xx on Amazon (Reg. $56)",
    "link": "https://thefreebieguy.com/laura-geller-the-delectables-eyeshadow-palette/",
@@ -21563,47 +21211,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "fb51494ff369",
-   "title": "Shake Shack Deals | BOGO Free ShackBurgers through December 31st!",
-   "link": "https://thefreebieguy.com/shake-shack-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-22T21:50Z",
-   "firstSeen": "2026-12-22T22:00Z",
-   "expires": "2026-12-31",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Shake-Shack-Free-Sandwiches-in-October-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Shake Shack"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free",
-    "bogo"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2026-12-31",
-    "bogo": true
-   },
-   "sum": {
-    "store": "Shake Shack",
-    "item": "ShackBurger 1個購入で1個無料",
-    "when": "〜12/31",
-    "cond": "1個購入",
-    "what": "BOGOバーガー",
-    "where": "Shake Shack"
-   },
-   "ja": "ShackBurger 1個購入で1個無料",
-   "jaVia": "claude",
-   "date": "2026-12-31"
   },
   {
    "id": "f16dbf94a08e",
@@ -22461,41 +22068,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "2d2e8b63441e",
-   "title": "$5 All-You-Can-Eat Pancakes at Cracker Barrel on 12/31",
-   "link": "https://hip2save.com/deals/cracker-barrel-pancakes/",
-   "source": "Hip2Save",
-   "posted": "2026-12-22T19:28Z",
-   "firstSeen": "2026-12-22T22:00Z",
-   "expires": "2026-12-31",
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/09/Cracker-Barrel-Pancakes-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Cracker Barrel"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": "2026-12-31",
-   "ja": "12月31日、Cracker Barrelでパンケーキ食べ放題が5ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Cracker Barrel",
-    "item": "12月31日、Cracker Barrelでパンケーキ食べ放題が5ドル",
-    "when": "12/31(木)まで",
-    "cond": ""
-   },
-   "dup": "121c25d13555"
   },
   {
    "id": "ae3cf2815b0c",
@@ -24904,40 +24476,6 @@
     "where": "CS周辺の自治体"
    },
    "date": null
-  },
-  {
-   "id": "121c25d13555",
-   "title": "Cracker Barrel Deals | $5 All You Can Eat Pancakes on Dec. 31st!",
-   "link": "https://thefreebieguy.com/cracker-barrel-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-21T22:50Z",
-   "firstSeen": "2026-12-22T01:28Z",
-   "expires": "2026-12-31",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Cracker-Barrel-5-Dollar-All-You-Can-Eat-Pancakes-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Cracker Barrel"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Cracker Barrelのお得情報 | 12月31日はパンケーキ食べ放題が5ドル！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Cracker Barrel",
-    "item": "Cracker Barrelのお得情報 | 12月31日はパンケーキ食べ放題が5ドル！",
-    "when": "12/31(木)まで",
-    "cond": ""
-   },
-   "date": "2026-12-31"
   },
   {
    "id": "8a8c0a139024",
@@ -36063,312 +35601,6 @@
    "sum": {
     "store": "Sam's Club",
     "item": "買い置きを！Sam's Clubの即時割引でPoise製品が最大6ドルお得に",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "90945a116557",
-   "title": "Enter Our $50 Amazon Gift Card / PayPal Cash Giveaway",
-   "link": "https://momswhosave.com/paypal-cash-giveaway/",
-   "source": "Moms Who Save",
-   "posted": "2026-12-17T05:57Z",
-   "firstSeen": "2026-12-17T22:49Z",
-   "expires": null,
-   "thumb": "https://momswhosave.com/wp-content/uploads/2021/09/50-giveaway.jpg",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "gc"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "50ドル分のAmazonギフトカード/PayPalキャッシュのプレゼントに応募しましょう",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "50ドル分のAmazonギフトカード/PayPalキャッシュのプレゼントに応募しましょう",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "f56f5cba23be",
-   "title": "New Sam’s Club Instant Savings Are HERE! $12 Sweatshirts, $550 Off Robot Vacuum & More",
-   "link": "https://hip2save.com/deals/sams-club-instant-savings/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T04:50Z",
-   "firstSeen": "2026-12-17T22:49Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/sherpa-sweatshirt.png?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Sam's Club"
-   ],
-   "cats": [
-    "grocery"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "サムズクラブの新・即時割引が登場！スウェットシャツが12ドル、ロボット掃除機が550ドルオフなど",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Sam's Club",
-    "item": "サムズクラブの新・即時割引が登場！スウェットシャツが12ドル、ロボット掃除機が550ドルオフなど",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "a2dfb4dd47e0",
-   "title": "Dot’s Homestyle Pretzels Twists 1lb Bags Just $3 Shipped on Amazon",
-   "link": "https://hip2save.com/deals/dots-pretzels/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T04:35Z",
-   "firstSeen": "2026-12-17T05:56Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/07/dots-pretzelsa.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ドッツのホームスタイルプレッツェルツイスト 1ポンド入り袋がAmazonで送料込みわずか3ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ドッツのホームスタイルプレッツェルツイスト 1ポンド入り袋がAmazonで送料込みわずか3ドル",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "3f0bd94f9cac",
-   "title": "Bombas-Inspired Socks 6-Pack Only $13.99 on Amazon",
-   "link": "https://hip2save.com/deals/cs-celersport-socks/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T04:20Z",
-   "firstSeen": "2026-12-17T05:56Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/07/CS-CelerSport-Ankle-Socks.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Bombas風ソックス6足セットがAmazonでわずか$13.99",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Bombas風ソックス6足セットがAmazonでわずか$13.99",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "2e85935b1288",
-   "title": "Physician’s Choice Fiber Gummies 60-Count Just $8 Shipped on Amazon (Reg. $20)",
-   "link": "https://hip2save.com/deals/physicians-choice-fiber-gummies/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T04:00Z",
-   "firstSeen": "2026-12-17T05:56Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/06/physicians-choice-fiber-gummies-2.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 60,
-   "price": 8.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "Physician’s Choiceファイバーグミ60粒入りがAmazonで送料込みでわずか$8（通常価格$20）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Physician’s Choiceファイバーグミ60粒入りがAmazonで送料込みでわずか$8（通常価格$20）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "bd2b4d9b6ca8",
-   "title": "Bluey Books Box Set Just $7 on Amazon (Reg. $13)",
-   "link": "https://hip2save.com/deals/bluey-books/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T03:20Z",
-   "firstSeen": "2026-12-17T03:33Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/02/bluey-book-collection.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 46,
-   "price": 7.0,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "ブルーイの本のボックスセットがAmazonでたったの7ドル（通常価格13ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ブルーイの本のボックスセットがAmazonでたったの7ドル（通常価格13ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "18261661aaeb",
-   "title": "Orgain Protein Powder Tub Only $11.99 Shipped on Amazon (Reg. $20)",
-   "link": "https://hip2save.com/deals/orgain-protein-powder/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T03:00Z",
-   "firstSeen": "2026-12-17T03:33Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/07/orgain-protein-powder.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 40,
-   "price": 11.99,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "Orgainプロテインパウダーの容器のみがAmazonで送料込み11.99ドル（通常価格20ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "Orgainプロテインパウダーの容器のみがAmazonで送料込み11.99ドル（通常価格20ドル）",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "4d0093972c39",
-   "title": "NeeDoh Hot Shot 4-Pack Available on Amazon – Just $11.99!",
-   "link": "https://hip2save.com/deals/needoh-hot-shot/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T02:51Z",
-   "firstSeen": "2026-12-17T02:53Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/12/needoh-hot-shot-set.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "NeeDohホットショット4個セットがAmazonで販売中 – たったの$11.99！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "NeeDohホットショット4個セットがAmazonで販売中 – たったの$11.99！",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "799f891519ad",
-   "title": "Smart Bird Feeder Only $29.99 Shipped on Amazon (Get Alerts Sent Straight To Your Phone!)",
-   "link": "https://hip2save.com/deals/wansview-smart-bird-feeder/",
-   "source": "Hip2Save",
-   "posted": "2026-12-17T01:20Z",
-   "firstSeen": "2026-12-17T02:53Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/11/amazon-smart-bird-feeder-wansview.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "スマートバードフィーダーがAmazonで送料込み29.99ドルのみ（アラートを携帯に直接送信！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "スマートバードフィーダーがAmazonで送料込み29.99ドルのみ（アラートを携帯に直接送信！）",
     "when": "",
     "cond": ""
    },
