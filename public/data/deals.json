@@ -1,34 +1,34 @@
 {
- "updated": "2027-01-01T23:48Z",
- "count": 1039,
+ "updated": "2027-01-02T06:27Z",
+ "count": 1030,
  "stats": {
   "h2s": {
    "read": 100,
-   "added": 11
+   "added": 1
   },
   "h2s-free": {
    "read": 100,
-   "added": 22
+   "added": 21
   },
   "doc": {
    "read": 15,
-   "added": 3
+   "added": 0
   },
   "ffp": {
    "read": 20,
-   "added": 5
+   "added": 6
   },
   "msm": {
    "read": 75,
-   "added": 0
+   "added": 1
   },
   "tfg": {
    "read": 40,
-   "added": 7
+   "added": 0
   },
   "mws": {
    "read": 20,
-   "added": 4
+   "added": 3
   },
   "wtaw": {
    "read": 20,
@@ -55,16 +55,53 @@
    "added": 0
   },
   "ja": {
-   "gemini": 22,
+   "gemini": 16,
    "geminiEvent": 0,
-   "mymemory": 0,
-   "geminiToday": 3,
-   "model": "gemini-flash-latest",
-   "mymemoryError": "HTTP Error 429: Too Many Requests"
+   "mymemory": 25,
+   "geminiToday": 1,
+   "model": "gemini-flash-latest"
   }
  },
  "errors": [],
  "items": [
+  {
+   "id": "24fbd62f70f5",
+   "title": "FREE Walgreens 8×10 Photo Print w/ Same-Day Pickup | Frame Your Favorite Holiday Memory!",
+   "link": "https://hip2save.com/deals/walgreens-free-8x10/",
+   "source": "Hip2Save",
+   "posted": "2027-01-02T00:30Z",
+   "firstSeen": "2027-01-02T06:27Z",
+   "expires": null,
+   "thumb": "https://hip2save.com/wp-content/uploads/2024/05/Walgreens-photo-print.jpg?resize=306,182",
+   "hot": true,
+   "stores": [
+    "Walgreens"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "free"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": {
+    "kind": "coupon",
+    "when": null
+   },
+   "sum": {
+    "store": "Walgreens",
+    "item": "8×10写真プリント無料",
+    "cond": "当日受取",
+    "what": "無料写真印刷",
+    "where": "Walgreens"
+   },
+   "ja": "8×10写真プリント無料",
+   "jaVia": "gemini",
+   "date": null
+  },
   {
    "id": "a59902fc45c2",
    "title": "First Friday",
@@ -106,42 +143,6 @@
    "family": true,
    "date": "2027-01-08",
    "freebie": null
-  },
-  {
-   "id": "7dda4f9f8a3a",
-   "title": "FREE Cheribundi Sleep Shot Sample – CLAIM FROM 1-4 AM!",
-   "link": "https://thefreebieguy.com/free-cheribundi-sleep-shot-sample/",
-   "source": "The Freebie Guy",
-   "posted": "2027-01-01T22:59Z",
-   "firstSeen": "2027-01-01T23:48Z",
-   "expires": "2027-01-01",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2027/01/Free-Sample-of-cheribundi-shot-sleep-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "store",
-    "when": null
-   },
-   "sum": {
-    "store": "Cheribundi",
-    "item": "睡眠サポートショット",
-    "when": "1/1 1〜4時",
-    "what": "無料サンプル",
-    "where": "オンライン"
-   },
-   "ja": "睡眠サポートショット",
-   "jaVia": "gemini",
-   "date": "2027-01-01"
   },
   {
    "id": "db42de1213f2",
@@ -202,14 +203,16 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazon Kindle+（旧称：Kindle Unlimited）：3か月間0.99ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazon Kindle+（旧称：Kindle Unlimited）：3か月間0.99ドル",
     "when": "",
     "cond": ""
    },
-   "dup": "ef4b3f1af832",
-   "date": null
+   "dup": "ef4b3f1af832"
   },
   {
    "id": "0ef8c88717bd",
@@ -235,13 +238,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "デニーズで前菜、メインディッシュ、ドリンクがたったの$6.99！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Denny's",
-    "item": "",
+    "item": "デニーズで前菜、メインディッシュ、ドリンクがたったの$6.99！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "cf321caa6059",
@@ -267,13 +272,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ガムボールマシンメーカーセットがAmazonでたったの$13.69（通常価格$40）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ガムボールマシンメーカーセットがAmazonでたったの$13.69（通常価格$40）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "687ae6e931a5",
@@ -299,13 +306,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ニラウエハースファミリーサイズ2パックがAmazonで送料込みわずか5ドル",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ニラウエハースファミリーサイズ2パックがAmazonで送料込みわずか5ドル",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "d1c05643b055",
@@ -331,13 +340,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ターゲットの最新アイテム：10ドル未満のガラス製アイコン花瓶！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ターゲットの最新アイテム：10ドル未満のガラス製アイコン花瓶！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "0b29449b43f4",
@@ -377,42 +388,6 @@
    "date": null
   },
   {
-   "id": "d7bdfa2b8b93",
-   "title": "Free Pottery Barn Kids Weekly Story Time Every Friday + Winter Craft Coming Jan. 30!",
-   "link": "https://thefreebieguy.com/pottery-barn-kids-events/",
-   "source": "The Freebie Guy",
-   "posted": "2027-01-01T19:58Z",
-   "firstSeen": "2027-01-01T23:48Z",
-   "expires": "2027-01-01",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/06/Pottery-Barn-Summer-Craft-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": "2027-01-30"
-   },
-   "sum": {
-    "store": "Pottery Barn Kids",
-    "item": "読み聞かせと冬の工作",
-    "when": "毎週金曜、1/30",
-    "what": "無料イベント",
-    "where": "Pottery Barn Kids"
-   },
-   "ja": "読み聞かせと冬の工作",
-   "jaVia": "gemini",
-   "date": "2027-01-30"
-  },
-  {
    "id": "dcde831eb1d2",
    "title": "Amazon Prime Members: Link Earnify Account & Get 10¢ Off Per Gallon (BP, Amoco or AMPM) (January 20¢ Off Friday)",
    "link": "https://www.doctorofcredit.com/amazon-prime-members-link-earnify-account-get-10%c2%a2-off-per-gallon-bp-amoco-or-ampm/",
@@ -436,13 +411,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazonプライム会員：Earnifyアカウントを連携して、ガロンあたり10セント割引（BP、Amoco、またはAMPM）（1月は金曜日に20セント割引）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazonプライム会員：Earnifyアカウントを連携して、ガロンあたり10セント割引（BP、Amoco、またはAMPM）（1月は金曜日に20セント割引）",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "04fc63f96e4a",
@@ -468,13 +445,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "205ドル相当のおもちゃが51ドル未満で、Amazonプライム会員は送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "205ドル相当のおもちゃが51ドル未満で、Amazonプライム会員は送料無料",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "5e5599f9c636",
@@ -500,13 +479,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "新登場 My Texas House ハートのトピアリー 40ドルから Walmart.comで送料無料 | バレンタインデーにぴったり！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "新登場 My Texas House ハートのトピアリー 40ドルから Walmart.comで送料無料 | バレンタインデーにぴったり！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "580442ee4e94",
@@ -532,13 +513,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "レディースポーラーフリースジャケットがWalmart.comで10ドルから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "レディースポーラーフリースジャケットがWalmart.comで10ドルから",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "486e37f159e6",
@@ -564,13 +547,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "急いで！この水彩絵の具セット24色入りは、毎年Amazonで売り切れになります！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "急いで！この水彩絵の具セット24色入りは、毎年Amazonで売り切れになります！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "633f472600fc",
@@ -596,13 +581,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ホームデポで開催されるUFOキャッチャー貯金箱ワークショップイベントに登録しましょう。さらに多くのイベントが開催されます！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Home Depot",
-    "item": "",
+    "item": "ホームデポで開催されるUFOキャッチャー貯金箱ワークショップイベントに登録しましょう。さらに多くのイベントが開催されます！",
     "when": "",
     "cond": "要登録"
-   },
-   "date": null
+   }
   },
   {
    "id": "acd42bf5169f",
@@ -628,13 +615,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ピザハットのトリプル・トリート・ボックスが復活：ピザ2枚、ブレッドスティック、デザートがたったの$21.99",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Pizza Hut",
-    "item": "",
+    "item": "ピザハットのトリプル・トリート・ボックスが復活：ピザ2枚、ブレッドスティック、デザートがたったの$21.99",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "472ea8f55bdb",
@@ -662,43 +651,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "スターバックス・リフレッシャー・コンセントレートがAmazonでたったの$6.99",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Starbucks・Amazon",
-    "item": "",
+    "item": "スターバックス・リフレッシャー・コンセントレートがAmazonでたったの$6.99",
     "when": "",
     "cond": ""
-   },
-   "date": null
-  },
-  {
-   "id": "a5f5a269e1da",
-   "title": "Dave & Buster’s | Unlimited Game Play Only $10 Tonight Only",
-   "link": "https://thefreebieguy.com/dave-and-busters-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2027-01-01T17:56Z",
-   "firstSeen": "2027-01-01T23:48Z",
-   "expires": "2027-01-01",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/09/Dave-and-Busters-Store-Front-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "",
-    "item": "",
-    "when": "1/1(金)まで",
-    "cond": ""
-   },
-   "date": "2027-01-01"
+   }
   },
   {
    "id": "3d782c0568e2",
@@ -724,13 +685,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ターゲットで冷凍ピザを1枚購入すると、もう1枚が50%オフ – 価格はわずか3.99ドルから！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Target",
-    "item": "",
+    "item": "ターゲットで冷凍ピザを1枚購入すると、もう1枚が50%オフ – 価格はわずか3.99ドルから！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "b3fd3ae67d90",
@@ -1646,13 +1609,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "新着 ドルツリーのバレンタインデー用デコレーション＝リース、サインなど1.25ドルから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Dollar Tree",
-    "item": "",
+    "item": "新着 ドルツリーのバレンタインデー用デコレーション＝リース、サインなど1.25ドルから",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "ad34ce831ef5",
@@ -1678,13 +1643,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "大人気のポーチグースが再入荷＋新コスチュームも入手可能！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Walmart",
-    "item": "",
+    "item": "大人気のポーチグースが再入荷＋新コスチュームも入手可能！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "fa9500b70744",
@@ -1710,13 +1677,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Amazon Essentialsの冬物衣料が最大80%オフ – 価格はわずか$6.xxから（通常価格$33）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Amazon Essentialsの冬物衣料が最大80%オフ – 価格はわずか$6.xxから（通常価格$33）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "5e244f4991e4",
@@ -1742,13 +1711,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Emotional Support Palsのバレンタインデー用ぬいぐるみカード10枚セットがAmazonでわずか$9.83",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "Emotional Support Palsのバレンタインデー用ぬいぐるみカード10枚セットがAmazonでわずか$9.83",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "25e56be0975b",
@@ -1810,13 +1781,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "チック・フィル・Aのペパーミントミルクシェイクがお好きですか？カロリー240キロカロリーのサンデーの裏技を試してみてください！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Chick-fil-A",
-    "item": "",
+    "item": "チック・フィル・Aのペパーミントミルクシェイクがお好きですか？カロリー240キロカロリーのサンデーの裏技を試してみてください！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "657733dfc777",
@@ -1842,13 +1815,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "バンブー製折りたたみトレイテーブルがAmazonでわずか$9.99（通常価格$20）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "バンブー製折りたたみトレイテーブルがAmazonでわずか$9.99（通常価格$20）",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "58b45ef528bf",
@@ -1874,13 +1849,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "Lowe'sでCosta Farmsの生きた植物が最大30%オフ！",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Lowe's",
-    "item": "",
+    "item": "Lowe'sでCosta Farmsの生きた植物が最大30%オフ！",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "2c4269e14e20",
@@ -1906,13 +1883,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "サムズクラブのクリスマスセールが最大70%オフ | スイーツは4.78ドルから",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Sam's Club",
-    "item": "",
+    "item": "サムズクラブのクリスマスセールが最大70%オフ | スイーツは4.78ドルから",
     "when": "",
     "cond": ""
-   },
-   "date": null
+   }
   },
   {
    "id": "4a138d78fd43",
@@ -1938,13 +1917,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "ミスタークリーン・マジックイレーザー・スクラバーキットがAmazonで送料込み9ドル（通常価格13ドル）",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "ミスタークリーン・マジックイレーザー・スクラバーキットがAmazonで送料込み9ドル（通常価格13ドル）",
     "when": "",
     "cond": ""
    },
-   "date": null,
    "dup": "da6908250b9f"
   },
   {
@@ -2007,13 +1988,15 @@
    "event": null,
    "eventNews": false,
    "freebie": null,
+   "date": null,
+   "ja": "充電式ハンドウォーマー2個セットがプライム会員なら6.99ドルから送料無料",
+   "jaVia": "mymemory",
    "sum": {
     "store": "Amazon",
-    "item": "",
+    "item": "充電式ハンドウォーマー2個セットがプライム会員なら6.99ドルから送料無料",
     "when": "",
     "cond": "会員限定"
-   },
-   "date": null
+   }
   },
   {
    "id": "7dc0b4bd1ded",
@@ -2274,7 +2257,7 @@
     "cond": ""
    },
    "date": null,
-   "dup": "676d8a9629c9"
+   "dup": "7a6cc6e0e2c0"
   },
   {
    "id": "f11eda84eace",
@@ -2916,44 +2899,6 @@
    "date": null
   },
   {
-   "id": "121c25d13555",
-   "title": "Ring in 2027 w/ a Free Side of Black Eyed Peas from Cracker Barrel",
-   "link": "https://thefreebieguy.com/cracker-barrel-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2027-01-01T12:36Z",
-   "firstSeen": "2027-01-01T17:28Z",
-   "expires": "2027-01-01",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Cracker-Barrel-Free-Black-Eyed-Peas-840x630.png",
-   "hot": true,
-   "stores": [
-    "Cracker Barrel"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null
-   },
-   "sum": {
-    "store": "Cracker Barrel",
-    "item": "ブラックアイドピーのサイド",
-    "when": "1/1",
-    "what": "無料サイド",
-    "where": "Cracker Barrel"
-   },
-   "ja": "ブラックアイドピーのサイド",
-   "jaVia": "gemini",
-   "date": "2027-01-01"
-  },
-  {
    "id": "052f46150aeb",
    "title": "Sheetz Deals | FREE Coffee + Up to 50¢ Off Per Gallon on Fuel, & More!",
    "link": "https://thefreebieguy.com/sheetz-deals/",
@@ -2987,36 +2932,6 @@
    "ja": "無料コーヒーと給油最大50¢/ガロン引きなどのまとめ",
    "jaVia": "claude",
    "date": null
-  },
-  {
-   "id": "1fc457b3d4c3",
-   "title": "7-Eleven Deals | $15 Off $30 or More 7Now Delivery Order on Jan. 1!",
-   "link": "https://thefreebieguy.com/7-eleven-deals/",
-   "source": "The Freebie Guy",
-   "posted": "2027-01-01T12:29Z",
-   "firstSeen": "2027-01-01T17:28Z",
-   "expires": "2027-01-01",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/11/7-Eleven-K-Noodle-840x630.png",
-   "hot": true,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "sum": {
-    "store": "",
-    "item": "",
-    "when": "1/1(金)まで",
-    "cond": ""
-   },
-   "date": "2027-01-01"
   },
   {
    "id": "52293036b00f",
@@ -5394,8 +5309,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "676d8a9629c9"
+   "date": null
   },
   {
    "id": "875b4154204e",
@@ -7139,6 +7053,39 @@
     "cond": ""
    },
    "dup": "b7b3595668e3"
+  },
+  {
+   "id": "d1d197a7e01b",
+   "title": "*HOT* Lowe’s 9-Foot Pre-lit Garland only $5!",
+   "link": "https://moneysavingmom.com/holiday-decor-deals-at-lowes/",
+   "source": "Money Saving Mom",
+   "posted": "2026-12-30T16:47Z",
+   "firstSeen": "2027-01-02T06:27Z",
+   "expires": null,
+   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/Holiday-Living-Indoor_Outdoor-Pre-lit-Battery-operated-9-ft-Ellston-pine-Artificial-Garland.jpg",
+   "hot": false,
+   "stores": [
+    "Lowe's"
+   ],
+   "cats": [
+    "home"
+   ],
+   "types": [
+    "sale"
+   ],
+   "pct": null,
+   "price": null,
+   "event": null,
+   "eventNews": false,
+   "freebie": null,
+   "sum": {
+    "store": "Lowe's",
+    "item": "",
+    "when": "",
+    "cond": ""
+   },
+   "dup": "3bcb8292e53e",
+   "date": null
   },
   {
    "id": "8065caed1db0",
@@ -9726,40 +9673,6 @@
     "cond": ""
    },
    "date": null
-  },
-  {
-   "id": "d8eb1200a98b",
-   "title": "Krispy Kreme Deals | $20.27 Double Dozen from December 30 – January 1!",
-   "link": "https://thefreebieguy.com/krispy-kreme-coupons-freebies/",
-   "source": "The Freebie Guy",
-   "posted": "2026-12-29T18:30Z",
-   "firstSeen": "2026-12-29T18:52Z",
-   "expires": "2027-01-01",
-   "thumb": "https://media.thefreebieguy.com/wp-content/uploads/2026/12/Krispy-Kreme-Caramel-Cookie-Crumble-Original-Glazed-Cinnamon-Roll-thefreebieguy-840x630.png",
-   "hot": true,
-   "stores": [
-    "Krispy Kreme"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "クリスピー・クリームの特典 | 12 月 30 日～ 1 月 1 日まで、2 ダースが 20.27 ドル！",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Krispy Kreme",
-    "item": "クリスピー・クリームの特典 | 12 月 30 日～ 1 月 1 日まで、2 ダースが 20.27 ドル！",
-    "when": "1/1(金)まで",
-    "cond": ""
-   },
-   "date": "2027-01-01"
   },
   {
    "id": "1388fd234bc3",
@@ -14981,44 +14894,6 @@
    "date": null
   },
   {
-   "id": "789672172fbd",
-   "title": "New Year’s Eve/Day Freebies & Deals 2026!",
-   "link": "https://moneysavingmom.com/new-years-eve-day-freebies-deals-2026/",
-   "source": "Money Saving Mom",
-   "posted": "2026-12-28T14:12Z",
-   "firstSeen": "2026-12-28T19:07Z",
-   "expires": "2027-01-01",
-   "thumb": "https://moneysavingmom.com/wp-content/uploads/2026/12/natalie-kinnear-dIadFsYaUXA-unsplash-630x432.jpg",
-   "hot": true,
-   "stores": [
-    "レストラン全般"
-   ],
-   "cats": [
-    "food"
-   ],
-   "types": [
-    "free"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": {
-    "kind": "coupon",
-    "when": null,
-    "roundup": true
-   },
-   "sum": {
-    "item": "大晦日・元日の無料特典とセールまとめ",
-    "when": "12/31〜1/1",
-    "what": "年末年始の特典",
-    "where": "各店"
-   },
-   "ja": "大晦日・元日の無料特典とセールまとめ",
-   "jaVia": "claude",
-   "date": "2026-12-31"
-  },
-  {
    "id": "4cf63bceacb6",
    "title": "Angie’s BOOMCHICKAPOP Only $2.79 Shipped on Amazon",
    "link": "https://hip2save.com/deals/angies-boomchickapop/",
@@ -15322,7 +15197,8 @@
     "item": "4点セットのバンブー製まな板がAmazonでたったの14ドル",
     "when": "",
     "cond": ""
-   }
+   },
+   "dup": "c26ee82b7f16"
   },
   {
    "id": "9f8fce24699e",
@@ -16677,7 +16553,8 @@
     "when": "",
     "cond": ""
    },
-   "date": null
+   "date": null,
+   "dup": "7a6cc6e0e2c0"
   },
   {
    "id": "8e06390d29f3",
@@ -26997,8 +26874,7 @@
     "item": "バンブー製まな板3点セットがたったの$19.99（通常価格$40）！",
     "when": "",
     "cond": ""
-   },
-   "dup": "f0a58457aeda"
+   }
   },
   {
    "id": "18a9927c3d19",
@@ -33098,8 +32974,7 @@
     "when": "",
     "cond": ""
    },
-   "date": null,
-   "dup": "676d8a9629c9"
+   "date": null
   },
   {
    "id": "71cbbea38bbf",
@@ -35319,145 +35194,6 @@
     "when": "",
     "cond": ""
    }
-  },
-  {
-   "id": "e185b2a35528",
-   "title": "Area Law Enforcement Agencies Offer Tips To Stay Safe This Holiday Season",
-   "link": "https://wtaw.com/area-law-enforcement-agencies-offer-tips-to-stay-safe-this-holiday-season/",
-   "source": "WTAW(カレッジステーション)",
-   "posted": "2026-12-18T05:56Z",
-   "firstSeen": "2026-12-18T09:40Z",
-   "expires": null,
-   "thumb": "https://wpengine-bbcbryan.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/12/17235433/LawEnforcementx5-300x169.jpg",
-   "noAlert": true,
-   "region": "College Station",
-   "hot": false,
-   "stores": [],
-   "cats": [
-    "other"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "outing": [
-    "エンタメ"
-   ],
-   "family": true,
-   "freebie": null,
-   "sum": {
-    "item": "地元警察によるホリデーシーズンの防犯アドバイス",
-    "what": "防犯の呼びかけ",
-    "where": "CS各地"
-   },
-   "ja": "地元警察によるホリデーシーズンの防犯アドバイス",
-   "jaVia": "claude-ev",
-   "date": null
-  },
-  {
-   "id": "acc90f7ccf33",
-   "title": "Neutrogena Makeup Remover Wipes 7-Count Only $1 Shipped on Amazon (Easy Stocking Stuffer!)",
-   "link": "https://hip2save.com/deals/neutrogena-makeup-remover/",
-   "source": "Hip2Save",
-   "posted": "2026-12-18T04:40Z",
-   "firstSeen": "2026-12-18T09:40Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2022/08/neutrogena-make-up-remover-towlettes-1.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "ニュートロジーナ メイク落としシート 7枚入りがAmazonで送料込みでたったの1ドル（クリスマスプレゼントに最適！）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "ニュートロジーナ メイク落としシート 7枚入りがAmazonで送料込みでたったの1ドル（クリスマスプレゼントに最適！）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "f72fd19a99a6",
-   "title": "Solve Your Next Mystery! Popular Murdle Puzzle Books from $7.72 on Amazon (Reg. $16)",
-   "link": "https://hip2save.com/deals/murdle-book/",
-   "source": "Hip2Save",
-   "posted": "2026-12-18T03:00Z",
-   "firstSeen": "2026-12-18T09:40Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2025/05/murdle-books-3.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": 52,
-   "price": 7.72,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "date": null,
-   "ja": "次の謎を解き明かしましょう！人気のMurdleパズルブックがAmazonで7.72ドルから（通常価格16ドル）",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "次の謎を解き明かしましょう！人気のMurdleパズルブックがAmazonで7.72ドルから（通常価格16ドル）",
-    "when": "",
-    "cond": ""
-   }
-  },
-  {
-   "id": "683d11358680",
-   "title": "Scott Toilet Paper 36-Count Triple Rolls Just $11 Shipped on Amazon",
-   "link": "https://hip2save.com/deals/scott-toilet-paper/",
-   "source": "Hip2Save",
-   "posted": "2026-12-18T00:00Z",
-   "firstSeen": "2026-12-18T01:49Z",
-   "expires": null,
-   "thumb": "https://hip2save.com/wp-content/uploads/2026/10/Scott-ComfortPlus-Toilet-Paper-36-Triple-Roll.jpg?resize=306,182",
-   "hot": false,
-   "stores": [
-    "Amazon"
-   ],
-   "cats": [
-    "online"
-   ],
-   "types": [
-    "sale"
-   ],
-   "pct": null,
-   "price": null,
-   "event": null,
-   "eventNews": false,
-   "freebie": null,
-   "ja": "スコット トイレットペーパー 36ロール入りトリプルロールがAmazonで送料込みわずか11ドル",
-   "jaVia": "mymemory",
-   "sum": {
-    "store": "Amazon",
-    "item": "スコット トイレットペーパー 36ロール入りトリプルロールがAmazonで送料込みわずか11ドル",
-    "when": "",
-    "cond": ""
-   },
-   "date": null
   },
   {
    "id": "4f8cfbc686e0",
